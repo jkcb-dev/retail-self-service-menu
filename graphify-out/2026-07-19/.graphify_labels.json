@@ -32,5 +32,8 @@
   "30": "slug.ts",
   "31": "middleware.ts",
   "32": "client.ts",
-  "33": "server.ts"
+  "33": "server.ts",
+  "34": "page.tsx",
+  "35": "proxy.ts",
+  "36": "page.tsx"
 }

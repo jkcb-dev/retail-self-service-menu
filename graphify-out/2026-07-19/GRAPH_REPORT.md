@@ -1,16 +1,16 @@
 # Graph Report - menu-platform  (2026-07-19)
 
 ## Corpus Check
-- 50 files · ~17,625 words
+- 52 files · ~18,085 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 306 nodes · 345 edges · 34 communities (22 shown, 12 thin omitted)
+- 311 nodes · 345 edges · 37 communities (24 shown, 13 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `5b4c95df`
+- Built from commit: `854ef87b`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -45,6 +45,7 @@
 - middleware.ts
 - client.ts
 - server.ts
+- proxy.ts
 
 ## God Nodes (most connected - your core abstractions)
 1. `cn()` - 55 edges
@@ -73,7 +74,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (34 total, 12 thin omitted)
+## Communities (37 total, 13 thin omitted)
 
 ### Community 0 - "devDependencies"
 Cohesion: 0.07
@@ -144,24 +145,24 @@ Cohesion: 0.16
 Nodes (8): Button(), buttonVariants, DialogContent(), DialogDescription(), DialogFooter(), DialogHeader(), DialogOverlay(), DialogTitle()
 
 ### Community 31 - "middleware.ts"
-Cohesion: 0.43
-Nodes (6): isPublicRoute(), PUBLIC_EXACT, PUBLIC_PREFIXES, updateSession(), config, middleware()
+Cohesion: 0.70
+Nodes (4): isPublicRoute(), PUBLIC_EXACT, PUBLIC_PREFIXES, updateSession()
 
 ## Knowledge Gaps
-- **136 isolated node(s):** `config`, `CURRENCY_SYMBOLS`, `SupabaseLikeError`, `KNOWN_CODE_MESSAGES`, `OrderStatus` (+131 more)
+- **136 isolated node(s):** `geistSans`, `geistMono`, `metadata`, `config`, `CURRENCY_SYMBOLS` (+131 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **12 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **13 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `cn()` connect `cn` to `badge.tsx`?**
-  _High betweenness centrality (0.039) - this node is a cross-community bridge._
+  _High betweenness centrality (0.038) - this node is a cross-community bridge._
 - **Why does `dependencies` connect `dependencies` to `package.json`?**
-  _High betweenness centrality (0.032) - this node is a cross-community bridge._
+  _High betweenness centrality (0.031) - this node is a cross-community bridge._
 - **Why does `devDependencies` connect `devDependencies` to `package.json`?**
-  _High betweenness centrality (0.032) - this node is a cross-community bridge._
-- **What connects `config`, `CURRENCY_SYMBOLS`, `SupabaseLikeError` to the rest of the system?**
+  _High betweenness centrality (0.031) - this node is a cross-community bridge._
+- **What connects `geistSans`, `geistMono`, `metadata` to the rest of the system?**
   _136 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `devDependencies` be split into smaller, more focused modules?**
   _Cohesion score 0.06896551724137931 - nodes in this community are weakly interconnected._
