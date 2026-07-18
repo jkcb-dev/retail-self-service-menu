@@ -1,16 +1,16 @@
 # Graph Report - menu-platform  (2026-07-18)
 
 ## Corpus Check
-- 33 files · ~13,958 words
+- 35 files · ~14,013 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 257 nodes · 294 edges · 26 communities (17 shown, 9 thin omitted)
+- 271 nodes · 306 edges · 27 communities (19 shown, 8 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `c91f3940`
+- Built from commit: `234e65c1`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -35,7 +35,6 @@
 - graphify reference: incremental update and cluster-only
 - graphify reference: GitHub clone and cross-repo merge
 - graphify reference: transcribe video and audio
-- badge.tsx
 - CLAUDE.md
 - CLAUDE.md
 - extraction-spec.md
@@ -46,11 +45,11 @@
 3. `What You Must Do When Invoked` - 12 edges
 4. `/graphify` - 10 edges
 5. `graphify reference: extra exports and benchmark` - 8 edges
-6. `include` - 7 edges
-7. `tailwind` - 6 edges
-8. `aliases` - 6 edges
-9. `graphify reference: query, path, explain` - 5 edges
-10. `scripts` - 5 edges
+6. `scripts` - 7 edges
+7. `include` - 7 edges
+8. `tailwind` - 6 edges
+9. `aliases` - 6 edges
+10. `graphify reference: query, path, explain` - 5 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `DialogOverlay()` --calls--> `cn()`  [EXTRACTED]
@@ -67,11 +66,11 @@
 ## Import Cycles
 - None detected.
 
-## Communities (26 total, 9 thin omitted)
+## Communities (27 total, 8 thin omitted)
 
 ### Community 0 - "devDependencies"
-Cohesion: 0.11
-Nodes (19): eslint, eslint-config-next, devDependencies, eslint, eslint-config-next, supabase, tailwindcss, @tailwindcss/postcss (+11 more)
+Cohesion: 0.07
+Nodes (29): eslint, eslint-config-next, jsdom, devDependencies, eslint, eslint-config-next, jsdom, supabase (+21 more)
 
 ### Community 1 - "compilerOptions"
 Cohesion: 0.10
@@ -86,8 +85,8 @@ Cohesion: 0.20
 Nodes (9): **/*.mts, .next/dev/types/**/*.ts, next-env.d.ts, .next/types/**/*.ts, node_modules, **/*.ts, **/*.tsx, exclude (+1 more)
 
 ### Community 4 - "package.json"
-Cohesion: 0.22
-Nodes (8): name, private, scripts, build, dev, lint, start, version
+Cohesion: 0.18
+Nodes (10): name, private, scripts, build, dev, lint, start, test (+2 more)
 
 ### Community 5 - "layout.tsx"
 Cohesion: 0.40
@@ -95,7 +94,7 @@ Nodes (3): geistMono, geistSans, metadata
 
 ### Community 6 - "cn"
 Cohesion: 0.07
-Nodes (37): Card(), CardAction(), CardContent(), CardDescription(), CardFooter(), CardHeader(), CardTitle(), DropdownMenuCheckboxItem() (+29 more)
+Nodes (39): Badge(), badgeVariants, Card(), CardAction(), CardContent(), CardDescription(), CardFooter(), CardHeader() (+31 more)
 
 ### Community 11 - "What You Must Do When Invoked"
 Cohesion: 0.08
@@ -130,23 +129,23 @@ Cohesion: 0.50
 Nodes (3): For --cluster-only, For --update (incremental re-extraction), graphify reference: incremental update and cluster-only
 
 ## Knowledge Gaps
-- **122 isolated node(s):** `graphify`, `Usage`, `What graphify is for`, `Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)`, `Step 1 - Ensure graphify is installed` (+117 more)
+- **129 isolated node(s):** `name`, `version`, `private`, `dev`, `build` (+124 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **9 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **8 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `cn()` connect `cn` to `dialog.tsx`, `badge.tsx`?**
-  _High betweenness centrality (0.056) - this node is a cross-community bridge._
+- **Why does `cn()` connect `cn` to `dialog.tsx`?**
+  _High betweenness centrality (0.050) - this node is a cross-community bridge._
 - **Why does `dependencies` connect `dependencies` to `package.json`?**
-  _High betweenness centrality (0.035) - this node is a cross-community bridge._
+  _High betweenness centrality (0.041) - this node is a cross-community bridge._
 - **Why does `devDependencies` connect `devDependencies` to `package.json`?**
-  _High betweenness centrality (0.025) - this node is a cross-community bridge._
-- **What connects `graphify`, `Usage`, `What graphify is for` to the rest of the system?**
-  _122 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _High betweenness centrality (0.041) - this node is a cross-community bridge._
+- **What connects `name`, `version`, `private` to the rest of the system?**
+  _129 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `devDependencies` be split into smaller, more focused modules?**
-  _Cohesion score 0.10526315789473684 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06896551724137931 - nodes in this community are weakly interconnected._
 - **Should `compilerOptions` be split into smaller, more focused modules?**
   _Cohesion score 0.09523809523809523 - nodes in this community are weakly interconnected._
 - **Should `dependencies` be split into smaller, more focused modules?**

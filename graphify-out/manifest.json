@@ -20,8 +20,8 @@
     "semantic_hash": "9b77af189a21a7a64e4bd7a426f64176"
   },
   "package.json": {
-    "mtime": 1784410508.4213257,
-    "ast_hash": "b981775cd3dc94d473cfaa46e4abcd3b",
+    "mtime": 1784410650.570811,
+    "ast_hash": "9a239b1fecfe456d3b14db5aca54b23c",
     "semantic_hash": ""
   },
   "postcss.config.mjs": {
@@ -187,6 +187,16 @@
   "public/window.svg": {
     "mtime": 1784410119.5770574,
     "ast_hash": "a2760511c65806022ad20adf74370ff3",
+    "semantic_hash": ""
+  },
+  "vitest.config.ts": {
+    "mtime": 1784410636.8092,
+    "ast_hash": "204f1535935fce5b33dd8aba4aabe499",
+    "semantic_hash": ""
+  },
+  "vitest.setup.ts": {
+    "mtime": 1784410640.0228267,
+    "ast_hash": "3709e3aa95abf0544678f0f2d9b46702",
     "semantic_hash": ""
   }
 }
