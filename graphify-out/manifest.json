@@ -1,0 +1,37 @@
+{
+  "app/layout.tsx": {
+    "mtime": 1784410119.5765724,
+    "ast_hash": "94c34ef68b3949a75807a0211ec2273c",
+    "semantic_hash": "94c34ef68b3949a75807a0211ec2273c"
+  },
+  "app/page.tsx": {
+    "mtime": 1784410119.5765703,
+    "ast_hash": "1e489b26bb597dc97f8d44954dd042da",
+    "semantic_hash": "1e489b26bb597dc97f8d44954dd042da"
+  },
+  "eslint.config.mjs": {
+    "mtime": 1784410119.5760934,
+    "ast_hash": "dfa1f5f6a7037bf39dc510f30b180002",
+    "semantic_hash": "dfa1f5f6a7037bf39dc510f30b180002"
+  },
+  "next.config.ts": {
+    "mtime": 1784410119.5756288,
+    "ast_hash": "9b77af189a21a7a64e4bd7a426f64176",
+    "semantic_hash": "9b77af189a21a7a64e4bd7a426f64176"
+  },
+  "package.json": {
+    "mtime": 1784410401.69738,
+    "ast_hash": "28a7953bfc9d0ad9c16101a9690e1d96",
+    "semantic_hash": "28a7953bfc9d0ad9c16101a9690e1d96"
+  },
+  "postcss.config.mjs": {
+    "mtime": 1784410119.5765595,
+    "ast_hash": "239f3ebf717465dc636818a1a619398d",
+    "semantic_hash": "239f3ebf717465dc636818a1a619398d"
+  },
+  "tsconfig.json": {
+    "mtime": 1784410119.5815508,
+    "ast_hash": "02fc19ad21338c2ab820a70136310db4",
+    "semantic_hash": "02fc19ad21338c2ab820a70136310db4"
+  }
+}
