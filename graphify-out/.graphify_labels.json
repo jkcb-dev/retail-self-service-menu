@@ -29,5 +29,8 @@
   "27": "errors.ts",
   "28": "currency.ts",
   "29": "badge.tsx",
-  "30": "slug.ts"
+  "30": "slug.ts",
+  "31": "middleware.ts",
+  "32": "client.ts",
+  "33": "server.ts"
 }

@@ -25,5 +25,9 @@
   "23": "CLAUDE.md",
   "24": "extraction-spec.md",
   "25": "sonner.tsx",
-  "26": "vitest.setup.ts"
+  "26": "vitest.setup.ts",
+  "27": "errors.ts",
+  "28": "currency.ts",
+  "29": "badge.tsx",
+  "30": "slug.ts"
 }
