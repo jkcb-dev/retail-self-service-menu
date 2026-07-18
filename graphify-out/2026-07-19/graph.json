@@ -4,14 +4,154 @@
   "graph": {},
   "nodes": [
     {
+      "label": "client.ts",
+      "file_type": "code",
+      "source_file": "lib/supabase/client.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "lib_supabase_client",
+      "community": 32,
+      "norm_label": "client.ts"
+    },
+    {
+      "label": "createClient()",
+      "file_type": "code",
+      "source_file": "lib/supabase/client.ts",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "lib_supabase_client_createclient",
+      "community": 32,
+      "norm_label": "createclient()"
+    },
+    {
+      "label": "TODO: agregar `import type { Database } from \"@/lib/types/database\"` y tipar",
+      "file_type": "rationale",
+      "source_file": "lib/supabase/client.ts",
+      "source_location": "L2",
+      "_origin": "ast",
+      "id": "lib_supabase_client_rationale_2",
+      "community": 32,
+      "norm_label": "todo: agregar `import type { database } from \"@/lib/types/database\"` y tipar"
+    },
+    {
+      "label": "middleware.ts",
+      "file_type": "code",
+      "source_file": "lib/supabase/middleware.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "lib_supabase_middleware",
+      "community": 31,
+      "norm_label": "middleware.ts"
+    },
+    {
+      "label": "PUBLIC_PREFIXES",
+      "file_type": "code",
+      "source_file": "lib/supabase/middleware.ts",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "lib_supabase_middleware_public_prefixes",
+      "community": 31,
+      "norm_label": "public_prefixes"
+    },
+    {
+      "label": "PUBLIC_EXACT",
+      "file_type": "code",
+      "source_file": "lib/supabase/middleware.ts",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "lib_supabase_middleware_public_exact",
+      "community": 31,
+      "norm_label": "public_exact"
+    },
+    {
+      "label": "isPublicRoute()",
+      "file_type": "code",
+      "source_file": "lib/supabase/middleware.ts",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "lib_supabase_middleware_ispublicroute",
+      "community": 31,
+      "norm_label": "ispublicroute()"
+    },
+    {
+      "label": "updateSession()",
+      "file_type": "code",
+      "source_file": "lib/supabase/middleware.ts",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "lib_supabase_middleware_updatesession",
+      "community": 31,
+      "norm_label": "updatesession()"
+    },
+    {
+      "label": "server.ts",
+      "file_type": "code",
+      "source_file": "lib/supabase/server.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "lib_supabase_server",
+      "community": 33,
+      "norm_label": "server.ts"
+    },
+    {
+      "label": "createClient()",
+      "file_type": "code",
+      "source_file": "lib/supabase/server.ts",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "lib_supabase_server_createclient",
+      "community": 33,
+      "norm_label": "createclient()"
+    },
+    {
+      "label": "TODO: agregar `import type { Database } from \"@/lib/types/database\"` y tipar",
+      "file_type": "rationale",
+      "source_file": "lib/supabase/server.ts",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "lib_supabase_server_rationale_3",
+      "community": 33,
+      "norm_label": "todo: agregar `import type { database } from \"@/lib/types/database\"` y tipar"
+    },
+    {
+      "label": "middleware.ts",
+      "file_type": "code",
+      "source_file": "middleware.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "middleware",
+      "community": 31,
+      "norm_label": "middleware.ts"
+    },
+    {
+      "label": "middleware()",
+      "file_type": "code",
+      "source_file": "middleware.ts",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "middleware_middleware",
+      "community": 31,
+      "norm_label": "middleware()"
+    },
+    {
+      "label": "config",
+      "file_type": "code",
+      "source_file": "middleware.ts",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "middleware_config",
+      "community": 31,
+      "norm_label": "config"
+    },
+    {
       "label": "currency.test.ts",
       "file_type": "code",
       "source_file": "lib/utils/currency.test.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "lib_utils_currency_test",
       "community": 28,
-      "norm_label": "currency.test.ts"
+      "norm_label": "currency.test.ts",
+      "id": "lib_utils_currency_test"
     },
     {
       "label": "currency.ts",
@@ -19,9 +159,9 @@
       "source_file": "lib/utils/currency.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "lib_utils_currency",
       "community": 28,
-      "norm_label": "currency.ts"
+      "norm_label": "currency.ts",
+      "id": "lib_utils_currency"
     },
     {
       "label": "CURRENCY_SYMBOLS",
@@ -29,9 +169,9 @@
       "source_file": "lib/utils/currency.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "lib_utils_currency_currency_symbols",
       "community": 28,
-      "norm_label": "currency_symbols"
+      "norm_label": "currency_symbols",
+      "id": "lib_utils_currency_currency_symbols"
     },
     {
       "label": "formatCurrency()",
@@ -39,9 +179,9 @@
       "source_file": "lib/utils/currency.ts",
       "source_location": "L8",
       "_origin": "ast",
-      "id": "lib_utils_currency_formatcurrency",
       "community": 28,
-      "norm_label": "formatcurrency()"
+      "norm_label": "formatcurrency()",
+      "id": "lib_utils_currency_formatcurrency"
     },
     {
       "label": "errors.test.ts",
@@ -49,9 +189,9 @@
       "source_file": "lib/utils/errors.test.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "lib_utils_errors_test",
       "community": 27,
-      "norm_label": "errors.test.ts"
+      "norm_label": "errors.test.ts",
+      "id": "lib_utils_errors_test"
     },
     {
       "label": "errors.ts",
@@ -59,9 +199,9 @@
       "source_file": "lib/utils/errors.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "lib_utils_errors",
       "community": 27,
-      "norm_label": "errors.ts"
+      "norm_label": "errors.ts",
+      "id": "lib_utils_errors"
     },
     {
       "label": "SupabaseLikeError",
@@ -69,9 +209,9 @@
       "source_file": "lib/utils/errors.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "lib_utils_errors_supabaselikeerror",
       "community": 27,
-      "norm_label": "supabaselikeerror"
+      "norm_label": "supabaselikeerror",
+      "id": "lib_utils_errors_supabaselikeerror"
     },
     {
       "label": "KNOWN_CODE_MESSAGES",
@@ -79,9 +219,9 @@
       "source_file": "lib/utils/errors.ts",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "lib_utils_errors_known_code_messages",
       "community": 27,
-      "norm_label": "known_code_messages"
+      "norm_label": "known_code_messages",
+      "id": "lib_utils_errors_known_code_messages"
     },
     {
       "label": "mapSupabaseError()",
@@ -89,9 +229,9 @@
       "source_file": "lib/utils/errors.ts",
       "source_location": "L12",
       "_origin": "ast",
-      "id": "lib_utils_errors_mapsupabaseerror",
       "community": 27,
-      "norm_label": "mapsupabaseerror()"
+      "norm_label": "mapsupabaseerror()",
+      "id": "lib_utils_errors_mapsupabaseerror"
     },
     {
       "label": "order.test.ts",
@@ -99,9 +239,9 @@
       "source_file": "lib/utils/order.test.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "lib_utils_order_test",
       "community": 13,
-      "norm_label": "order.test.ts"
+      "norm_label": "order.test.ts",
+      "id": "lib_utils_order_test"
     },
     {
       "label": "order.ts",
@@ -109,9 +249,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "lib_utils_order",
       "community": 13,
-      "norm_label": "order.ts"
+      "norm_label": "order.ts",
+      "id": "lib_utils_order"
     },
     {
       "label": "OrderStatus",
@@ -119,9 +259,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L4",
       "_origin": "ast",
-      "id": "lib_utils_order_orderstatus",
       "community": 13,
-      "norm_label": "orderstatus"
+      "norm_label": "orderstatus",
+      "id": "lib_utils_order_orderstatus"
     },
     {
       "label": "TRANSITIONS",
@@ -129,9 +269,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L12",
       "_origin": "ast",
-      "id": "lib_utils_order_transitions",
       "community": 13,
-      "norm_label": "transitions"
+      "norm_label": "transitions",
+      "id": "lib_utils_order_transitions"
     },
     {
       "label": "STATUS_LABELS",
@@ -139,9 +279,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L21",
       "_origin": "ast",
-      "id": "lib_utils_order_status_labels",
       "community": 13,
-      "norm_label": "status_labels"
+      "norm_label": "status_labels",
+      "id": "lib_utils_order_status_labels"
     },
     {
       "label": "getNextAllowedStatuses()",
@@ -149,9 +289,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L30",
       "_origin": "ast",
-      "id": "lib_utils_order_getnextallowedstatuses",
       "community": 13,
-      "norm_label": "getnextallowedstatuses()"
+      "norm_label": "getnextallowedstatuses()",
+      "id": "lib_utils_order_getnextallowedstatuses"
     },
     {
       "label": "isTerminalStatus()",
@@ -159,9 +299,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L34",
       "_origin": "ast",
-      "id": "lib_utils_order_isterminalstatus",
       "community": 13,
-      "norm_label": "isterminalstatus()"
+      "norm_label": "isterminalstatus()",
+      "id": "lib_utils_order_isterminalstatus"
     },
     {
       "label": "getStatusLabel()",
@@ -169,9 +309,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L38",
       "_origin": "ast",
-      "id": "lib_utils_order_getstatuslabel",
       "community": 13,
-      "norm_label": "getstatuslabel()"
+      "norm_label": "getstatuslabel()",
+      "id": "lib_utils_order_getstatuslabel"
     },
     {
       "label": "TODO: una vez que `supabase gen types` genere lib/types/database.ts (bloqueado p",
@@ -179,9 +319,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "lib_utils_order_rationale_1",
       "community": 13,
-      "norm_label": "todo: una vez que `supabase gen types` genere lib/types/database.ts (bloqueado p"
+      "norm_label": "todo: una vez que `supabase gen types` genere lib/types/database.ts (bloqueado p",
+      "id": "lib_utils_order_rationale_1"
     },
     {
       "label": "slug.test.ts",
@@ -189,9 +329,9 @@
       "source_file": "lib/utils/slug.test.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "lib_utils_slug_test",
       "community": 30,
-      "norm_label": "slug.test.ts"
+      "norm_label": "slug.test.ts",
+      "id": "lib_utils_slug_test"
     },
     {
       "label": "slug.ts",
@@ -199,9 +339,9 @@
       "source_file": "lib/utils/slug.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "lib_utils_slug",
       "community": 30,
-      "norm_label": "slug.ts"
+      "norm_label": "slug.ts",
+      "id": "lib_utils_slug"
     },
     {
       "label": "slugify()",
@@ -209,9 +349,9 @@
       "source_file": "lib/utils/slug.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "lib_utils_slug_slugify",
       "community": 30,
-      "norm_label": "slugify()"
+      "norm_label": "slugify()",
+      "id": "lib_utils_slug_slugify"
     },
     {
       "label": "package.json",
@@ -1789,7 +1929,7 @@
       "source_file": "components/ui/badge.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 29,
+      "community": 6,
       "norm_label": "badge.tsx",
       "id": "components_ui_badge"
     },
@@ -1799,7 +1939,7 @@
       "source_file": "components/ui/badge.tsx",
       "source_location": "L7",
       "_origin": "ast",
-      "community": 29,
+      "community": 6,
       "norm_label": "badgevariants",
       "id": "components_ui_badge_badgevariants"
     },
@@ -1809,7 +1949,7 @@
       "source_file": "components/ui/badge.tsx",
       "source_location": "L30",
       "_origin": "ast",
-      "community": 29,
+      "community": 6,
       "norm_label": "badge()",
       "id": "components_ui_badge_badge"
     },
@@ -1819,7 +1959,7 @@
       "source_file": "components/ui/button.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 6,
+      "community": 29,
       "norm_label": "button.tsx",
       "id": "components_ui_button"
     },
@@ -1829,7 +1969,7 @@
       "source_file": "components/ui/button.tsx",
       "source_location": "L6",
       "_origin": "ast",
-      "community": 6,
+      "community": 29,
       "norm_label": "buttonvariants",
       "id": "components_ui_button_buttonvariants"
     },
@@ -1839,7 +1979,7 @@
       "source_file": "components/ui/button.tsx",
       "source_location": "L43",
       "_origin": "ast",
-      "community": 6,
+      "community": 29,
       "norm_label": "button()",
       "id": "components_ui_button_button"
     },
@@ -1929,7 +2069,7 @@
       "source_file": "components/ui/dialog.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 6,
+      "community": 29,
       "norm_label": "dialog.tsx",
       "id": "components_ui_dialog"
     },
@@ -1939,7 +2079,7 @@
       "source_file": "components/ui/dialog.tsx",
       "source_location": "L10",
       "_origin": "ast",
-      "community": 6,
+      "community": 29,
       "norm_label": "dialog()",
       "id": "components_ui_dialog_dialog"
     },
@@ -1949,7 +2089,7 @@
       "source_file": "components/ui/dialog.tsx",
       "source_location": "L14",
       "_origin": "ast",
-      "community": 6,
+      "community": 29,
       "norm_label": "dialogtrigger()",
       "id": "components_ui_dialog_dialogtrigger"
     },
@@ -1959,7 +2099,7 @@
       "source_file": "components/ui/dialog.tsx",
       "source_location": "L18",
       "_origin": "ast",
-      "community": 6,
+      "community": 29,
       "norm_label": "dialogportal()",
       "id": "components_ui_dialog_dialogportal"
     },
@@ -1969,7 +2109,7 @@
       "source_file": "components/ui/dialog.tsx",
       "source_location": "L22",
       "_origin": "ast",
-      "community": 6,
+      "community": 29,
       "norm_label": "dialogclose()",
       "id": "components_ui_dialog_dialogclose"
     },
@@ -1979,7 +2119,7 @@
       "source_file": "components/ui/dialog.tsx",
       "source_location": "L26",
       "_origin": "ast",
-      "community": 6,
+      "community": 29,
       "norm_label": "dialogoverlay()",
       "id": "components_ui_dialog_dialogoverlay"
     },
@@ -1989,7 +2129,7 @@
       "source_file": "components/ui/dialog.tsx",
       "source_location": "L42",
       "_origin": "ast",
-      "community": 6,
+      "community": 29,
       "norm_label": "dialogcontent()",
       "id": "components_ui_dialog_dialogcontent"
     },
@@ -1999,7 +2139,7 @@
       "source_file": "components/ui/dialog.tsx",
       "source_location": "L83",
       "_origin": "ast",
-      "community": 6,
+      "community": 29,
       "norm_label": "dialogheader()",
       "id": "components_ui_dialog_dialogheader"
     },
@@ -2009,7 +2149,7 @@
       "source_file": "components/ui/dialog.tsx",
       "source_location": "L93",
       "_origin": "ast",
-      "community": 6,
+      "community": 29,
       "norm_label": "dialogfooter()",
       "id": "components_ui_dialog_dialogfooter"
     },
@@ -2019,7 +2159,7 @@
       "source_file": "components/ui/dialog.tsx",
       "source_location": "L120",
       "_origin": "ast",
-      "community": 6,
+      "community": 29,
       "norm_label": "dialogtitle()",
       "id": "components_ui_dialog_dialogtitle"
     },
@@ -2029,7 +2169,7 @@
       "source_file": "components/ui/dialog.tsx",
       "source_location": "L133",
       "_origin": "ast",
-      "community": 6,
+      "community": 29,
       "norm_label": "dialogdescription()",
       "id": "components_ui_dialog_dialogdescription"
     },
@@ -2926,15 +3066,181 @@
   ],
   "links": [
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/supabase/client.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "lib_supabase_client",
+      "target": "lib_supabase_client_createclient",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/supabase/client.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "lib_supabase_client_rationale_2",
+      "target": "lib_supabase_client",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/supabase/middleware.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "lib_supabase_middleware",
+      "target": "lib_supabase_middleware_ispublicroute",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/supabase/middleware.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "lib_supabase_middleware",
+      "target": "lib_supabase_middleware_public_exact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/supabase/middleware.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "lib_supabase_middleware",
+      "target": "lib_supabase_middleware_public_prefixes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/supabase/middleware.ts",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "lib_supabase_middleware",
+      "target": "lib_supabase_middleware_updatesession",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "middleware.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "middleware",
+      "target": "lib_supabase_middleware",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/supabase/middleware.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "lib_supabase_middleware_ispublicroute",
+      "target": "lib_supabase_middleware_public_prefixes"
+    },
+    {
+      "relation": "references",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/supabase/middleware.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "lib_supabase_middleware_ispublicroute",
+      "target": "lib_supabase_middleware_public_exact"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/supabase/middleware.ts",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "lib_supabase_middleware_updatesession",
+      "target": "lib_supabase_middleware_ispublicroute",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "middleware.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "middleware",
+      "target": "lib_supabase_middleware_updatesession",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "middleware.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "middleware_middleware",
+      "target": "lib_supabase_middleware_updatesession"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/supabase/server.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "lib_supabase_server",
+      "target": "lib_supabase_server_createclient",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/supabase/server.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "lib_supabase_server_rationale_3",
+      "target": "lib_supabase_server",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "middleware.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "middleware",
+      "target": "middleware_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "middleware.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "middleware",
+      "target": "middleware_middleware",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "lib/utils/currency.test.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_currency_test",
-      "target": "lib_utils_currency",
-      "confidence_score": 1.0
+      "target": "lib_utils_currency"
     },
     {
       "relation": "imports",
@@ -2943,9 +3249,9 @@
       "source_file": "lib/utils/currency.test.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_currency_test",
-      "target": "lib_utils_currency_formatcurrency",
-      "confidence_score": 1.0
+      "target": "lib_utils_currency_formatcurrency"
     },
     {
       "relation": "contains",
@@ -2953,9 +3259,9 @@
       "source_file": "lib/utils/currency.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_currency",
-      "target": "lib_utils_currency_currency_symbols",
-      "confidence_score": 1.0
+      "target": "lib_utils_currency_currency_symbols"
     },
     {
       "relation": "contains",
@@ -2963,9 +3269,9 @@
       "source_file": "lib/utils/currency.ts",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_currency",
-      "target": "lib_utils_currency_formatcurrency",
-      "confidence_score": 1.0
+      "target": "lib_utils_currency_formatcurrency"
     },
     {
       "relation": "imports_from",
@@ -2974,9 +3280,9 @@
       "source_file": "lib/utils/errors.test.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_errors_test",
-      "target": "lib_utils_errors",
-      "confidence_score": 1.0
+      "target": "lib_utils_errors"
     },
     {
       "relation": "imports",
@@ -2985,9 +3291,9 @@
       "source_file": "lib/utils/errors.test.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_errors_test",
-      "target": "lib_utils_errors_mapsupabaseerror",
-      "confidence_score": 1.0
+      "target": "lib_utils_errors_mapsupabaseerror"
     },
     {
       "relation": "contains",
@@ -2995,9 +3301,9 @@
       "source_file": "lib/utils/errors.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_errors",
-      "target": "lib_utils_errors_known_code_messages",
-      "confidence_score": 1.0
+      "target": "lib_utils_errors_known_code_messages"
     },
     {
       "relation": "contains",
@@ -3005,9 +3311,9 @@
       "source_file": "lib/utils/errors.ts",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_errors",
-      "target": "lib_utils_errors_mapsupabaseerror",
-      "confidence_score": 1.0
+      "target": "lib_utils_errors_mapsupabaseerror"
     },
     {
       "relation": "contains",
@@ -3015,9 +3321,9 @@
       "source_file": "lib/utils/errors.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_errors",
-      "target": "lib_utils_errors_supabaselikeerror",
-      "confidence_score": 1.0
+      "target": "lib_utils_errors_supabaselikeerror"
     },
     {
       "relation": "imports_from",
@@ -3026,9 +3332,9 @@
       "source_file": "lib/utils/order.test.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_order_test",
-      "target": "lib_utils_order",
-      "confidence_score": 1.0
+      "target": "lib_utils_order"
     },
     {
       "relation": "imports",
@@ -3037,9 +3343,9 @@
       "source_file": "lib/utils/order.test.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_order_test",
-      "target": "lib_utils_order_getnextallowedstatuses",
-      "confidence_score": 1.0
+      "target": "lib_utils_order_getnextallowedstatuses"
     },
     {
       "relation": "imports",
@@ -3048,9 +3354,9 @@
       "source_file": "lib/utils/order.test.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_order_test",
-      "target": "lib_utils_order_getstatuslabel",
-      "confidence_score": 1.0
+      "target": "lib_utils_order_getstatuslabel"
     },
     {
       "relation": "imports",
@@ -3059,9 +3365,9 @@
       "source_file": "lib/utils/order.test.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_order_test",
-      "target": "lib_utils_order_isterminalstatus",
-      "confidence_score": 1.0
+      "target": "lib_utils_order_isterminalstatus"
     },
     {
       "relation": "contains",
@@ -3069,9 +3375,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L30",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_order",
-      "target": "lib_utils_order_getnextallowedstatuses",
-      "confidence_score": 1.0
+      "target": "lib_utils_order_getnextallowedstatuses"
     },
     {
       "relation": "contains",
@@ -3079,9 +3385,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L38",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_order",
-      "target": "lib_utils_order_getstatuslabel",
-      "confidence_score": 1.0
+      "target": "lib_utils_order_getstatuslabel"
     },
     {
       "relation": "contains",
@@ -3089,9 +3395,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L34",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_order",
-      "target": "lib_utils_order_isterminalstatus",
-      "confidence_score": 1.0
+      "target": "lib_utils_order_isterminalstatus"
     },
     {
       "relation": "contains",
@@ -3099,9 +3405,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_order",
-      "target": "lib_utils_order_orderstatus",
-      "confidence_score": 1.0
+      "target": "lib_utils_order_orderstatus"
     },
     {
       "relation": "contains",
@@ -3109,9 +3415,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L21",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_order",
-      "target": "lib_utils_order_status_labels",
-      "confidence_score": 1.0
+      "target": "lib_utils_order_status_labels"
     },
     {
       "relation": "contains",
@@ -3119,9 +3425,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_order",
-      "target": "lib_utils_order_transitions",
-      "confidence_score": 1.0
+      "target": "lib_utils_order_transitions"
     },
     {
       "relation": "rationale_for",
@@ -3129,9 +3435,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_order_rationale_1",
-      "target": "lib_utils_order",
-      "confidence_score": 1.0
+      "target": "lib_utils_order"
     },
     {
       "relation": "imports_from",
@@ -3140,9 +3446,9 @@
       "source_file": "lib/utils/slug.test.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_slug_test",
-      "target": "lib_utils_slug",
-      "confidence_score": 1.0
+      "target": "lib_utils_slug"
     },
     {
       "relation": "imports",
@@ -3151,9 +3457,9 @@
       "source_file": "lib/utils/slug.test.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_slug_test",
-      "target": "lib_utils_slug_slugify",
-      "confidence_score": 1.0
+      "target": "lib_utils_slug_slugify"
     },
     {
       "relation": "contains",
@@ -3161,9 +3467,9 @@
       "source_file": "lib/utils/slug.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_slug",
-      "target": "lib_utils_slug_slugify",
-      "confidence_score": 1.0
+      "target": "lib_utils_slug_slugify"
     },
     {
       "relation": "contains",
@@ -6334,5 +6640,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "e39506f9ee83aa2d53b4a2fbe194f1c91fa95f60"
+  "built_at_commit": "5b4c95dfa7ceed0b0ff23cb8257fd4bd0f9014c9"
 }

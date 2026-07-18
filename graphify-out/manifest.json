@@ -1,8 +1,8 @@
 {
   "app/layout.tsx": {
-    "mtime": 1784410119.5765724,
-    "ast_hash": "94c34ef68b3949a75807a0211ec2273c",
-    "semantic_hash": "94c34ef68b3949a75807a0211ec2273c"
+    "mtime": 1784413563.9454107,
+    "ast_hash": "866a08b21957844a2181f5988497598a",
+    "semantic_hash": ""
   },
   "app/page.tsx": {
     "mtime": 1784410119.5765703,
@@ -269,9 +269,19 @@
     "ast_hash": "5354d6cdd1d1d2f7b4815ae6be0edc40",
     "semantic_hash": ""
   },
-  "middleware.ts": {
-    "mtime": 1784413498.6214256,
-    "ast_hash": "bf4f39983143e9c188259640e99b73b0",
+  "app/(auth)/login/page.tsx": {
+    "mtime": 1784413593.38097,
+    "ast_hash": "e9e0c30bf30dba15b38bd9170f814469",
+    "semantic_hash": ""
+  },
+  "app/(auth)/register/page.tsx": {
+    "mtime": 1784413579.177107,
+    "ast_hash": "aadf9412539125af716154d153d85b56",
+    "semantic_hash": ""
+  },
+  "proxy.ts": {
+    "mtime": 1784413680.429601,
+    "ast_hash": "b1890da184641df6980231a1cd53ca51",
     "semantic_hash": ""
   }
 }

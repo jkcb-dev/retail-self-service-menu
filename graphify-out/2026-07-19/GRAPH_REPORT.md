@@ -1,16 +1,16 @@
 # Graph Report - menu-platform  (2026-07-19)
 
 ## Corpus Check
-- 46 files · ~17,283 words
+- 50 files · ~17,625 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 292 nodes · 329 edges · 31 communities (20 shown, 11 thin omitted)
+- 306 nodes · 345 edges · 34 communities (22 shown, 12 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `e39506f9`
+- Built from commit: `5b4c95df`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -42,6 +42,9 @@
 - currency.ts
 - badge.tsx
 - slug.ts
+- middleware.ts
+- client.ts
+- server.ts
 
 ## God Nodes (most connected - your core abstractions)
 1. `cn()` - 55 edges
@@ -56,21 +59,21 @@
 10. `graphify reference: query, path, explain` - 5 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Badge()` --calls--> `cn()`  [EXTRACTED]
-  components/ui/badge.tsx → lib/utils.ts
-- `Card()` --calls--> `cn()`  [EXTRACTED]
-  components/ui/card.tsx → lib/utils.ts
-- `CardHeader()` --calls--> `cn()`  [EXTRACTED]
-  components/ui/card.tsx → lib/utils.ts
-- `CardTitle()` --calls--> `cn()`  [EXTRACTED]
-  components/ui/card.tsx → lib/utils.ts
-- `CardDescription()` --calls--> `cn()`  [EXTRACTED]
-  components/ui/card.tsx → lib/utils.ts
+- `DialogOverlay()` --calls--> `cn()`  [EXTRACTED]
+  components/ui/dialog.tsx → lib/utils.ts
+- `DialogContent()` --calls--> `cn()`  [EXTRACTED]
+  components/ui/dialog.tsx → lib/utils.ts
+- `DialogHeader()` --calls--> `cn()`  [EXTRACTED]
+  components/ui/dialog.tsx → lib/utils.ts
+- `DialogFooter()` --calls--> `cn()`  [EXTRACTED]
+  components/ui/dialog.tsx → lib/utils.ts
+- `DialogTitle()` --calls--> `cn()`  [EXTRACTED]
+  components/ui/dialog.tsx → lib/utils.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (31 total, 11 thin omitted)
+## Communities (34 total, 12 thin omitted)
 
 ### Community 0 - "devDependencies"
 Cohesion: 0.07
@@ -97,8 +100,8 @@ Cohesion: 0.40
 Nodes (3): geistMono, geistSans, metadata
 
 ### Community 6 - "cn"
-Cohesion: 0.06
-Nodes (45): Button(), buttonVariants, Card(), CardAction(), CardContent(), CardDescription(), CardFooter(), CardHeader() (+37 more)
+Cohesion: 0.07
+Nodes (39): Badge(), badgeVariants, Card(), CardAction(), CardContent(), CardDescription(), CardFooter(), CardHeader() (+31 more)
 
 ### Community 11 - "What You Must Do When Invoked"
 Cohesion: 0.08
@@ -136,22 +139,30 @@ Nodes (3): For --cluster-only, For --update (incremental re-extraction), graphif
 Cohesion: 0.50
 Nodes (3): KNOWN_CODE_MESSAGES, mapSupabaseError(), SupabaseLikeError
 
+### Community 29 - "badge.tsx"
+Cohesion: 0.16
+Nodes (8): Button(), buttonVariants, DialogContent(), DialogDescription(), DialogFooter(), DialogHeader(), DialogOverlay(), DialogTitle()
+
+### Community 31 - "middleware.ts"
+Cohesion: 0.43
+Nodes (6): isPublicRoute(), PUBLIC_EXACT, PUBLIC_PREFIXES, updateSession(), config, middleware()
+
 ## Knowledge Gaps
-- **135 isolated node(s):** `CURRENCY_SYMBOLS`, `SupabaseLikeError`, `KNOWN_CODE_MESSAGES`, `OrderStatus`, `TRANSITIONS` (+130 more)
+- **136 isolated node(s):** `config`, `CURRENCY_SYMBOLS`, `SupabaseLikeError`, `KNOWN_CODE_MESSAGES`, `OrderStatus` (+131 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **11 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **12 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `cn()` connect `cn` to `badge.tsx`?**
-  _High betweenness centrality (0.043) - this node is a cross-community bridge._
+  _High betweenness centrality (0.039) - this node is a cross-community bridge._
 - **Why does `dependencies` connect `dependencies` to `package.json`?**
-  _High betweenness centrality (0.035) - this node is a cross-community bridge._
+  _High betweenness centrality (0.032) - this node is a cross-community bridge._
 - **Why does `devDependencies` connect `devDependencies` to `package.json`?**
-  _High betweenness centrality (0.035) - this node is a cross-community bridge._
-- **What connects `CURRENCY_SYMBOLS`, `SupabaseLikeError`, `KNOWN_CODE_MESSAGES` to the rest of the system?**
-  _135 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _High betweenness centrality (0.032) - this node is a cross-community bridge._
+- **What connects `config`, `CURRENCY_SYMBOLS`, `SupabaseLikeError` to the rest of the system?**
+  _136 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `devDependencies` be split into smaller, more focused modules?**
   _Cohesion score 0.06896551724137931 - nodes in this community are weakly interconnected._
 - **Should `compilerOptions` be split into smaller, more focused modules?**

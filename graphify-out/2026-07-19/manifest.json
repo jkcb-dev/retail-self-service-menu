@@ -253,5 +253,25 @@
     "mtime": 1784410829.0284407,
     "ast_hash": "e540ab9a861c7fe14d8cb3c391b3a856",
     "semantic_hash": ""
+  },
+  "lib/supabase/client.ts": {
+    "mtime": 1784413480.5242686,
+    "ast_hash": "92478d7bef7f33cf549b0a3d27dd97f6",
+    "semantic_hash": ""
+  },
+  "lib/supabase/middleware.ts": {
+    "mtime": 1784413494.36828,
+    "ast_hash": "5f66c8afdda1609568ac9fc01ef4d9be",
+    "semantic_hash": ""
+  },
+  "lib/supabase/server.ts": {
+    "mtime": 1784413487.0006273,
+    "ast_hash": "5354d6cdd1d1d2f7b4815ae6be0edc40",
+    "semantic_hash": ""
+  },
+  "middleware.ts": {
+    "mtime": 1784413498.6214256,
+    "ast_hash": "bf4f39983143e9c188259640e99b73b0",
+    "semantic_hash": ""
   }
 }

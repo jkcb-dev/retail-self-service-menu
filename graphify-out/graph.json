@@ -4,14 +4,144 @@
   "graph": {},
   "nodes": [
     {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "app/(auth)/login/page.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_auth_login_page",
+      "community": 34,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "LoginForm()",
+      "file_type": "code",
+      "source_file": "app/(auth)/login/page.tsx",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "app_auth_login_page_loginform",
+      "community": 34,
+      "norm_label": "loginform()"
+    },
+    {
+      "label": "LoginPage()",
+      "file_type": "code",
+      "source_file": "app/(auth)/login/page.tsx",
+      "source_location": "L87",
+      "_origin": "ast",
+      "id": "app_auth_login_page_loginpage",
+      "community": 34,
+      "norm_label": "loginpage()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "app/(auth)/register/page.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_auth_register_page",
+      "community": 36,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "RegisterPage()",
+      "file_type": "code",
+      "source_file": "app/(auth)/register/page.tsx",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "app_auth_register_page_registerpage",
+      "community": 36,
+      "norm_label": "registerpage()"
+    },
+    {
+      "label": "layout.tsx",
+      "file_type": "code",
+      "source_file": "app/layout.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_layout",
+      "community": 5,
+      "norm_label": "layout.tsx"
+    },
+    {
+      "label": "geistSans",
+      "file_type": "code",
+      "source_file": "app/layout.tsx",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "app_layout_geistsans",
+      "community": 5,
+      "norm_label": "geistsans"
+    },
+    {
+      "label": "geistMono",
+      "file_type": "code",
+      "source_file": "app/layout.tsx",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "app_layout_geistmono",
+      "community": 5,
+      "norm_label": "geistmono"
+    },
+    {
+      "label": "metadata",
+      "file_type": "code",
+      "source_file": "app/layout.tsx",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "app_layout_metadata",
+      "community": 5,
+      "norm_label": "metadata"
+    },
+    {
+      "label": "RootLayout()",
+      "file_type": "code",
+      "source_file": "app/layout.tsx",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "app_layout_rootlayout",
+      "community": 5,
+      "norm_label": "rootlayout()"
+    },
+    {
+      "label": "proxy.ts",
+      "file_type": "code",
+      "source_file": "proxy.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "proxy",
+      "community": 35,
+      "norm_label": "proxy.ts"
+    },
+    {
+      "label": "proxy()",
+      "file_type": "code",
+      "source_file": "proxy.ts",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "proxy_proxy",
+      "community": 35,
+      "norm_label": "proxy()"
+    },
+    {
+      "label": "config",
+      "file_type": "code",
+      "source_file": "proxy.ts",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "proxy_config",
+      "community": 35,
+      "norm_label": "config"
+    },
+    {
       "label": "client.ts",
       "file_type": "code",
       "source_file": "lib/supabase/client.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "lib_supabase_client",
       "community": 32,
-      "norm_label": "client.ts"
+      "norm_label": "client.ts",
+      "id": "lib_supabase_client"
     },
     {
       "label": "createClient()",
@@ -19,9 +149,9 @@
       "source_file": "lib/supabase/client.ts",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "lib_supabase_client_createclient",
       "community": 32,
-      "norm_label": "createclient()"
+      "norm_label": "createclient()",
+      "id": "lib_supabase_client_createclient"
     },
     {
       "label": "TODO: agregar `import type { Database } from \"@/lib/types/database\"` y tipar",
@@ -29,9 +159,9 @@
       "source_file": "lib/supabase/client.ts",
       "source_location": "L2",
       "_origin": "ast",
-      "id": "lib_supabase_client_rationale_2",
       "community": 32,
-      "norm_label": "todo: agregar `import type { database } from \"@/lib/types/database\"` y tipar"
+      "norm_label": "todo: agregar `import type { database } from \"@/lib/types/database\"` y tipar",
+      "id": "lib_supabase_client_rationale_2"
     },
     {
       "label": "middleware.ts",
@@ -39,9 +169,9 @@
       "source_file": "lib/supabase/middleware.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "lib_supabase_middleware",
       "community": 31,
-      "norm_label": "middleware.ts"
+      "norm_label": "middleware.ts",
+      "id": "lib_supabase_middleware"
     },
     {
       "label": "PUBLIC_PREFIXES",
@@ -49,9 +179,9 @@
       "source_file": "lib/supabase/middleware.ts",
       "source_location": "L4",
       "_origin": "ast",
-      "id": "lib_supabase_middleware_public_prefixes",
       "community": 31,
-      "norm_label": "public_prefixes"
+      "norm_label": "public_prefixes",
+      "id": "lib_supabase_middleware_public_prefixes"
     },
     {
       "label": "PUBLIC_EXACT",
@@ -59,9 +189,9 @@
       "source_file": "lib/supabase/middleware.ts",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "lib_supabase_middleware_public_exact",
       "community": 31,
-      "norm_label": "public_exact"
+      "norm_label": "public_exact",
+      "id": "lib_supabase_middleware_public_exact"
     },
     {
       "label": "isPublicRoute()",
@@ -69,9 +199,9 @@
       "source_file": "lib/supabase/middleware.ts",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "lib_supabase_middleware_ispublicroute",
       "community": 31,
-      "norm_label": "ispublicroute()"
+      "norm_label": "ispublicroute()",
+      "id": "lib_supabase_middleware_ispublicroute"
     },
     {
       "label": "updateSession()",
@@ -79,9 +209,9 @@
       "source_file": "lib/supabase/middleware.ts",
       "source_location": "L12",
       "_origin": "ast",
-      "id": "lib_supabase_middleware_updatesession",
       "community": 31,
-      "norm_label": "updatesession()"
+      "norm_label": "updatesession()",
+      "id": "lib_supabase_middleware_updatesession"
     },
     {
       "label": "server.ts",
@@ -89,9 +219,9 @@
       "source_file": "lib/supabase/server.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "lib_supabase_server",
       "community": 33,
-      "norm_label": "server.ts"
+      "norm_label": "server.ts",
+      "id": "lib_supabase_server"
     },
     {
       "label": "createClient()",
@@ -99,9 +229,9 @@
       "source_file": "lib/supabase/server.ts",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "lib_supabase_server_createclient",
       "community": 33,
-      "norm_label": "createclient()"
+      "norm_label": "createclient()",
+      "id": "lib_supabase_server_createclient"
     },
     {
       "label": "TODO: agregar `import type { Database } from \"@/lib/types/database\"` y tipar",
@@ -109,39 +239,9 @@
       "source_file": "lib/supabase/server.ts",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "lib_supabase_server_rationale_3",
       "community": 33,
-      "norm_label": "todo: agregar `import type { database } from \"@/lib/types/database\"` y tipar"
-    },
-    {
-      "label": "middleware.ts",
-      "file_type": "code",
-      "source_file": "middleware.ts",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "middleware",
-      "community": 31,
-      "norm_label": "middleware.ts"
-    },
-    {
-      "label": "middleware()",
-      "file_type": "code",
-      "source_file": "middleware.ts",
-      "source_location": "L4",
-      "_origin": "ast",
-      "id": "middleware_middleware",
-      "community": 31,
-      "norm_label": "middleware()"
-    },
-    {
-      "label": "config",
-      "file_type": "code",
-      "source_file": "middleware.ts",
-      "source_location": "L8",
-      "_origin": "ast",
-      "id": "middleware_config",
-      "community": 31,
-      "norm_label": "config"
+      "norm_label": "todo: agregar `import type { database } from \"@/lib/types/database\"` y tipar",
+      "id": "lib_supabase_server_rationale_3"
     },
     {
       "label": "currency.test.ts",
@@ -2624,56 +2724,6 @@
       "id": "lib_utils_cn"
     },
     {
-      "label": "layout.tsx",
-      "file_type": "code",
-      "source_file": "app/layout.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 5,
-      "norm_label": "layout.tsx",
-      "id": "app_layout"
-    },
-    {
-      "label": "geistSans",
-      "file_type": "code",
-      "source_file": "app/layout.tsx",
-      "source_location": "L5",
-      "_origin": "ast",
-      "community": 5,
-      "norm_label": "geistsans",
-      "id": "app_layout_geistsans"
-    },
-    {
-      "label": "geistMono",
-      "file_type": "code",
-      "source_file": "app/layout.tsx",
-      "source_location": "L10",
-      "_origin": "ast",
-      "community": 5,
-      "norm_label": "geistmono",
-      "id": "app_layout_geistmono"
-    },
-    {
-      "label": "metadata",
-      "file_type": "code",
-      "source_file": "app/layout.tsx",
-      "source_location": "L15",
-      "_origin": "ast",
-      "community": 5,
-      "norm_label": "metadata",
-      "id": "app_layout_metadata"
-    },
-    {
-      "label": "RootLayout()",
-      "file_type": "code",
-      "source_file": "app/layout.tsx",
-      "source_location": "L20",
-      "_origin": "ast",
-      "community": 5,
-      "norm_label": "rootlayout()",
-      "id": "app_layout_rootlayout"
-    },
-    {
       "label": "page.tsx",
       "file_type": "code",
       "source_file": "app/page.tsx",
@@ -3068,12 +3118,102 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "app/(auth)/login/page.tsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "app_auth_login_page",
+      "target": "app_auth_login_page_loginform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(auth)/login/page.tsx",
+      "source_location": "L87",
+      "weight": 1.0,
+      "source": "app_auth_login_page",
+      "target": "app_auth_login_page_loginpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(auth)/register/page.tsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "app_auth_register_page",
+      "target": "app_auth_register_page_registerpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/layout.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "app_layout",
+      "target": "app_layout_geistmono",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/layout.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "app_layout",
+      "target": "app_layout_geistsans",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/layout.tsx",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "app_layout",
+      "target": "app_layout_metadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/layout.tsx",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "app_layout",
+      "target": "app_layout_rootlayout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "proxy.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "proxy",
+      "target": "proxy_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "proxy.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "proxy",
+      "target": "proxy_proxy",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "lib/supabase/client.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_supabase_client",
-      "target": "lib_supabase_client_createclient",
-      "confidence_score": 1.0
+      "target": "lib_supabase_client_createclient"
     },
     {
       "relation": "rationale_for",
@@ -3081,9 +3221,9 @@
       "source_file": "lib/supabase/client.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_supabase_client_rationale_2",
-      "target": "lib_supabase_client",
-      "confidence_score": 1.0
+      "target": "lib_supabase_client"
     },
     {
       "relation": "contains",
@@ -3091,9 +3231,9 @@
       "source_file": "lib/supabase/middleware.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_supabase_middleware",
-      "target": "lib_supabase_middleware_ispublicroute",
-      "confidence_score": 1.0
+      "target": "lib_supabase_middleware_ispublicroute"
     },
     {
       "relation": "contains",
@@ -3101,9 +3241,9 @@
       "source_file": "lib/supabase/middleware.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_supabase_middleware",
-      "target": "lib_supabase_middleware_public_exact",
-      "confidence_score": 1.0
+      "target": "lib_supabase_middleware_public_exact"
     },
     {
       "relation": "contains",
@@ -3111,9 +3251,9 @@
       "source_file": "lib/supabase/middleware.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_supabase_middleware",
-      "target": "lib_supabase_middleware_public_prefixes",
-      "confidence_score": 1.0
+      "target": "lib_supabase_middleware_public_prefixes"
     },
     {
       "relation": "contains",
@@ -3121,20 +3261,9 @@
       "source_file": "lib/supabase/middleware.ts",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_supabase_middleware",
-      "target": "lib_supabase_middleware_updatesession",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "middleware.ts",
-      "source_location": "L2",
-      "weight": 1.0,
-      "source": "middleware",
-      "target": "lib_supabase_middleware",
-      "confidence_score": 1.0
+      "target": "lib_supabase_middleware_updatesession"
     },
     {
       "relation": "references",
@@ -3165,31 +3294,9 @@
       "source_file": "lib/supabase/middleware.ts",
       "source_location": "L41",
       "weight": 1.0,
-      "source": "lib_supabase_middleware_updatesession",
-      "target": "lib_supabase_middleware_ispublicroute",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "middleware.ts",
-      "source_location": "L2",
-      "weight": 1.0,
-      "source": "middleware",
-      "target": "lib_supabase_middleware_updatesession",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "middleware.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "source": "middleware_middleware",
-      "target": "lib_supabase_middleware_updatesession"
+      "source": "lib_supabase_middleware_updatesession",
+      "target": "lib_supabase_middleware_ispublicroute"
     },
     {
       "relation": "contains",
@@ -3197,9 +3304,9 @@
       "source_file": "lib/supabase/server.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_supabase_server",
-      "target": "lib_supabase_server_createclient",
-      "confidence_score": 1.0
+      "target": "lib_supabase_server_createclient"
     },
     {
       "relation": "rationale_for",
@@ -3207,29 +3314,9 @@
       "source_file": "lib/supabase/server.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_supabase_server_rationale_3",
-      "target": "lib_supabase_server",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "middleware.ts",
-      "source_location": "L8",
-      "weight": 1.0,
-      "source": "middleware",
-      "target": "middleware_config",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "middleware.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "source": "middleware",
-      "target": "middleware_middleware",
-      "confidence_score": 1.0
+      "target": "lib_supabase_server"
     },
     {
       "relation": "imports_from",
@@ -6250,46 +6337,6 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "app/layout.tsx",
-      "source_location": "L10",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_layout",
-      "target": "app_layout_geistmono"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/layout.tsx",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_layout",
-      "target": "app_layout_geistsans"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/layout.tsx",
-      "source_location": "L15",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_layout",
-      "target": "app_layout_metadata"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/layout.tsx",
-      "source_location": "L20",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_layout",
-      "target": "app_layout_rootlayout"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
       "source_file": "app/page.tsx",
       "source_location": "L3",
       "weight": 1.0,
@@ -6640,5 +6687,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "5b4c95dfa7ceed0b0ff23cb8257fd4bd0f9014c9"
+  "built_at_commit": "854ef87b79d69108a7adf10c9efd55dd734e3611"
 }
