@@ -340,8 +340,8 @@
     "semantic_hash": ""
   },
   "components/dashboard/CreateRestaurantForm.tsx": {
-    "mtime": 1784461973.4153304,
-    "ast_hash": "766328fd4bb61dcb72a5795a97fc320a",
+    "mtime": 1784462720.2506728,
+    "ast_hash": "04bbcf60a9b0d680a95dafc49a33e3af",
     "semantic_hash": ""
   },
   "components/dashboard/RestaurantMembershipProvider.tsx": {
@@ -352,6 +352,21 @@
   "components/dashboard/SignOutButton.tsx": {
     "mtime": 1784461849.0320115,
     "ast_hash": "52f7f24f787c1e0d0cb310e9d62c132e",
+    "semantic_hash": ""
+  },
+  "app/(dashboard)/[restaurantSlug]/menu/categories/page.tsx": {
+    "mtime": 1784462363.7700233,
+    "ast_hash": "0dbddc24d9faa321aa3adcca52824cab",
+    "semantic_hash": ""
+  },
+  "app/(dashboard)/[restaurantSlug]/menu/page.tsx": {
+    "mtime": 1784462510.5658596,
+    "ast_hash": "88d254b8e5840d0efb875477febe343e",
+    "semantic_hash": ""
+  },
+  "app/(dashboard)/[restaurantSlug]/menu/products/[id]/page.tsx": {
+    "mtime": 1784462705.0120332,
+    "ast_hash": "0a3bbba9f67da163cad0f135c38be702",
     "semantic_hash": ""
   }
 }

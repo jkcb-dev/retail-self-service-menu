@@ -4,84 +4,94 @@
   "graph": {},
   "nodes": [
     {
-      "label": "layout.tsx",
+      "label": "page.tsx",
       "file_type": "code",
-      "source_file": "app/(dashboard)/[restaurantSlug]/layout.tsx",
+      "source_file": "app/(dashboard)/[restaurantSlug]/menu/categories/page.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "app_dashboard_restaurantslug_layout",
-      "community": 3,
-      "norm_label": "layout.tsx"
+      "id": "app_dashboard_restaurantslug_menu_categories_page",
+      "community": 38,
+      "norm_label": "page.tsx"
     },
     {
-      "label": "RestaurantLayout()",
+      "label": "Category",
       "file_type": "code",
-      "source_file": "app/(dashboard)/[restaurantSlug]/layout.tsx",
-      "source_location": "L5",
+      "source_file": "app/(dashboard)/[restaurantSlug]/menu/categories/page.tsx",
+      "source_location": "L26",
       "_origin": "ast",
-      "id": "app_dashboard_restaurantslug_layout_restaurantlayout",
-      "community": 3,
-      "norm_label": "restaurantlayout()"
+      "id": "app_dashboard_restaurantslug_menu_categories_page_category",
+      "community": 38,
+      "norm_label": "category"
+    },
+    {
+      "label": "CategoriesPage()",
+      "file_type": "code",
+      "source_file": "app/(dashboard)/[restaurantSlug]/menu/categories/page.tsx",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "app_dashboard_restaurantslug_menu_categories_page_categoriespage",
+      "community": 38,
+      "norm_label": "categoriespage()"
     },
     {
       "label": "page.tsx",
       "file_type": "code",
-      "source_file": "app/(dashboard)/dashboard/page.tsx",
+      "source_file": "app/(dashboard)/[restaurantSlug]/menu/page.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "app_dashboard_dashboard_page",
-      "community": 13,
+      "id": "app_dashboard_restaurantslug_menu_page",
+      "community": 39,
       "norm_label": "page.tsx"
     },
     {
-      "label": "DashboardPage()",
+      "label": "Product",
       "file_type": "code",
-      "source_file": "app/(dashboard)/dashboard/page.tsx",
-      "source_location": "L13",
+      "source_file": "app/(dashboard)/[restaurantSlug]/menu/page.tsx",
+      "source_location": "L18",
       "_origin": "ast",
-      "id": "app_dashboard_dashboard_page_dashboardpage",
-      "community": 13,
-      "norm_label": "dashboardpage()"
+      "id": "app_dashboard_restaurantslug_menu_page_product",
+      "community": 39,
+      "norm_label": "product"
     },
     {
-      "label": "layout.tsx",
+      "label": "MenuPage()",
       "file_type": "code",
-      "source_file": "app/(dashboard)/layout.tsx",
+      "source_file": "app/(dashboard)/[restaurantSlug]/menu/page.tsx",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "app_dashboard_restaurantslug_menu_page_menupage",
+      "community": 39,
+      "norm_label": "menupage()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "app/(dashboard)/[restaurantSlug]/menu/products/[id]/page.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "app_dashboard_layout",
-      "community": 32,
-      "norm_label": "layout.tsx"
+      "id": "app_dashboard_restaurantslug_menu_products_id_page",
+      "community": 40,
+      "norm_label": "page.tsx"
     },
     {
-      "label": "DashboardLayout()",
+      "label": "Category",
       "file_type": "code",
-      "source_file": "app/(dashboard)/layout.tsx",
-      "source_location": "L4",
+      "source_file": "app/(dashboard)/[restaurantSlug]/menu/products/[id]/page.tsx",
+      "source_location": "L22",
       "_origin": "ast",
-      "id": "app_dashboard_layout_dashboardlayout",
-      "community": 32,
-      "norm_label": "dashboardlayout()"
+      "id": "app_dashboard_restaurantslug_menu_products_id_page_category",
+      "community": 40,
+      "norm_label": "category"
     },
     {
-      "label": "CreateRestaurantDialog.tsx",
+      "label": "ProductFormPage()",
       "file_type": "code",
-      "source_file": "components/dashboard/CreateRestaurantDialog.tsx",
-      "source_location": "L1",
+      "source_file": "app/(dashboard)/[restaurantSlug]/menu/products/[id]/page.tsx",
+      "source_location": "L26",
       "_origin": "ast",
-      "id": "components_dashboard_createrestaurantdialog",
-      "community": 13,
-      "norm_label": "createrestaurantdialog.tsx"
-    },
-    {
-      "label": "CreateRestaurantDialog()",
-      "file_type": "code",
-      "source_file": "components/dashboard/CreateRestaurantDialog.tsx",
-      "source_location": "L14",
-      "_origin": "ast",
-      "id": "components_dashboard_createrestaurantdialog_createrestaurantdialog",
-      "community": 13,
-      "norm_label": "createrestaurantdialog()"
+      "id": "app_dashboard_restaurantslug_menu_products_id_page_productformpage",
+      "community": 40,
+      "norm_label": "productformpage()"
     },
     {
       "label": "CreateRestaurantForm.tsx",
@@ -114,14 +124,94 @@
       "norm_label": "createrestaurantform()"
     },
     {
+      "label": "layout.tsx",
+      "file_type": "code",
+      "source_file": "app/(dashboard)/[restaurantSlug]/layout.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "layout.tsx",
+      "id": "app_dashboard_restaurantslug_layout"
+    },
+    {
+      "label": "RestaurantLayout()",
+      "file_type": "code",
+      "source_file": "app/(dashboard)/[restaurantSlug]/layout.tsx",
+      "source_location": "L5",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "restaurantlayout()",
+      "id": "app_dashboard_restaurantslug_layout_restaurantlayout"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "app/(dashboard)/dashboard/page.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 13,
+      "norm_label": "page.tsx",
+      "id": "app_dashboard_dashboard_page"
+    },
+    {
+      "label": "DashboardPage()",
+      "file_type": "code",
+      "source_file": "app/(dashboard)/dashboard/page.tsx",
+      "source_location": "L13",
+      "_origin": "ast",
+      "community": 13,
+      "norm_label": "dashboardpage()",
+      "id": "app_dashboard_dashboard_page_dashboardpage"
+    },
+    {
+      "label": "layout.tsx",
+      "file_type": "code",
+      "source_file": "app/(dashboard)/layout.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 32,
+      "norm_label": "layout.tsx",
+      "id": "app_dashboard_layout"
+    },
+    {
+      "label": "DashboardLayout()",
+      "file_type": "code",
+      "source_file": "app/(dashboard)/layout.tsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "community": 32,
+      "norm_label": "dashboardlayout()",
+      "id": "app_dashboard_layout_dashboardlayout"
+    },
+    {
+      "label": "CreateRestaurantDialog.tsx",
+      "file_type": "code",
+      "source_file": "components/dashboard/CreateRestaurantDialog.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 13,
+      "norm_label": "createrestaurantdialog.tsx",
+      "id": "components_dashboard_createrestaurantdialog"
+    },
+    {
+      "label": "CreateRestaurantDialog()",
+      "file_type": "code",
+      "source_file": "components/dashboard/CreateRestaurantDialog.tsx",
+      "source_location": "L14",
+      "_origin": "ast",
+      "community": 13,
+      "norm_label": "createrestaurantdialog()",
+      "id": "components_dashboard_createrestaurantdialog_createrestaurantdialog"
+    },
+    {
       "label": "RestaurantMembershipProvider.tsx",
       "file_type": "code",
       "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "components_dashboard_restaurantmembershipprovider",
       "community": 3,
-      "norm_label": "restaurantmembershipprovider.tsx"
+      "norm_label": "restaurantmembershipprovider.tsx",
+      "id": "components_dashboard_restaurantmembershipprovider"
     },
     {
       "label": "Restaurant",
@@ -129,9 +219,9 @@
       "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "components_dashboard_restaurantmembershipprovider_restaurant",
       "community": 3,
-      "norm_label": "restaurant"
+      "norm_label": "restaurant",
+      "id": "components_dashboard_restaurantmembershipprovider_restaurant"
     },
     {
       "label": "MemberRole",
@@ -139,9 +229,9 @@
       "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "components_dashboard_restaurantmembershipprovider_memberrole",
       "community": 3,
-      "norm_label": "memberrole"
+      "norm_label": "memberrole",
+      "id": "components_dashboard_restaurantmembershipprovider_memberrole"
     },
     {
       "label": "RestaurantMembership",
@@ -149,9 +239,9 @@
       "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
       "source_location": "L9",
       "_origin": "ast",
-      "id": "components_dashboard_restaurantmembershipprovider_restaurantmembership",
       "community": 3,
-      "norm_label": "restaurantmembership"
+      "norm_label": "restaurantmembership",
+      "id": "components_dashboard_restaurantmembershipprovider_restaurantmembership"
     },
     {
       "label": "RestaurantMembershipContext",
@@ -159,9 +249,9 @@
       "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
       "source_location": "L14",
       "_origin": "ast",
-      "id": "components_dashboard_restaurantmembershipprovider_restaurantmembershipcontext",
       "community": 3,
-      "norm_label": "restaurantmembershipcontext"
+      "norm_label": "restaurantmembershipcontext",
+      "id": "components_dashboard_restaurantmembershipprovider_restaurantmembershipcontext"
     },
     {
       "label": "RestaurantMembershipProvider()",
@@ -169,9 +259,9 @@
       "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
       "source_location": "L16",
       "_origin": "ast",
-      "id": "components_dashboard_restaurantmembershipprovider_restaurantmembershipprovider",
       "community": 3,
-      "norm_label": "restaurantmembershipprovider()"
+      "norm_label": "restaurantmembershipprovider()",
+      "id": "components_dashboard_restaurantmembershipprovider_restaurantmembershipprovider"
     },
     {
       "label": "useRestaurantMembership()",
@@ -179,9 +269,9 @@
       "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
       "source_location": "L30",
       "_origin": "ast",
-      "id": "components_dashboard_restaurantmembershipprovider_userestaurantmembership",
       "community": 3,
-      "norm_label": "userestaurantmembership()"
+      "norm_label": "userestaurantmembership()",
+      "id": "components_dashboard_restaurantmembershipprovider_userestaurantmembership"
     },
     {
       "label": "SignOutButton.tsx",
@@ -189,9 +279,9 @@
       "source_file": "components/dashboard/SignOutButton.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "components_dashboard_signoutbutton",
       "community": 32,
-      "norm_label": "signoutbutton.tsx"
+      "norm_label": "signoutbutton.tsx",
+      "id": "components_dashboard_signoutbutton"
     },
     {
       "label": "SignOutButton()",
@@ -199,9 +289,9 @@
       "source_file": "components/dashboard/SignOutButton.tsx",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "components_dashboard_signoutbutton_signoutbutton",
       "community": 32,
-      "norm_label": "signoutbutton()"
+      "norm_label": "signoutbutton()",
+      "id": "components_dashboard_signoutbutton_signoutbutton"
     },
     {
       "label": "useOrders.ts",
@@ -409,7 +499,7 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 37,
+      "community": 33,
       "norm_label": "order.ts",
       "id": "lib_utils_order"
     },
@@ -419,7 +509,7 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L3",
       "_origin": "ast",
-      "community": 37,
+      "community": 33,
       "norm_label": "orderstatus",
       "id": "lib_utils_order_orderstatus"
     },
@@ -429,7 +519,7 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L5",
       "_origin": "ast",
-      "community": 37,
+      "community": 33,
       "norm_label": "transitions",
       "id": "lib_utils_order_transitions"
     },
@@ -439,7 +529,7 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L14",
       "_origin": "ast",
-      "community": 37,
+      "community": 33,
       "norm_label": "status_labels",
       "id": "lib_utils_order_status_labels"
     },
@@ -449,7 +539,7 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L23",
       "_origin": "ast",
-      "community": 37,
+      "community": 33,
       "norm_label": "getnextallowedstatuses()",
       "id": "lib_utils_order_getnextallowedstatuses"
     },
@@ -459,7 +549,7 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L27",
       "_origin": "ast",
-      "community": 37,
+      "community": 33,
       "norm_label": "isterminalstatus()",
       "id": "lib_utils_order_isterminalstatus"
     },
@@ -469,7 +559,7 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L31",
       "_origin": "ast",
-      "community": 37,
+      "community": 33,
       "norm_label": "getstatuslabel()",
       "id": "lib_utils_order_getstatuslabel"
     },
@@ -1629,7 +1719,7 @@
       "source_file": "lib/utils/order.test.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 37,
+      "community": 33,
       "norm_label": "order.test.ts",
       "id": "lib_utils_order_test"
     },
@@ -3628,107 +3718,61 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "app/(dashboard)/[restaurantSlug]/layout.tsx",
-      "source_location": "L5",
+      "source_file": "app/(dashboard)/[restaurantSlug]/menu/categories/page.tsx",
+      "source_location": "L28",
       "weight": 1.0,
-      "source": "app_dashboard_restaurantslug_layout",
-      "target": "app_dashboard_restaurantslug_layout_restaurantlayout",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "app/(dashboard)/[restaurantSlug]/layout.tsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "app_dashboard_restaurantslug_layout",
-      "target": "components_dashboard_restaurantmembershipprovider",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "app/(dashboard)/[restaurantSlug]/layout.tsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "app_dashboard_restaurantslug_layout",
-      "target": "components_dashboard_restaurantmembershipprovider_restaurantmembershipprovider",
+      "source": "app_dashboard_restaurantslug_menu_categories_page",
+      "target": "app_dashboard_restaurantslug_menu_categories_page_categoriespage",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "app/(dashboard)/dashboard/page.tsx",
-      "source_location": "L13",
+      "source_file": "app/(dashboard)/[restaurantSlug]/menu/categories/page.tsx",
+      "source_location": "L26",
       "weight": 1.0,
-      "source": "app_dashboard_dashboard_page",
-      "target": "app_dashboard_dashboard_page_dashboardpage",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "app/(dashboard)/dashboard/page.tsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "source": "app_dashboard_dashboard_page",
-      "target": "components_dashboard_createrestaurantdialog",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "app/(dashboard)/dashboard/page.tsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "source": "app_dashboard_dashboard_page",
-      "target": "components_dashboard_createrestaurantdialog_createrestaurantdialog",
+      "source": "app_dashboard_restaurantslug_menu_categories_page",
+      "target": "app_dashboard_restaurantslug_menu_categories_page_category",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "app/(dashboard)/layout.tsx",
-      "source_location": "L4",
+      "source_file": "app/(dashboard)/[restaurantSlug]/menu/page.tsx",
+      "source_location": "L22",
       "weight": 1.0,
-      "source": "app_dashboard_layout",
-      "target": "app_dashboard_layout_dashboardlayout",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "app/(dashboard)/layout.tsx",
-      "source_location": "L2",
-      "weight": 1.0,
-      "source": "app_dashboard_layout",
-      "target": "components_dashboard_signoutbutton",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "app/(dashboard)/layout.tsx",
-      "source_location": "L2",
-      "weight": 1.0,
-      "source": "app_dashboard_layout",
-      "target": "components_dashboard_signoutbutton_signoutbutton",
+      "source": "app_dashboard_restaurantslug_menu_page",
+      "target": "app_dashboard_restaurantslug_menu_page_menupage",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "components/dashboard/CreateRestaurantDialog.tsx",
-      "source_location": "L14",
+      "source_file": "app/(dashboard)/[restaurantSlug]/menu/page.tsx",
+      "source_location": "L18",
       "weight": 1.0,
-      "source": "components_dashboard_createrestaurantdialog",
-      "target": "components_dashboard_createrestaurantdialog_createrestaurantdialog",
+      "source": "app_dashboard_restaurantslug_menu_page",
+      "target": "app_dashboard_restaurantslug_menu_page_product",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/[restaurantSlug]/menu/products/[id]/page.tsx",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "app_dashboard_restaurantslug_menu_products_id_page",
+      "target": "app_dashboard_restaurantslug_menu_products_id_page_category",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/[restaurantSlug]/menu/products/[id]/page.tsx",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "app_dashboard_restaurantslug_menu_products_id_page",
+      "target": "app_dashboard_restaurantslug_menu_products_id_page_productformpage",
       "confidence_score": 1.0
     },
     {
@@ -3738,20 +3782,9 @@
       "source_file": "components/dashboard/CreateRestaurantDialog.tsx",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_dashboard_createrestaurantdialog",
-      "target": "components_dashboard_createrestaurantform",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "components/dashboard/CreateRestaurantDialog.tsx",
-      "source_location": "L12",
-      "weight": 1.0,
-      "source": "components_dashboard_createrestaurantdialog",
-      "target": "components_dashboard_createrestaurantform_createrestaurantform",
-      "confidence_score": 1.0
+      "target": "components_dashboard_createrestaurantform"
     },
     {
       "relation": "contains",
@@ -3774,14 +3807,142 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "references",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "components/dashboard/CreateRestaurantForm.tsx",
+      "source_location": "L100",
+      "weight": 1.0,
+      "source": "components_dashboard_createrestaurantform_createrestaurantform",
+      "target": "components_dashboard_createrestaurantform_country_options"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/CreateRestaurantDialog.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_dashboard_createrestaurantdialog",
+      "target": "components_dashboard_createrestaurantform_createrestaurantform"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/[restaurantSlug]/layout.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_dashboard_restaurantslug_layout",
+      "target": "app_dashboard_restaurantslug_layout_restaurantlayout"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/[restaurantSlug]/layout.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_dashboard_restaurantslug_layout",
+      "target": "components_dashboard_restaurantmembershipprovider"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/[restaurantSlug]/layout.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_dashboard_restaurantslug_layout",
+      "target": "components_dashboard_restaurantmembershipprovider_restaurantmembershipprovider"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/dashboard/page.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_dashboard_dashboard_page",
+      "target": "app_dashboard_dashboard_page_dashboardpage"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/dashboard/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_dashboard_dashboard_page",
+      "target": "components_dashboard_createrestaurantdialog"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/dashboard/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_dashboard_dashboard_page",
+      "target": "components_dashboard_createrestaurantdialog_createrestaurantdialog"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/layout.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_dashboard_layout",
+      "target": "app_dashboard_layout_dashboardlayout"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/layout.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_dashboard_layout",
+      "target": "components_dashboard_signoutbutton"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/layout.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_dashboard_layout",
+      "target": "components_dashboard_signoutbutton_signoutbutton"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/CreateRestaurantDialog.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_dashboard_createrestaurantdialog",
+      "target": "components_dashboard_createrestaurantdialog_createrestaurantdialog"
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_dashboard_restaurantmembershipprovider",
-      "target": "components_dashboard_restaurantmembershipprovider_memberrole",
-      "confidence_score": 1.0
+      "target": "components_dashboard_restaurantmembershipprovider_memberrole"
     },
     {
       "relation": "contains",
@@ -3789,9 +3950,9 @@
       "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_dashboard_restaurantmembershipprovider",
-      "target": "components_dashboard_restaurantmembershipprovider_restaurant",
-      "confidence_score": 1.0
+      "target": "components_dashboard_restaurantmembershipprovider_restaurant"
     },
     {
       "relation": "contains",
@@ -3799,9 +3960,9 @@
       "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_dashboard_restaurantmembershipprovider",
-      "target": "components_dashboard_restaurantmembershipprovider_restaurantmembership",
-      "confidence_score": 1.0
+      "target": "components_dashboard_restaurantmembershipprovider_restaurantmembership"
     },
     {
       "relation": "contains",
@@ -3809,9 +3970,9 @@
       "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_dashboard_restaurantmembershipprovider",
-      "target": "components_dashboard_restaurantmembershipprovider_restaurantmembershipcontext",
-      "confidence_score": 1.0
+      "target": "components_dashboard_restaurantmembershipprovider_restaurantmembershipcontext"
     },
     {
       "relation": "contains",
@@ -3819,9 +3980,9 @@
       "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_dashboard_restaurantmembershipprovider",
-      "target": "components_dashboard_restaurantmembershipprovider_restaurantmembershipprovider",
-      "confidence_score": 1.0
+      "target": "components_dashboard_restaurantmembershipprovider_restaurantmembershipprovider"
     },
     {
       "relation": "contains",
@@ -3829,9 +3990,9 @@
       "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
       "source_location": "L30",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_dashboard_restaurantmembershipprovider",
-      "target": "components_dashboard_restaurantmembershipprovider_userestaurantmembership",
-      "confidence_score": 1.0
+      "target": "components_dashboard_restaurantmembershipprovider_userestaurantmembership"
     },
     {
       "relation": "contains",
@@ -3839,9 +4000,9 @@
       "source_file": "components/dashboard/SignOutButton.tsx",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_dashboard_signoutbutton",
-      "target": "components_dashboard_signoutbutton_signoutbutton",
-      "confidence_score": 1.0
+      "target": "components_dashboard_signoutbutton_signoutbutton"
     },
     {
       "relation": "contains",
@@ -7863,5 +8024,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "65847190ef51ce48439e6dc5e0ce090324a1e160"
+  "built_at_commit": "2ceb14dc0378c38463f87bbc2af95baf8eda483c"
 }

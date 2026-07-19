@@ -1,16 +1,16 @@
 # Graph Report - menu-platform  (2026-07-19)
 
 ## Corpus Check
-- 66 files · ~21,418 words
+- 69 files · ~22,745 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 362 nodes · 409 edges · 37 communities (25 shown, 12 thin omitted)
+- 371 nodes · 416 edges · 41 communities (26 shown, 15 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `65847190`
+- Built from commit: `2ceb14dc`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -44,8 +44,12 @@
 - slug.ts
 - middleware.ts
 - layout.tsx
+- order.ts
 - proxy.ts
 - useOrders.test.tsx
+- page.tsx
+- page.tsx
+- page.tsx
 
 ## God Nodes (most connected - your core abstractions)
 1. `cn()` - 55 edges
@@ -74,7 +78,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (37 total, 12 thin omitted)
+## Communities (41 total, 15 thin omitted)
 
 ### Community 0 - "devDependencies"
 Cohesion: 0.06
@@ -113,7 +117,7 @@ Cohesion: 0.09
 Nodes (21): aliases, components, hooks, lib, ui, utils, iconLibrary, menuAccent (+13 more)
 
 ### Community 13 - "dialog.tsx"
-Cohesion: 0.38
+Cohesion: 0.43
 Nodes (3): CreateRestaurantDialog(), COUNTRY_OPTIONS, CreateRestaurantForm()
 
 ### Community 14 - "graphify reference: extra exports and benchmark"
@@ -148,24 +152,28 @@ Nodes (3): CartItem, storageKey(), useCart()
 Cohesion: 0.70
 Nodes (4): isPublicRoute(), PUBLIC_EXACT, PUBLIC_PREFIXES, updateSession()
 
+### Community 33 - "order.ts"
+Cohesion: 0.36
+Nodes (6): getNextAllowedStatuses(), getStatusLabel(), isTerminalStatus(), OrderStatus, STATUS_LABELS, TRANSITIONS
+
 ### Community 37 - "useOrders.test.tsx"
-Cohesion: 0.07
-Nodes (31): Order, OrderItem, OrderWithItems, eqMock, fromMock, Handler, handlers, initialOrder (+23 more)
+Cohesion: 0.08
+Nodes (25): Order, OrderItem, OrderWithItems, eqMock, fromMock, Handler, handlers, initialOrder (+17 more)
 
 ## Knowledge Gaps
-- **163 isolated node(s):** `COUNTRY_OPTIONS`, `Restaurant`, `MemberRole`, `RestaurantMembership`, `RestaurantMembershipContext` (+158 more)
+- **165 isolated node(s):** `Category`, `Product`, `Category`, `Restaurant`, `MemberRole` (+160 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **12 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **15 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `devDependencies` connect `devDependencies` to `package.json`?**
-  _High betweenness centrality (0.025) - this node is a cross-community bridge._
-- **Why does `dependencies` connect `dependencies` to `package.json`?**
   _High betweenness centrality (0.024) - this node is a cross-community bridge._
-- **What connects `COUNTRY_OPTIONS`, `Restaurant`, `MemberRole` to the rest of the system?**
-  _163 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Why does `dependencies` connect `dependencies` to `package.json`?**
+  _High betweenness centrality (0.023) - this node is a cross-community bridge._
+- **What connects `Category`, `Product`, `Category` to the rest of the system?**
+  _165 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `devDependencies` be split into smaller, more focused modules?**
   _Cohesion score 0.06451612903225806 - nodes in this community are weakly interconnected._
 - **Should `compilerOptions` be split into smaller, more focused modules?**
