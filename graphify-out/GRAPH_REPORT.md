@@ -1,16 +1,16 @@
 # Graph Report - menu-platform  (2026-07-19)
 
 ## Corpus Check
-- 56 files · ~19,361 words
+- 58 files · ~20,505 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 335 nodes · 371 edges · 38 communities (25 shown, 13 thin omitted)
+- 342 nodes · 388 edges · 36 communities (25 shown, 11 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `5432712c`
+- Built from commit: `9276b0fa`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -43,8 +43,6 @@
 - badge.tsx
 - slug.ts
 - middleware.ts
-- client.ts
-- server.ts
 - proxy.ts
 - useOrders.test.tsx
 
@@ -58,7 +56,7 @@
 7. `include` - 7 edges
 8. `tailwind` - 6 edges
 9. `aliases` - 6 edges
-10. `graphify reference: query, path, explain` - 5 edges
+10. `Database` - 5 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Card()` --calls--> `cn()`  [EXTRACTED]
@@ -75,7 +73,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (38 total, 13 thin omitted)
+## Communities (36 total, 11 thin omitted)
 
 ### Community 0 - "devDependencies"
 Cohesion: 0.06
@@ -114,8 +112,8 @@ Cohesion: 0.09
 Nodes (21): aliases, components, hooks, lib, ui, utils, iconLibrary, menuAccent (+13 more)
 
 ### Community 13 - "dialog.tsx"
-Cohesion: 0.31
-Nodes (7): getNextAllowedStatuses(), getStatusLabel(), isTerminalStatus(), OrderStatus, TODO: una vez que `supabase gen types` genere lib/types/database.ts (bloqueado p, STATUS_LABELS, TRANSITIONS
+Cohesion: 0.36
+Nodes (6): getNextAllowedStatuses(), getStatusLabel(), isTerminalStatus(), OrderStatus, STATUS_LABELS, TRANSITIONS
 
 ### Community 14 - "graphify reference: extra exports and benchmark"
 Cohesion: 0.22
@@ -150,23 +148,23 @@ Cohesion: 0.70
 Nodes (4): isPublicRoute(), PUBLIC_EXACT, PUBLIC_PREFIXES, updateSession()
 
 ### Community 37 - "useOrders.test.tsx"
-Cohesion: 0.13
-Nodes (15): Order, OrderItem, OrderWithItems, TODO: reemplazar estos tipos manuales por `Database['public']['Tables']['orders', eqMock, fromMock, Handler, handlers (+7 more)
+Cohesion: 0.08
+Nodes (25): Order, OrderItem, OrderWithItems, eqMock, fromMock, Handler, handlers, initialOrder (+17 more)
 
 ## Knowledge Gaps
-- **149 isolated node(s):** `Handler`, `handlers`, `removeChannelMock`, `initialOrder`, `eqMock` (+144 more)
+- **158 isolated node(s):** `Order`, `OrderItem`, `OrderWithItems`, `Json`, `DatabaseWithoutInternals` (+153 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **13 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **11 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `devDependencies` connect `devDependencies` to `package.json`?**
-  _High betweenness centrality (0.029) - this node is a cross-community bridge._
-- **Why does `dependencies` connect `dependencies` to `package.json`?**
   _High betweenness centrality (0.028) - this node is a cross-community bridge._
-- **What connects `Handler`, `handlers`, `removeChannelMock` to the rest of the system?**
-  _149 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Why does `dependencies` connect `dependencies` to `package.json`?**
+  _High betweenness centrality (0.027) - this node is a cross-community bridge._
+- **What connects `Order`, `OrderItem`, `OrderWithItems` to the rest of the system?**
+  _158 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `devDependencies` be split into smaller, more focused modules?**
   _Cohesion score 0.06451612903225806 - nodes in this community are weakly interconnected._
 - **Should `compilerOptions` be split into smaller, more focused modules?**

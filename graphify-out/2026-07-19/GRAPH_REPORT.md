@@ -1,16 +1,16 @@
 # Graph Report - menu-platform  (2026-07-19)
 
 ## Corpus Check
-- 54 files · ~18,683 words
+- 56 files · ~19,361 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 318 nodes · 353 edges · 37 communities (24 shown, 13 thin omitted)
+- 335 nodes · 371 edges · 38 communities (25 shown, 13 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `e633a25a`
+- Built from commit: `5432712c`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -46,6 +46,7 @@
 - client.ts
 - server.ts
 - proxy.ts
+- useOrders.test.tsx
 
 ## God Nodes (most connected - your core abstractions)
 1. `cn()` - 55 edges
@@ -74,7 +75,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (37 total, 13 thin omitted)
+## Communities (38 total, 13 thin omitted)
 
 ### Community 0 - "devDependencies"
 Cohesion: 0.06
@@ -148,8 +149,12 @@ Nodes (3): CartItem, storageKey(), useCart()
 Cohesion: 0.70
 Nodes (4): isPublicRoute(), PUBLIC_EXACT, PUBLIC_PREFIXES, updateSession()
 
+### Community 37 - "useOrders.test.tsx"
+Cohesion: 0.13
+Nodes (15): Order, OrderItem, OrderWithItems, TODO: reemplazar estos tipos manuales por `Database['public']['Tables']['orders', eqMock, fromMock, Handler, handlers (+7 more)
+
 ## Knowledge Gaps
-- **138 isolated node(s):** `CartItem`, `name`, `version`, `private`, `dev` (+133 more)
+- **149 isolated node(s):** `Handler`, `handlers`, `removeChannelMock`, `initialOrder`, `eqMock` (+144 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **13 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -157,11 +162,11 @@ Nodes (4): isPublicRoute(), PUBLIC_EXACT, PUBLIC_PREFIXES, updateSession()
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `devDependencies` connect `devDependencies` to `package.json`?**
-  _High betweenness centrality (0.032) - this node is a cross-community bridge._
+  _High betweenness centrality (0.029) - this node is a cross-community bridge._
 - **Why does `dependencies` connect `dependencies` to `package.json`?**
-  _High betweenness centrality (0.031) - this node is a cross-community bridge._
-- **What connects `CartItem`, `name`, `version` to the rest of the system?**
-  _138 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _High betweenness centrality (0.028) - this node is a cross-community bridge._
+- **What connects `Handler`, `handlers`, `removeChannelMock` to the rest of the system?**
+  _149 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `devDependencies` be split into smaller, more focused modules?**
   _Cohesion score 0.06451612903225806 - nodes in this community are weakly interconnected._
 - **Should `compilerOptions` be split into smaller, more focused modules?**

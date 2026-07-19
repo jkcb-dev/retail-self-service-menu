@@ -4,116 +4,6 @@
   "graph": {},
   "nodes": [
     {
-      "label": "useOrders.test.tsx",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "hooks_useorders_test",
-      "community": 37,
-      "norm_label": "useorders.test.tsx"
-    },
-    {
-      "label": "Handler",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L5",
-      "_origin": "ast",
-      "id": "hooks_useorders_test_handler",
-      "community": 37,
-      "norm_label": "handler"
-    },
-    {
-      "label": "handlers",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L7",
-      "_origin": "ast",
-      "id": "hooks_useorders_test_handlers",
-      "community": 37,
-      "norm_label": "handlers"
-    },
-    {
-      "label": "removeChannelMock",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L8",
-      "_origin": "ast",
-      "id": "hooks_useorders_test_removechannelmock",
-      "community": 37,
-      "norm_label": "removechannelmock"
-    },
-    {
-      "label": "subscribeMock",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L9",
-      "_origin": "ast",
-      "id": "hooks_useorders_test_subscribemock",
-      "community": 37,
-      "norm_label": "subscribemock"
-    },
-    {
-      "label": "makeChannel()",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L11",
-      "_origin": "ast",
-      "id": "hooks_useorders_test_makechannel",
-      "community": 37,
-      "norm_label": "makechannel()"
-    },
-    {
-      "label": "initialOrder",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L25",
-      "_origin": "ast",
-      "id": "hooks_useorders_test_initialorder",
-      "community": 37,
-      "norm_label": "initialorder"
-    },
-    {
-      "label": "eqMock",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L35",
-      "_origin": "ast",
-      "id": "hooks_useorders_test_eqmock",
-      "community": 37,
-      "norm_label": "eqmock"
-    },
-    {
-      "label": "orderMock",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L36",
-      "_origin": "ast",
-      "id": "hooks_useorders_test_ordermock",
-      "community": 37,
-      "norm_label": "ordermock"
-    },
-    {
-      "label": "selectMock",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L37",
-      "_origin": "ast",
-      "id": "hooks_useorders_test_selectmock",
-      "community": 37,
-      "norm_label": "selectmock"
-    },
-    {
-      "label": "fromMock",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L38",
-      "_origin": "ast",
-      "id": "hooks_useorders_test_frommock",
-      "community": 37,
-      "norm_label": "frommock"
-    },
-    {
       "label": "useOrders.ts",
       "file_type": "code",
       "source_file": "hooks/useOrders.ts",
@@ -127,7 +17,7 @@
       "label": "Order",
       "file_type": "code",
       "source_file": "hooks/useOrders.ts",
-      "source_location": "L9",
+      "source_location": "L7",
       "_origin": "ast",
       "id": "hooks_useorders_order",
       "community": 37,
@@ -137,7 +27,7 @@
       "label": "OrderItem",
       "file_type": "code",
       "source_file": "hooks/useOrders.ts",
-      "source_location": "L19",
+      "source_location": "L8",
       "_origin": "ast",
       "id": "hooks_useorders_orderitem",
       "community": 37,
@@ -147,7 +37,7 @@
       "label": "OrderWithItems",
       "file_type": "code",
       "source_file": "hooks/useOrders.ts",
-      "source_location": "L27",
+      "source_location": "L10",
       "_origin": "ast",
       "id": "hooks_useorders_orderwithitems",
       "community": 37,
@@ -157,21 +47,341 @@
       "label": "useOrders()",
       "file_type": "code",
       "source_file": "hooks/useOrders.ts",
-      "source_location": "L29",
+      "source_location": "L12",
       "_origin": "ast",
       "id": "hooks_useorders_useorders",
       "community": 37,
       "norm_label": "useorders()"
     },
     {
-      "label": "TODO: reemplazar estos tipos manuales por `Database['public']['Tables']['orders'",
-      "file_type": "rationale",
-      "source_file": "hooks/useOrders.ts",
-      "source_location": "L6",
+      "label": "client.ts",
+      "file_type": "code",
+      "source_file": "lib/supabase/client.ts",
+      "source_location": "L1",
       "_origin": "ast",
-      "id": "hooks_useorders_rationale_6",
+      "id": "lib_supabase_client",
       "community": 37,
-      "norm_label": "todo: reemplazar estos tipos manuales por `database['public']['tables']['orders'"
+      "norm_label": "client.ts"
+    },
+    {
+      "label": "createClient()",
+      "file_type": "code",
+      "source_file": "lib/supabase/client.ts",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "lib_supabase_client_createclient",
+      "community": 37,
+      "norm_label": "createclient()"
+    },
+    {
+      "label": "server.ts",
+      "file_type": "code",
+      "source_file": "lib/supabase/server.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "lib_supabase_server",
+      "community": 37,
+      "norm_label": "server.ts"
+    },
+    {
+      "label": "createClient()",
+      "file_type": "code",
+      "source_file": "lib/supabase/server.ts",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "lib_supabase_server_createclient",
+      "community": 37,
+      "norm_label": "createclient()"
+    },
+    {
+      "label": "database.ts",
+      "file_type": "code",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "lib_types_database",
+      "community": 37,
+      "norm_label": "database.ts"
+    },
+    {
+      "label": "Json",
+      "file_type": "code",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "lib_types_database_json",
+      "community": 37,
+      "norm_label": "json"
+    },
+    {
+      "label": "Database",
+      "file_type": "code",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "lib_types_database_database",
+      "community": 37,
+      "norm_label": "database"
+    },
+    {
+      "label": "DatabaseWithoutInternals",
+      "file_type": "code",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L420",
+      "_origin": "ast",
+      "id": "lib_types_database_databasewithoutinternals",
+      "community": 37,
+      "norm_label": "databasewithoutinternals"
+    },
+    {
+      "label": "DefaultSchema",
+      "file_type": "code",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L422",
+      "_origin": "ast",
+      "id": "lib_types_database_defaultschema",
+      "community": 37,
+      "norm_label": "defaultschema"
+    },
+    {
+      "label": "Tables",
+      "file_type": "code",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L424",
+      "_origin": "ast",
+      "id": "lib_types_database_tables",
+      "community": 37,
+      "norm_label": "tables"
+    },
+    {
+      "label": "TablesInsert",
+      "file_type": "code",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L453",
+      "_origin": "ast",
+      "id": "lib_types_database_tablesinsert",
+      "community": 37,
+      "norm_label": "tablesinsert"
+    },
+    {
+      "label": "TablesUpdate",
+      "file_type": "code",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L478",
+      "_origin": "ast",
+      "id": "lib_types_database_tablesupdate",
+      "community": 37,
+      "norm_label": "tablesupdate"
+    },
+    {
+      "label": "Enums",
+      "file_type": "code",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L503",
+      "_origin": "ast",
+      "id": "lib_types_database_enums",
+      "community": 37,
+      "norm_label": "enums"
+    },
+    {
+      "label": "CompositeTypes",
+      "file_type": "code",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L520",
+      "_origin": "ast",
+      "id": "lib_types_database_compositetypes",
+      "community": 37,
+      "norm_label": "compositetypes"
+    },
+    {
+      "label": "Constants",
+      "file_type": "code",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L537",
+      "_origin": "ast",
+      "id": "lib_types_database_constants",
+      "community": 37,
+      "norm_label": "constants"
+    },
+    {
+      "label": "order.ts",
+      "file_type": "code",
+      "source_file": "lib/utils/order.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "lib_utils_order",
+      "community": 13,
+      "norm_label": "order.ts"
+    },
+    {
+      "label": "OrderStatus",
+      "file_type": "code",
+      "source_file": "lib/utils/order.ts",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "lib_utils_order_orderstatus",
+      "community": 13,
+      "norm_label": "orderstatus"
+    },
+    {
+      "label": "TRANSITIONS",
+      "file_type": "code",
+      "source_file": "lib/utils/order.ts",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "lib_utils_order_transitions",
+      "community": 13,
+      "norm_label": "transitions"
+    },
+    {
+      "label": "STATUS_LABELS",
+      "file_type": "code",
+      "source_file": "lib/utils/order.ts",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "lib_utils_order_status_labels",
+      "community": 13,
+      "norm_label": "status_labels"
+    },
+    {
+      "label": "getNextAllowedStatuses()",
+      "file_type": "code",
+      "source_file": "lib/utils/order.ts",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "lib_utils_order_getnextallowedstatuses",
+      "community": 13,
+      "norm_label": "getnextallowedstatuses()"
+    },
+    {
+      "label": "isTerminalStatus()",
+      "file_type": "code",
+      "source_file": "lib/utils/order.ts",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "lib_utils_order_isterminalstatus",
+      "community": 13,
+      "norm_label": "isterminalstatus()"
+    },
+    {
+      "label": "getStatusLabel()",
+      "file_type": "code",
+      "source_file": "lib/utils/order.ts",
+      "source_location": "L31",
+      "_origin": "ast",
+      "id": "lib_utils_order_getstatuslabel",
+      "community": 13,
+      "norm_label": "getstatuslabel()"
+    },
+    {
+      "label": "useOrders.test.tsx",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 37,
+      "norm_label": "useorders.test.tsx",
+      "id": "hooks_useorders_test"
+    },
+    {
+      "label": "Handler",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L5",
+      "_origin": "ast",
+      "community": 37,
+      "norm_label": "handler",
+      "id": "hooks_useorders_test_handler"
+    },
+    {
+      "label": "handlers",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L7",
+      "_origin": "ast",
+      "community": 37,
+      "norm_label": "handlers",
+      "id": "hooks_useorders_test_handlers"
+    },
+    {
+      "label": "removeChannelMock",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L8",
+      "_origin": "ast",
+      "community": 37,
+      "norm_label": "removechannelmock",
+      "id": "hooks_useorders_test_removechannelmock"
+    },
+    {
+      "label": "subscribeMock",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L9",
+      "_origin": "ast",
+      "community": 37,
+      "norm_label": "subscribemock",
+      "id": "hooks_useorders_test_subscribemock"
+    },
+    {
+      "label": "makeChannel()",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L11",
+      "_origin": "ast",
+      "community": 37,
+      "norm_label": "makechannel()",
+      "id": "hooks_useorders_test_makechannel"
+    },
+    {
+      "label": "initialOrder",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L25",
+      "_origin": "ast",
+      "community": 37,
+      "norm_label": "initialorder",
+      "id": "hooks_useorders_test_initialorder"
+    },
+    {
+      "label": "eqMock",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L35",
+      "_origin": "ast",
+      "community": 37,
+      "norm_label": "eqmock",
+      "id": "hooks_useorders_test_eqmock"
+    },
+    {
+      "label": "orderMock",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L36",
+      "_origin": "ast",
+      "community": 37,
+      "norm_label": "ordermock",
+      "id": "hooks_useorders_test_ordermock"
+    },
+    {
+      "label": "selectMock",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L37",
+      "_origin": "ast",
+      "community": 37,
+      "norm_label": "selectmock",
+      "id": "hooks_useorders_test_selectmock"
+    },
+    {
+      "label": "fromMock",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L38",
+      "_origin": "ast",
+      "community": 37,
+      "norm_label": "frommock",
+      "id": "hooks_useorders_test_frommock"
     },
     {
       "label": "useCart.test.tsx",
@@ -1074,36 +1284,6 @@
       "id": "proxy_config"
     },
     {
-      "label": "client.ts",
-      "file_type": "code",
-      "source_file": "lib/supabase/client.ts",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 32,
-      "norm_label": "client.ts",
-      "id": "lib_supabase_client"
-    },
-    {
-      "label": "createClient()",
-      "file_type": "code",
-      "source_file": "lib/supabase/client.ts",
-      "source_location": "L6",
-      "_origin": "ast",
-      "community": 32,
-      "norm_label": "createclient()",
-      "id": "lib_supabase_client_createclient"
-    },
-    {
-      "label": "TODO: agregar `import type { Database } from \"@/lib/types/database\"` y tipar",
-      "file_type": "rationale",
-      "source_file": "lib/supabase/client.ts",
-      "source_location": "L2",
-      "_origin": "ast",
-      "community": 32,
-      "norm_label": "todo: agregar `import type { database } from \"@/lib/types/database\"` y tipar",
-      "id": "lib_supabase_client_rationale_2"
-    },
-    {
       "label": "middleware.ts",
       "file_type": "code",
       "source_file": "lib/supabase/middleware.ts",
@@ -1152,36 +1332,6 @@
       "community": 31,
       "norm_label": "updatesession()",
       "id": "lib_supabase_middleware_updatesession"
-    },
-    {
-      "label": "server.ts",
-      "file_type": "code",
-      "source_file": "lib/supabase/server.ts",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 33,
-      "norm_label": "server.ts",
-      "id": "lib_supabase_server"
-    },
-    {
-      "label": "createClient()",
-      "file_type": "code",
-      "source_file": "lib/supabase/server.ts",
-      "source_location": "L7",
-      "_origin": "ast",
-      "community": 33,
-      "norm_label": "createclient()",
-      "id": "lib_supabase_server_createclient"
-    },
-    {
-      "label": "TODO: agregar `import type { Database } from \"@/lib/types/database\"` y tipar",
-      "file_type": "rationale",
-      "source_file": "lib/supabase/server.ts",
-      "source_location": "L3",
-      "_origin": "ast",
-      "community": 33,
-      "norm_label": "todo: agregar `import type { database } from \"@/lib/types/database\"` y tipar",
-      "id": "lib_supabase_server_rationale_3"
     },
     {
       "label": "currency.test.ts",
@@ -1282,86 +1432,6 @@
       "community": 13,
       "norm_label": "order.test.ts",
       "id": "lib_utils_order_test"
-    },
-    {
-      "label": "order.ts",
-      "file_type": "code",
-      "source_file": "lib/utils/order.ts",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 13,
-      "norm_label": "order.ts",
-      "id": "lib_utils_order"
-    },
-    {
-      "label": "OrderStatus",
-      "file_type": "code",
-      "source_file": "lib/utils/order.ts",
-      "source_location": "L4",
-      "_origin": "ast",
-      "community": 13,
-      "norm_label": "orderstatus",
-      "id": "lib_utils_order_orderstatus"
-    },
-    {
-      "label": "TRANSITIONS",
-      "file_type": "code",
-      "source_file": "lib/utils/order.ts",
-      "source_location": "L12",
-      "_origin": "ast",
-      "community": 13,
-      "norm_label": "transitions",
-      "id": "lib_utils_order_transitions"
-    },
-    {
-      "label": "STATUS_LABELS",
-      "file_type": "code",
-      "source_file": "lib/utils/order.ts",
-      "source_location": "L21",
-      "_origin": "ast",
-      "community": 13,
-      "norm_label": "status_labels",
-      "id": "lib_utils_order_status_labels"
-    },
-    {
-      "label": "getNextAllowedStatuses()",
-      "file_type": "code",
-      "source_file": "lib/utils/order.ts",
-      "source_location": "L30",
-      "_origin": "ast",
-      "community": 13,
-      "norm_label": "getnextallowedstatuses()",
-      "id": "lib_utils_order_getnextallowedstatuses"
-    },
-    {
-      "label": "isTerminalStatus()",
-      "file_type": "code",
-      "source_file": "lib/utils/order.ts",
-      "source_location": "L34",
-      "_origin": "ast",
-      "community": 13,
-      "norm_label": "isterminalstatus()",
-      "id": "lib_utils_order_isterminalstatus"
-    },
-    {
-      "label": "getStatusLabel()",
-      "file_type": "code",
-      "source_file": "lib/utils/order.ts",
-      "source_location": "L38",
-      "_origin": "ast",
-      "community": 13,
-      "norm_label": "getstatuslabel()",
-      "id": "lib_utils_order_getstatuslabel"
-    },
-    {
-      "label": "TODO: una vez que `supabase gen types` genere lib/types/database.ts (bloqueado p",
-      "file_type": "rationale",
-      "source_file": "lib/utils/order.ts",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 13,
-      "norm_label": "todo: una vez que `supabase gen types` genere lib/types/database.ts (bloqueado p",
-      "id": "lib_utils_order_rationale_1"
     },
     {
       "label": "slug.test.ts",
@@ -3356,143 +3426,10 @@
   ],
   "links": [
     {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L35",
-      "weight": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_eqmock",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L38",
-      "weight": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_frommock",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L5",
-      "weight": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_handler",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L7",
-      "weight": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_handlers",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L25",
-      "weight": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_initialorder",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L11",
-      "weight": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_makechannel",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L36",
-      "weight": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_ordermock",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L8",
-      "weight": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_removechannelmock",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L37",
-      "weight": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_selectmock",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L9",
-      "weight": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_subscribemock",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_useorders",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L18",
-      "weight": 1.0,
-      "source": "hooks_useorders_test_makechannel",
-      "target": "hooks_useorders_test_subscribemock",
-      "confidence_score": 1.0
-    },
-    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "hooks/useOrders.ts",
-      "source_location": "L9",
+      "source_location": "L7",
       "weight": 1.0,
       "source": "hooks_useorders",
       "target": "hooks_useorders_order",
@@ -3502,7 +3439,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "hooks/useOrders.ts",
-      "source_location": "L19",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "hooks_useorders",
       "target": "hooks_useorders_orderitem",
@@ -3512,7 +3449,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "hooks/useOrders.ts",
-      "source_location": "L27",
+      "source_location": "L10",
       "weight": 1.0,
       "source": "hooks_useorders",
       "target": "hooks_useorders_orderwithitems",
@@ -3522,21 +3459,489 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "hooks/useOrders.ts",
-      "source_location": "L29",
+      "source_location": "L12",
       "weight": 1.0,
       "source": "hooks_useorders",
       "target": "hooks_useorders_useorders",
       "confidence_score": 1.0
     },
     {
-      "relation": "rationale_for",
+      "relation": "imports_from",
+      "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "hooks/useOrders.ts",
-      "source_location": "L6",
+      "source_location": "L4",
       "weight": 1.0,
-      "source": "hooks_useorders_rationale_6",
-      "target": "hooks_useorders",
+      "source": "hooks_useorders",
+      "target": "lib_supabase_client",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "hooks_useorders",
+      "target": "lib_supabase_client_createclient",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "hooks_useorders",
+      "target": "lib_types_database",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "hooks_useorders",
+      "target": "lib_types_database_database",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_useorders"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "hooks/useOrders.ts",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "hooks_useorders_useorders",
+      "target": "lib_supabase_client_createclient"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/supabase/client.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "lib_supabase_client",
+      "target": "lib_supabase_client_createclient",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/supabase/client.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "lib_supabase_client",
+      "target": "lib_types_database",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/supabase/client.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "lib_supabase_client",
+      "target": "lib_types_database_database",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/supabase/server.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "lib_supabase_server",
+      "target": "lib_supabase_server_createclient",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/supabase/server.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "lib_supabase_server",
+      "target": "lib_types_database",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/supabase/server.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "lib_supabase_server",
+      "target": "lib_types_database_database",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L520",
+      "weight": 1.0,
+      "source": "lib_types_database",
+      "target": "lib_types_database_compositetypes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L537",
+      "weight": 1.0,
+      "source": "lib_types_database",
+      "target": "lib_types_database_constants",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "lib_types_database",
+      "target": "lib_types_database_database",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L420",
+      "weight": 1.0,
+      "source": "lib_types_database",
+      "target": "lib_types_database_databasewithoutinternals",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L422",
+      "weight": 1.0,
+      "source": "lib_types_database",
+      "target": "lib_types_database_defaultschema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L503",
+      "weight": 1.0,
+      "source": "lib_types_database",
+      "target": "lib_types_database_enums",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "lib_types_database",
+      "target": "lib_types_database_json",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L424",
+      "weight": 1.0,
+      "source": "lib_types_database",
+      "target": "lib_types_database_tables",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L453",
+      "weight": 1.0,
+      "source": "lib_types_database",
+      "target": "lib_types_database_tablesinsert",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/types/database.ts",
+      "source_location": "L478",
+      "weight": 1.0,
+      "source": "lib_types_database",
+      "target": "lib_types_database_tablesupdate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/utils/order.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "lib_utils_order",
+      "target": "lib_types_database",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/utils/order.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "lib_utils_order",
+      "target": "lib_types_database_database",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/utils/order.ts",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "lib_utils_order",
+      "target": "lib_utils_order_getnextallowedstatuses",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/utils/order.ts",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "lib_utils_order",
+      "target": "lib_utils_order_getstatuslabel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/utils/order.ts",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "lib_utils_order",
+      "target": "lib_utils_order_isterminalstatus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/utils/order.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "lib_utils_order",
+      "target": "lib_utils_order_orderstatus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/utils/order.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "lib_utils_order",
+      "target": "lib_utils_order_status_labels",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/utils/order.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "lib_utils_order",
+      "target": "lib_utils_order_transitions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/utils/order.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_utils_order_test",
+      "target": "lib_utils_order"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/utils/order.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_utils_order_test",
+      "target": "lib_utils_order_getnextallowedstatuses"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/utils/order.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_utils_order_test",
+      "target": "lib_utils_order_isterminalstatus"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/utils/order.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_utils_order_test",
+      "target": "lib_utils_order_getstatuslabel"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L35",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_eqmock"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L38",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_frommock"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_handler"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_handlers"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_initialorder"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_makechannel"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L36",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_ordermock"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_removechannelmock"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L37",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_selectmock"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_subscribemock"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hooks_useorders_test_makechannel",
+      "target": "hooks_useorders_test_subscribemock"
     },
     {
       "relation": "imports_from",
@@ -4423,26 +4828,6 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "lib/supabase/client.ts",
-      "source_location": "L6",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "lib_supabase_client",
-      "target": "lib_supabase_client_createclient"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "lib/supabase/client.ts",
-      "source_location": "L2",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "lib_supabase_client_rationale_2",
-      "target": "lib_supabase_client"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
       "source_file": "lib/supabase/middleware.ts",
       "source_location": "L7",
       "weight": 1.0,
@@ -4512,26 +4897,6 @@
       "confidence_score": 1.0,
       "source": "lib_supabase_middleware_updatesession",
       "target": "lib_supabase_middleware_ispublicroute"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "lib/supabase/server.ts",
-      "source_location": "L7",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "lib_supabase_server",
-      "target": "lib_supabase_server_createclient"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "lib/supabase/server.ts",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "lib_supabase_server_rationale_3",
-      "target": "lib_supabase_server"
     },
     {
       "relation": "imports_from",
@@ -4626,120 +4991,6 @@
       "confidence_score": 1.0,
       "source": "lib_utils_errors",
       "target": "lib_utils_errors_supabaselikeerror"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "lib/utils/order.test.ts",
-      "source_location": "L2",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "lib_utils_order_test",
-      "target": "lib_utils_order"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "lib/utils/order.test.ts",
-      "source_location": "L2",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "lib_utils_order_test",
-      "target": "lib_utils_order_getnextallowedstatuses"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "lib/utils/order.test.ts",
-      "source_location": "L2",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "lib_utils_order_test",
-      "target": "lib_utils_order_getstatuslabel"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "lib/utils/order.test.ts",
-      "source_location": "L2",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "lib_utils_order_test",
-      "target": "lib_utils_order_isterminalstatus"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "lib/utils/order.ts",
-      "source_location": "L30",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "lib_utils_order",
-      "target": "lib_utils_order_getnextallowedstatuses"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "lib/utils/order.ts",
-      "source_location": "L38",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "lib_utils_order",
-      "target": "lib_utils_order_getstatuslabel"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "lib/utils/order.ts",
-      "source_location": "L34",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "lib_utils_order",
-      "target": "lib_utils_order_isterminalstatus"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "lib/utils/order.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "lib_utils_order",
-      "target": "lib_utils_order_orderstatus"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "lib/utils/order.ts",
-      "source_location": "L21",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "lib_utils_order",
-      "target": "lib_utils_order_status_labels"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "lib/utils/order.ts",
-      "source_location": "L12",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "lib_utils_order",
-      "target": "lib_utils_order_transitions"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "lib/utils/order.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "lib_utils_order_rationale_1",
-      "target": "lib_utils_order"
     },
     {
       "relation": "imports_from",
@@ -7194,5 +7445,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "5432712c869243fbe7b96f55bbe7a4c70d581676"
+  "built_at_commit": "9276b0fa46f071af99a8b4f5a7edf45028830ed5"
 }
