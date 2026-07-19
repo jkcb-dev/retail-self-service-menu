@@ -4,14 +4,214 @@
   "graph": {},
   "nodes": [
     {
+      "label": "layout.tsx",
+      "file_type": "code",
+      "source_file": "app/(dashboard)/[restaurantSlug]/layout.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_dashboard_restaurantslug_layout",
+      "community": 3,
+      "norm_label": "layout.tsx"
+    },
+    {
+      "label": "RestaurantLayout()",
+      "file_type": "code",
+      "source_file": "app/(dashboard)/[restaurantSlug]/layout.tsx",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "app_dashboard_restaurantslug_layout_restaurantlayout",
+      "community": 3,
+      "norm_label": "restaurantlayout()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "app/(dashboard)/dashboard/page.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_dashboard_dashboard_page",
+      "community": 13,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "DashboardPage()",
+      "file_type": "code",
+      "source_file": "app/(dashboard)/dashboard/page.tsx",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "app_dashboard_dashboard_page_dashboardpage",
+      "community": 13,
+      "norm_label": "dashboardpage()"
+    },
+    {
+      "label": "layout.tsx",
+      "file_type": "code",
+      "source_file": "app/(dashboard)/layout.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_dashboard_layout",
+      "community": 32,
+      "norm_label": "layout.tsx"
+    },
+    {
+      "label": "DashboardLayout()",
+      "file_type": "code",
+      "source_file": "app/(dashboard)/layout.tsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "app_dashboard_layout_dashboardlayout",
+      "community": 32,
+      "norm_label": "dashboardlayout()"
+    },
+    {
+      "label": "CreateRestaurantDialog.tsx",
+      "file_type": "code",
+      "source_file": "components/dashboard/CreateRestaurantDialog.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "components_dashboard_createrestaurantdialog",
+      "community": 13,
+      "norm_label": "createrestaurantdialog.tsx"
+    },
+    {
+      "label": "CreateRestaurantDialog()",
+      "file_type": "code",
+      "source_file": "components/dashboard/CreateRestaurantDialog.tsx",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "components_dashboard_createrestaurantdialog_createrestaurantdialog",
+      "community": 13,
+      "norm_label": "createrestaurantdialog()"
+    },
+    {
+      "label": "CreateRestaurantForm.tsx",
+      "file_type": "code",
+      "source_file": "components/dashboard/CreateRestaurantForm.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "components_dashboard_createrestaurantform",
+      "community": 13,
+      "norm_label": "createrestaurantform.tsx"
+    },
+    {
+      "label": "COUNTRY_OPTIONS",
+      "file_type": "code",
+      "source_file": "components/dashboard/CreateRestaurantForm.tsx",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "components_dashboard_createrestaurantform_country_options",
+      "community": 13,
+      "norm_label": "country_options"
+    },
+    {
+      "label": "CreateRestaurantForm()",
+      "file_type": "code",
+      "source_file": "components/dashboard/CreateRestaurantForm.tsx",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "components_dashboard_createrestaurantform_createrestaurantform",
+      "community": 13,
+      "norm_label": "createrestaurantform()"
+    },
+    {
+      "label": "RestaurantMembershipProvider.tsx",
+      "file_type": "code",
+      "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "components_dashboard_restaurantmembershipprovider",
+      "community": 3,
+      "norm_label": "restaurantmembershipprovider.tsx"
+    },
+    {
+      "label": "Restaurant",
+      "file_type": "code",
+      "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "components_dashboard_restaurantmembershipprovider_restaurant",
+      "community": 3,
+      "norm_label": "restaurant"
+    },
+    {
+      "label": "MemberRole",
+      "file_type": "code",
+      "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "components_dashboard_restaurantmembershipprovider_memberrole",
+      "community": 3,
+      "norm_label": "memberrole"
+    },
+    {
+      "label": "RestaurantMembership",
+      "file_type": "code",
+      "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "components_dashboard_restaurantmembershipprovider_restaurantmembership",
+      "community": 3,
+      "norm_label": "restaurantmembership"
+    },
+    {
+      "label": "RestaurantMembershipContext",
+      "file_type": "code",
+      "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "components_dashboard_restaurantmembershipprovider_restaurantmembershipcontext",
+      "community": 3,
+      "norm_label": "restaurantmembershipcontext"
+    },
+    {
+      "label": "RestaurantMembershipProvider()",
+      "file_type": "code",
+      "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "components_dashboard_restaurantmembershipprovider_restaurantmembershipprovider",
+      "community": 3,
+      "norm_label": "restaurantmembershipprovider()"
+    },
+    {
+      "label": "useRestaurantMembership()",
+      "file_type": "code",
+      "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "components_dashboard_restaurantmembershipprovider_userestaurantmembership",
+      "community": 3,
+      "norm_label": "userestaurantmembership()"
+    },
+    {
+      "label": "SignOutButton.tsx",
+      "file_type": "code",
+      "source_file": "components/dashboard/SignOutButton.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "components_dashboard_signoutbutton",
+      "community": 32,
+      "norm_label": "signoutbutton.tsx"
+    },
+    {
+      "label": "SignOutButton()",
+      "file_type": "code",
+      "source_file": "components/dashboard/SignOutButton.tsx",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "components_dashboard_signoutbutton_signoutbutton",
+      "community": 32,
+      "norm_label": "signoutbutton()"
+    },
+    {
       "label": "useOrders.ts",
       "file_type": "code",
       "source_file": "hooks/useOrders.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "hooks_useorders",
       "community": 37,
-      "norm_label": "useorders.ts"
+      "norm_label": "useorders.ts",
+      "id": "hooks_useorders"
     },
     {
       "label": "Order",
@@ -19,9 +219,9 @@
       "source_file": "hooks/useOrders.ts",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "hooks_useorders_order",
       "community": 37,
-      "norm_label": "order"
+      "norm_label": "order",
+      "id": "hooks_useorders_order"
     },
     {
       "label": "OrderItem",
@@ -29,9 +229,9 @@
       "source_file": "hooks/useOrders.ts",
       "source_location": "L8",
       "_origin": "ast",
-      "id": "hooks_useorders_orderitem",
       "community": 37,
-      "norm_label": "orderitem"
+      "norm_label": "orderitem",
+      "id": "hooks_useorders_orderitem"
     },
     {
       "label": "OrderWithItems",
@@ -39,9 +239,9 @@
       "source_file": "hooks/useOrders.ts",
       "source_location": "L10",
       "_origin": "ast",
-      "id": "hooks_useorders_orderwithitems",
       "community": 37,
-      "norm_label": "orderwithitems"
+      "norm_label": "orderwithitems",
+      "id": "hooks_useorders_orderwithitems"
     },
     {
       "label": "useOrders()",
@@ -49,9 +249,9 @@
       "source_file": "hooks/useOrders.ts",
       "source_location": "L12",
       "_origin": "ast",
-      "id": "hooks_useorders_useorders",
       "community": 37,
-      "norm_label": "useorders()"
+      "norm_label": "useorders()",
+      "id": "hooks_useorders_useorders"
     },
     {
       "label": "client.ts",
@@ -59,9 +259,9 @@
       "source_file": "lib/supabase/client.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "lib_supabase_client",
       "community": 37,
-      "norm_label": "client.ts"
+      "norm_label": "client.ts",
+      "id": "lib_supabase_client"
     },
     {
       "label": "createClient()",
@@ -69,9 +269,9 @@
       "source_file": "lib/supabase/client.ts",
       "source_location": "L4",
       "_origin": "ast",
-      "id": "lib_supabase_client_createclient",
       "community": 37,
-      "norm_label": "createclient()"
+      "norm_label": "createclient()",
+      "id": "lib_supabase_client_createclient"
     },
     {
       "label": "server.ts",
@@ -79,9 +279,9 @@
       "source_file": "lib/supabase/server.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "lib_supabase_server",
       "community": 37,
-      "norm_label": "server.ts"
+      "norm_label": "server.ts",
+      "id": "lib_supabase_server"
     },
     {
       "label": "createClient()",
@@ -89,9 +289,9 @@
       "source_file": "lib/supabase/server.ts",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "lib_supabase_server_createclient",
       "community": 37,
-      "norm_label": "createclient()"
+      "norm_label": "createclient()",
+      "id": "lib_supabase_server_createclient"
     },
     {
       "label": "database.ts",
@@ -99,9 +299,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "lib_types_database",
       "community": 37,
-      "norm_label": "database.ts"
+      "norm_label": "database.ts",
+      "id": "lib_types_database"
     },
     {
       "label": "Json",
@@ -109,9 +309,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "lib_types_database_json",
       "community": 37,
-      "norm_label": "json"
+      "norm_label": "json",
+      "id": "lib_types_database_json"
     },
     {
       "label": "Database",
@@ -119,9 +319,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L9",
       "_origin": "ast",
-      "id": "lib_types_database_database",
       "community": 37,
-      "norm_label": "database"
+      "norm_label": "database",
+      "id": "lib_types_database_database"
     },
     {
       "label": "DatabaseWithoutInternals",
@@ -129,9 +329,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L420",
       "_origin": "ast",
-      "id": "lib_types_database_databasewithoutinternals",
       "community": 37,
-      "norm_label": "databasewithoutinternals"
+      "norm_label": "databasewithoutinternals",
+      "id": "lib_types_database_databasewithoutinternals"
     },
     {
       "label": "DefaultSchema",
@@ -139,9 +339,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L422",
       "_origin": "ast",
-      "id": "lib_types_database_defaultschema",
       "community": 37,
-      "norm_label": "defaultschema"
+      "norm_label": "defaultschema",
+      "id": "lib_types_database_defaultschema"
     },
     {
       "label": "Tables",
@@ -149,9 +349,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L424",
       "_origin": "ast",
-      "id": "lib_types_database_tables",
       "community": 37,
-      "norm_label": "tables"
+      "norm_label": "tables",
+      "id": "lib_types_database_tables"
     },
     {
       "label": "TablesInsert",
@@ -159,9 +359,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L453",
       "_origin": "ast",
-      "id": "lib_types_database_tablesinsert",
       "community": 37,
-      "norm_label": "tablesinsert"
+      "norm_label": "tablesinsert",
+      "id": "lib_types_database_tablesinsert"
     },
     {
       "label": "TablesUpdate",
@@ -169,9 +369,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L478",
       "_origin": "ast",
-      "id": "lib_types_database_tablesupdate",
       "community": 37,
-      "norm_label": "tablesupdate"
+      "norm_label": "tablesupdate",
+      "id": "lib_types_database_tablesupdate"
     },
     {
       "label": "Enums",
@@ -179,9 +379,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L503",
       "_origin": "ast",
-      "id": "lib_types_database_enums",
       "community": 37,
-      "norm_label": "enums"
+      "norm_label": "enums",
+      "id": "lib_types_database_enums"
     },
     {
       "label": "CompositeTypes",
@@ -189,9 +389,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L520",
       "_origin": "ast",
-      "id": "lib_types_database_compositetypes",
       "community": 37,
-      "norm_label": "compositetypes"
+      "norm_label": "compositetypes",
+      "id": "lib_types_database_compositetypes"
     },
     {
       "label": "Constants",
@@ -199,9 +399,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L537",
       "_origin": "ast",
-      "id": "lib_types_database_constants",
       "community": 37,
-      "norm_label": "constants"
+      "norm_label": "constants",
+      "id": "lib_types_database_constants"
     },
     {
       "label": "order.ts",
@@ -209,9 +409,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "lib_utils_order",
-      "community": 13,
-      "norm_label": "order.ts"
+      "community": 37,
+      "norm_label": "order.ts",
+      "id": "lib_utils_order"
     },
     {
       "label": "OrderStatus",
@@ -219,9 +419,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "lib_utils_order_orderstatus",
-      "community": 13,
-      "norm_label": "orderstatus"
+      "community": 37,
+      "norm_label": "orderstatus",
+      "id": "lib_utils_order_orderstatus"
     },
     {
       "label": "TRANSITIONS",
@@ -229,9 +429,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "lib_utils_order_transitions",
-      "community": 13,
-      "norm_label": "transitions"
+      "community": 37,
+      "norm_label": "transitions",
+      "id": "lib_utils_order_transitions"
     },
     {
       "label": "STATUS_LABELS",
@@ -239,9 +439,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L14",
       "_origin": "ast",
-      "id": "lib_utils_order_status_labels",
-      "community": 13,
-      "norm_label": "status_labels"
+      "community": 37,
+      "norm_label": "status_labels",
+      "id": "lib_utils_order_status_labels"
     },
     {
       "label": "getNextAllowedStatuses()",
@@ -249,9 +449,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L23",
       "_origin": "ast",
-      "id": "lib_utils_order_getnextallowedstatuses",
-      "community": 13,
-      "norm_label": "getnextallowedstatuses()"
+      "community": 37,
+      "norm_label": "getnextallowedstatuses()",
+      "id": "lib_utils_order_getnextallowedstatuses"
     },
     {
       "label": "isTerminalStatus()",
@@ -259,9 +459,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L27",
       "_origin": "ast",
-      "id": "lib_utils_order_isterminalstatus",
-      "community": 13,
-      "norm_label": "isterminalstatus()"
+      "community": 37,
+      "norm_label": "isterminalstatus()",
+      "id": "lib_utils_order_isterminalstatus"
     },
     {
       "label": "getStatusLabel()",
@@ -269,9 +469,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L31",
       "_origin": "ast",
-      "id": "lib_utils_order_getstatuslabel",
-      "community": 13,
-      "norm_label": "getstatuslabel()"
+      "community": 37,
+      "norm_label": "getstatuslabel()",
+      "id": "lib_utils_order_getstatuslabel"
     },
     {
       "label": "useOrders.test.tsx",
@@ -1429,7 +1629,7 @@
       "source_file": "lib/utils/order.test.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 13,
+      "community": 37,
       "norm_label": "order.test.ts",
       "id": "lib_utils_order_test"
     },
@@ -3119,7 +3319,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 3,
+      "community": 1,
       "norm_label": "tsconfig.json",
       "id": "tsconfig"
     },
@@ -3339,7 +3539,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L25",
       "_origin": "ast",
-      "community": 3,
+      "community": 1,
       "norm_label": "include",
       "id": "tsconfig_include"
     },
@@ -3349,7 +3549,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L25",
       "_origin": "ast",
-      "community": 3,
+      "community": 1,
       "norm_label": "next-env.d.ts",
       "id": "ref_next_env_d_ts"
     },
@@ -3359,7 +3559,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L25",
       "_origin": "ast",
-      "community": 3,
+      "community": 1,
       "norm_label": "**/*.ts",
       "id": "ref_ts"
     },
@@ -3369,7 +3569,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L25",
       "_origin": "ast",
-      "community": 3,
+      "community": 1,
       "norm_label": "**/*.tsx",
       "id": "ref_tsx"
     },
@@ -3379,7 +3579,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L25",
       "_origin": "ast",
-      "community": 3,
+      "community": 1,
       "norm_label": ".next/types/**/*.ts",
       "id": "ref_next_types_ts"
     },
@@ -3389,7 +3589,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L25",
       "_origin": "ast",
-      "community": 3,
+      "community": 1,
       "norm_label": ".next/dev/types/**/*.ts",
       "id": "ref_next_dev_types_ts"
     },
@@ -3399,7 +3599,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L25",
       "_origin": "ast",
-      "community": 3,
+      "community": 1,
       "norm_label": "**/*.mts",
       "id": "ref_mts"
     },
@@ -3409,7 +3609,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L33",
       "_origin": "ast",
-      "community": 3,
+      "community": 1,
       "norm_label": "exclude",
       "id": "tsconfig_exclude"
     },
@@ -3419,7 +3619,7 @@
       "source_file": "tsconfig.json",
       "source_location": "L33",
       "_origin": "ast",
-      "community": 3,
+      "community": 1,
       "norm_label": "node_modules",
       "id": "ref_node_modules"
     }
@@ -3428,12 +3628,230 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/[restaurantSlug]/layout.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "app_dashboard_restaurantslug_layout",
+      "target": "app_dashboard_restaurantslug_layout_restaurantlayout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/[restaurantSlug]/layout.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "app_dashboard_restaurantslug_layout",
+      "target": "components_dashboard_restaurantmembershipprovider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/[restaurantSlug]/layout.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "app_dashboard_restaurantslug_layout",
+      "target": "components_dashboard_restaurantmembershipprovider_restaurantmembershipprovider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/dashboard/page.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "app_dashboard_dashboard_page",
+      "target": "app_dashboard_dashboard_page_dashboardpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/dashboard/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "app_dashboard_dashboard_page",
+      "target": "components_dashboard_createrestaurantdialog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/dashboard/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "app_dashboard_dashboard_page",
+      "target": "components_dashboard_createrestaurantdialog_createrestaurantdialog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/layout.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "app_dashboard_layout",
+      "target": "app_dashboard_layout_dashboardlayout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/layout.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "app_dashboard_layout",
+      "target": "components_dashboard_signoutbutton",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/layout.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "app_dashboard_layout",
+      "target": "components_dashboard_signoutbutton_signoutbutton",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/CreateRestaurantDialog.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "components_dashboard_createrestaurantdialog",
+      "target": "components_dashboard_createrestaurantdialog_createrestaurantdialog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/CreateRestaurantDialog.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "components_dashboard_createrestaurantdialog",
+      "target": "components_dashboard_createrestaurantform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/CreateRestaurantDialog.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "components_dashboard_createrestaurantdialog",
+      "target": "components_dashboard_createrestaurantform_createrestaurantform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/CreateRestaurantForm.tsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "components_dashboard_createrestaurantform",
+      "target": "components_dashboard_createrestaurantform_country_options",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/CreateRestaurantForm.tsx",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "components_dashboard_createrestaurantform",
+      "target": "components_dashboard_createrestaurantform_createrestaurantform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "components_dashboard_restaurantmembershipprovider",
+      "target": "components_dashboard_restaurantmembershipprovider_memberrole",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "components_dashboard_restaurantmembershipprovider",
+      "target": "components_dashboard_restaurantmembershipprovider_restaurant",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "components_dashboard_restaurantmembershipprovider",
+      "target": "components_dashboard_restaurantmembershipprovider_restaurantmembership",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "components_dashboard_restaurantmembershipprovider",
+      "target": "components_dashboard_restaurantmembershipprovider_restaurantmembershipcontext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "components_dashboard_restaurantmembershipprovider",
+      "target": "components_dashboard_restaurantmembershipprovider_restaurantmembershipprovider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/RestaurantMembershipProvider.tsx",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "components_dashboard_restaurantmembershipprovider",
+      "target": "components_dashboard_restaurantmembershipprovider_userestaurantmembership",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/SignOutButton.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "components_dashboard_signoutbutton",
+      "target": "components_dashboard_signoutbutton_signoutbutton",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "hooks/useOrders.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders",
-      "target": "hooks_useorders_order",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_order"
     },
     {
       "relation": "contains",
@@ -3441,9 +3859,9 @@
       "source_file": "hooks/useOrders.ts",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders",
-      "target": "hooks_useorders_orderitem",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_orderitem"
     },
     {
       "relation": "contains",
@@ -3451,9 +3869,9 @@
       "source_file": "hooks/useOrders.ts",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders",
-      "target": "hooks_useorders_orderwithitems",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_orderwithitems"
     },
     {
       "relation": "contains",
@@ -3461,9 +3879,9 @@
       "source_file": "hooks/useOrders.ts",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders",
-      "target": "hooks_useorders_useorders",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_useorders"
     },
     {
       "relation": "imports_from",
@@ -3472,9 +3890,9 @@
       "source_file": "hooks/useOrders.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders",
-      "target": "lib_supabase_client",
-      "confidence_score": 1.0
+      "target": "lib_supabase_client"
     },
     {
       "relation": "imports",
@@ -3483,9 +3901,9 @@
       "source_file": "hooks/useOrders.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders",
-      "target": "lib_supabase_client_createclient",
-      "confidence_score": 1.0
+      "target": "lib_supabase_client_createclient"
     },
     {
       "relation": "imports_from",
@@ -3494,9 +3912,9 @@
       "source_file": "hooks/useOrders.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders",
-      "target": "lib_types_database",
-      "confidence_score": 1.0
+      "target": "lib_types_database"
     },
     {
       "relation": "imports",
@@ -3505,9 +3923,9 @@
       "source_file": "hooks/useOrders.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders",
-      "target": "lib_types_database_database",
-      "confidence_score": 1.0
+      "target": "lib_types_database_database"
     },
     {
       "relation": "imports_from",
@@ -3548,9 +3966,9 @@
       "source_file": "lib/supabase/client.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_supabase_client",
-      "target": "lib_supabase_client_createclient",
-      "confidence_score": 1.0
+      "target": "lib_supabase_client_createclient"
     },
     {
       "relation": "imports_from",
@@ -3559,9 +3977,9 @@
       "source_file": "lib/supabase/client.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_supabase_client",
-      "target": "lib_types_database",
-      "confidence_score": 1.0
+      "target": "lib_types_database"
     },
     {
       "relation": "imports",
@@ -3570,9 +3988,9 @@
       "source_file": "lib/supabase/client.ts",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_supabase_client",
-      "target": "lib_types_database_database",
-      "confidence_score": 1.0
+      "target": "lib_types_database_database"
     },
     {
       "relation": "contains",
@@ -3580,9 +3998,9 @@
       "source_file": "lib/supabase/server.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_supabase_server",
-      "target": "lib_supabase_server_createclient",
-      "confidence_score": 1.0
+      "target": "lib_supabase_server_createclient"
     },
     {
       "relation": "imports_from",
@@ -3591,9 +4009,9 @@
       "source_file": "lib/supabase/server.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_supabase_server",
-      "target": "lib_types_database",
-      "confidence_score": 1.0
+      "target": "lib_types_database"
     },
     {
       "relation": "imports",
@@ -3602,9 +4020,9 @@
       "source_file": "lib/supabase/server.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_supabase_server",
-      "target": "lib_types_database_database",
-      "confidence_score": 1.0
+      "target": "lib_types_database_database"
     },
     {
       "relation": "contains",
@@ -3612,9 +4030,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L520",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_types_database",
-      "target": "lib_types_database_compositetypes",
-      "confidence_score": 1.0
+      "target": "lib_types_database_compositetypes"
     },
     {
       "relation": "contains",
@@ -3622,9 +4040,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L537",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_types_database",
-      "target": "lib_types_database_constants",
-      "confidence_score": 1.0
+      "target": "lib_types_database_constants"
     },
     {
       "relation": "contains",
@@ -3632,9 +4050,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_types_database",
-      "target": "lib_types_database_database",
-      "confidence_score": 1.0
+      "target": "lib_types_database_database"
     },
     {
       "relation": "contains",
@@ -3642,9 +4060,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L420",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_types_database",
-      "target": "lib_types_database_databasewithoutinternals",
-      "confidence_score": 1.0
+      "target": "lib_types_database_databasewithoutinternals"
     },
     {
       "relation": "contains",
@@ -3652,9 +4070,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L422",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_types_database",
-      "target": "lib_types_database_defaultschema",
-      "confidence_score": 1.0
+      "target": "lib_types_database_defaultschema"
     },
     {
       "relation": "contains",
@@ -3662,9 +4080,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L503",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_types_database",
-      "target": "lib_types_database_enums",
-      "confidence_score": 1.0
+      "target": "lib_types_database_enums"
     },
     {
       "relation": "contains",
@@ -3672,9 +4090,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_types_database",
-      "target": "lib_types_database_json",
-      "confidence_score": 1.0
+      "target": "lib_types_database_json"
     },
     {
       "relation": "contains",
@@ -3682,9 +4100,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L424",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_types_database",
-      "target": "lib_types_database_tables",
-      "confidence_score": 1.0
+      "target": "lib_types_database_tables"
     },
     {
       "relation": "contains",
@@ -3692,9 +4110,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L453",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_types_database",
-      "target": "lib_types_database_tablesinsert",
-      "confidence_score": 1.0
+      "target": "lib_types_database_tablesinsert"
     },
     {
       "relation": "contains",
@@ -3702,9 +4120,9 @@
       "source_file": "lib/types/database.ts",
       "source_location": "L478",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_types_database",
-      "target": "lib_types_database_tablesupdate",
-      "confidence_score": 1.0
+      "target": "lib_types_database_tablesupdate"
     },
     {
       "relation": "imports_from",
@@ -3713,9 +4131,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_order",
-      "target": "lib_types_database",
-      "confidence_score": 1.0
+      "target": "lib_types_database"
     },
     {
       "relation": "imports",
@@ -3724,9 +4142,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_order",
-      "target": "lib_types_database_database",
-      "confidence_score": 1.0
+      "target": "lib_types_database_database"
     },
     {
       "relation": "contains",
@@ -3734,9 +4152,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_order",
-      "target": "lib_utils_order_getnextallowedstatuses",
-      "confidence_score": 1.0
+      "target": "lib_utils_order_getnextallowedstatuses"
     },
     {
       "relation": "contains",
@@ -3744,9 +4162,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L31",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_order",
-      "target": "lib_utils_order_getstatuslabel",
-      "confidence_score": 1.0
+      "target": "lib_utils_order_getstatuslabel"
     },
     {
       "relation": "contains",
@@ -3754,9 +4172,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L27",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_order",
-      "target": "lib_utils_order_isterminalstatus",
-      "confidence_score": 1.0
+      "target": "lib_utils_order_isterminalstatus"
     },
     {
       "relation": "contains",
@@ -3764,9 +4182,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_order",
-      "target": "lib_utils_order_orderstatus",
-      "confidence_score": 1.0
+      "target": "lib_utils_order_orderstatus"
     },
     {
       "relation": "contains",
@@ -3774,9 +4192,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_order",
-      "target": "lib_utils_order_status_labels",
-      "confidence_score": 1.0
+      "target": "lib_utils_order_status_labels"
     },
     {
       "relation": "contains",
@@ -3784,9 +4202,9 @@
       "source_file": "lib/utils/order.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_utils_order",
-      "target": "lib_utils_order_transitions",
-      "confidence_score": 1.0
+      "target": "lib_utils_order_transitions"
     },
     {
       "relation": "imports_from",
@@ -7445,5 +7863,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "9276b0fa46f071af99a8b4f5a7edf45028830ed5"
+  "built_at_commit": "65847190ef51ce48439e6dc5e0ce090324a1e160"
 }

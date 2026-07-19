@@ -1,16 +1,16 @@
 # Graph Report - menu-platform  (2026-07-19)
 
 ## Corpus Check
-- 58 files · ~20,505 words
+- 66 files · ~21,418 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 342 nodes · 388 edges · 36 communities (25 shown, 11 thin omitted)
+- 362 nodes · 409 edges · 37 communities (25 shown, 12 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `9276b0fa`
+- Built from commit: `65847190`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -43,6 +43,7 @@
 - badge.tsx
 - slug.ts
 - middleware.ts
+- layout.tsx
 - proxy.ts
 - useOrders.test.tsx
 
@@ -73,23 +74,23 @@
 ## Import Cycles
 - None detected.
 
-## Communities (36 total, 11 thin omitted)
+## Communities (37 total, 12 thin omitted)
 
 ### Community 0 - "devDependencies"
 Cohesion: 0.06
 Nodes (31): eslint, eslint-config-next, jsdom, devDependencies, eslint, eslint-config-next, jsdom, supabase (+23 more)
 
 ### Community 1 - "compilerOptions"
-Cohesion: 0.10
-Nodes (21): ./*, dom, dom.iterable, esnext, compilerOptions, allowJs, esModuleInterop, incremental (+13 more)
+Cohesion: 0.06
+Nodes (30): ./*, dom, dom.iterable, esnext, **/*.mts, .next/dev/types/**/*.ts, next-env.d.ts, .next/types/**/*.ts (+22 more)
 
 ### Community 2 - "dependencies"
 Cohesion: 0.07
 Nodes (29): @base-ui/react, class-variance-authority, clsx, lucide-react, next, next-themes, dependencies, @base-ui/react (+21 more)
 
 ### Community 3 - "include"
-Cohesion: 0.20
-Nodes (9): **/*.mts, .next/dev/types/**/*.ts, next-env.d.ts, .next/types/**/*.ts, node_modules, **/*.ts, **/*.tsx, exclude (+1 more)
+Cohesion: 0.25
+Nodes (5): MemberRole, Restaurant, RestaurantMembership, RestaurantMembershipContext, RestaurantMembershipProvider()
 
 ### Community 4 - "package.json"
 Cohesion: 0.18
@@ -112,8 +113,8 @@ Cohesion: 0.09
 Nodes (21): aliases, components, hooks, lib, ui, utils, iconLibrary, menuAccent (+13 more)
 
 ### Community 13 - "dialog.tsx"
-Cohesion: 0.36
-Nodes (6): getNextAllowedStatuses(), getStatusLabel(), isTerminalStatus(), OrderStatus, STATUS_LABELS, TRANSITIONS
+Cohesion: 0.38
+Nodes (3): CreateRestaurantDialog(), COUNTRY_OPTIONS, CreateRestaurantForm()
 
 ### Community 14 - "graphify reference: extra exports and benchmark"
 Cohesion: 0.22
@@ -148,27 +149,27 @@ Cohesion: 0.70
 Nodes (4): isPublicRoute(), PUBLIC_EXACT, PUBLIC_PREFIXES, updateSession()
 
 ### Community 37 - "useOrders.test.tsx"
-Cohesion: 0.08
-Nodes (25): Order, OrderItem, OrderWithItems, eqMock, fromMock, Handler, handlers, initialOrder (+17 more)
+Cohesion: 0.07
+Nodes (31): Order, OrderItem, OrderWithItems, eqMock, fromMock, Handler, handlers, initialOrder (+23 more)
 
 ## Knowledge Gaps
-- **158 isolated node(s):** `Order`, `OrderItem`, `OrderWithItems`, `Json`, `DatabaseWithoutInternals` (+153 more)
+- **163 isolated node(s):** `COUNTRY_OPTIONS`, `Restaurant`, `MemberRole`, `RestaurantMembership`, `RestaurantMembershipContext` (+158 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **11 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **12 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `devDependencies` connect `devDependencies` to `package.json`?**
-  _High betweenness centrality (0.028) - this node is a cross-community bridge._
+  _High betweenness centrality (0.025) - this node is a cross-community bridge._
 - **Why does `dependencies` connect `dependencies` to `package.json`?**
-  _High betweenness centrality (0.027) - this node is a cross-community bridge._
-- **What connects `Order`, `OrderItem`, `OrderWithItems` to the rest of the system?**
-  _158 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _High betweenness centrality (0.024) - this node is a cross-community bridge._
+- **What connects `COUNTRY_OPTIONS`, `Restaurant`, `MemberRole` to the rest of the system?**
+  _163 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `devDependencies` be split into smaller, more focused modules?**
   _Cohesion score 0.06451612903225806 - nodes in this community are weakly interconnected._
 - **Should `compilerOptions` be split into smaller, more focused modules?**
-  _Cohesion score 0.09523809523809523 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06451612903225806 - nodes in this community are weakly interconnected._
 - **Should `dependencies` be split into smaller, more focused modules?**
   _Cohesion score 0.06896551724137931 - nodes in this community are weakly interconnected._
 - **Should `cn` be split into smaller, more focused modules?**

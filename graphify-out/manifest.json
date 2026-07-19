@@ -313,5 +313,45 @@
     "mtime": 1784461621.963823,
     "ast_hash": "18fa9c2db0047e2e98c9dfd1c617ef03",
     "semantic_hash": ""
+  },
+  ".claude/launch.json": {
+    "mtime": 1784462021.1843448,
+    "ast_hash": "82ba9d800a852226888a428006b0ee81",
+    "semantic_hash": ""
+  },
+  "app/(dashboard)/[restaurantSlug]/layout.tsx": {
+    "mtime": 1784461901.5801537,
+    "ast_hash": "c0f4a4ae882e0c63ae62b196ba4531f9",
+    "semantic_hash": ""
+  },
+  "app/(dashboard)/dashboard/page.tsx": {
+    "mtime": 1784461891.8115532,
+    "ast_hash": "f04cbd7e516150b7e25f91b417dffcb5",
+    "semantic_hash": ""
+  },
+  "app/(dashboard)/layout.tsx": {
+    "mtime": 1784461854.1352262,
+    "ast_hash": "c0600db1d6c82388e72152ad109f13a6",
+    "semantic_hash": ""
+  },
+  "components/dashboard/CreateRestaurantDialog.tsx": {
+    "mtime": 1784461960.2643633,
+    "ast_hash": "c45961c034fa621bc1696d5be59b5baf",
+    "semantic_hash": ""
+  },
+  "components/dashboard/CreateRestaurantForm.tsx": {
+    "mtime": 1784461973.4153304,
+    "ast_hash": "766328fd4bb61dcb72a5795a97fc320a",
+    "semantic_hash": ""
+  },
+  "components/dashboard/RestaurantMembershipProvider.tsx": {
+    "mtime": 1784461843.8927436,
+    "ast_hash": "7805247a5eca4b81247806fc552788fc",
+    "semantic_hash": ""
+  },
+  "components/dashboard/SignOutButton.tsx": {
+    "mtime": 1784461849.0320115,
+    "ast_hash": "52f7f24f787c1e0d0cb310e9d62c132e",
+    "semantic_hash": ""
   }
 }

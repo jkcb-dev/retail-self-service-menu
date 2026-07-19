@@ -95,7 +95,12 @@ export function CreateRestaurantForm({ onCreated }: { onCreated?: () => void }) 
           onValueChange={(value) => value && setCountryCode(value)}
         >
           <SelectTrigger id="country">
-            <SelectValue />
+            <SelectValue>
+              {(value: string) => {
+                const c = COUNTRY_OPTIONS.find((c) => c.code === value);
+                return c ? `${c.label} (${c.currency})` : "";
+              }}
+            </SelectValue>
           </SelectTrigger>
           <SelectContent>
             {COUNTRY_OPTIONS.map((c) => (
