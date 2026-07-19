@@ -2,27 +2,10 @@
 
 import { useEffect, useState } from "react";
 import { createClient } from "@/lib/supabase/client";
+import type { Database } from "@/lib/types/database";
 
-// TODO: reemplazar estos tipos manuales por `Database['public']['Tables']['orders']['Row']`
-// y `Database['public']['Tables']['order_items']['Row']` una vez que exista lib/types/database.ts
-// (bloqueado hasta que se cree el proyecto Supabase).
-type Order = {
-  id: string;
-  restaurant_id: string;
-  customer_name: string;
-  status: string;
-  total: number;
-  created_at: string;
-  [key: string]: unknown;
-};
-
-type OrderItem = {
-  id: string;
-  order_id: string;
-  product_name: string;
-  quantity: number;
-  [key: string]: unknown;
-};
+type Order = Database["public"]["Tables"]["orders"]["Row"];
+type OrderItem = Database["public"]["Tables"]["order_items"]["Row"];
 
 export type OrderWithItems = Order & { order_items: OrderItem[] };
 

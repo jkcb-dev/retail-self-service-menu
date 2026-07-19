@@ -20,8 +20,8 @@
     "semantic_hash": "9b77af189a21a7a64e4bd7a426f64176"
   },
   "package.json": {
-    "mtime": 1784410650.570811,
-    "ast_hash": "9a239b1fecfe456d3b14db5aca54b23c",
+    "mtime": 1784413939.7164032,
+    "ast_hash": "ecf8201092ddf7989de5aeb53d20aa90",
     "semantic_hash": ""
   },
   "postcss.config.mjs": {
@@ -190,8 +190,8 @@
     "semantic_hash": ""
   },
   "vitest.config.ts": {
-    "mtime": 1784410636.8092,
-    "ast_hash": "204f1535935fce5b33dd8aba4aabe499",
+    "mtime": 1784413835.9692266,
+    "ast_hash": "17cae30bf49e6b7aacaa4a03544cae8b",
     "semantic_hash": ""
   },
   "vitest.setup.ts": {
@@ -282,6 +282,16 @@
   "proxy.ts": {
     "mtime": 1784413680.429601,
     "ast_hash": "b1890da184641df6980231a1cd53ca51",
+    "semantic_hash": ""
+  },
+  "hooks/useCart.test.tsx": {
+    "mtime": 1784413893.7991571,
+    "ast_hash": "f5db6991420fe14d54bde1d645bcdf74",
+    "semantic_hash": ""
+  },
+  "hooks/useCart.ts": {
+    "mtime": 1784413889.423191,
+    "ast_hash": "e24e7b07d83e5e6c466cfa710db23e3f",
     "semantic_hash": ""
   }
 }

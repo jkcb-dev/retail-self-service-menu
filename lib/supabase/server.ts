@@ -1,13 +1,11 @@
 import { createServerClient } from "@supabase/ssr";
 import { cookies } from "next/headers";
-// TODO: agregar `import type { Database } from "@/lib/types/database"` y tipar
-// createServerClient<Database>(...) una vez que `supabase gen types` genere ese archivo
-// (bloqueado hasta que exista el proyecto Supabase).
+import type { Database } from "@/lib/types/database";
 
 export async function createClient() {
   const cookieStore = await cookies();
 
-  return createServerClient(
+  return createServerClient<Database>(
     process.env.NEXT_PUBLIC_SUPABASE_URL!,
     process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
     {

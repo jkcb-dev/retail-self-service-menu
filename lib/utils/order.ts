@@ -1,13 +1,6 @@
-// TODO: una vez que `supabase gen types` genere lib/types/database.ts (bloqueado por
-// la creación del proyecto Supabase), reemplazar este tipo local por
-// `Database['public']['Enums']['order_status']` para que el enum tenga una sola fuente.
-export type OrderStatus =
-  | "pending"
-  | "confirmed"
-  | "preparing"
-  | "ready"
-  | "delivered"
-  | "cancelled";
+import type { Database } from "@/lib/types/database";
+
+export type OrderStatus = Database["public"]["Enums"]["order_status"];
 
 const TRANSITIONS: Record<OrderStatus, OrderStatus[]> = {
   pending: ["confirmed", "cancelled"],
