@@ -37,8 +37,16 @@ const orderMock = vi.fn();
 const selectMock = vi.fn();
 const fromMock = vi.fn();
 
+const setAuthMock = vi.fn();
+
 vi.mock("@/lib/supabase/client", () => ({
   createClient: () => ({
+    auth: {
+      getSession: vi.fn().mockResolvedValue({
+        data: { session: { access_token: "test-token" } },
+      }),
+    },
+    realtime: { setAuth: setAuthMock },
     from: fromMock,
     channel: vi.fn(() => makeChannel()),
     removeChannel: removeChannelMock,
@@ -49,6 +57,7 @@ beforeEach(() => {
   Object.keys(handlers).forEach((k) => delete handlers[k]);
   removeChannelMock.mockClear();
   subscribeMock.mockClear();
+  setAuthMock.mockClear();
 
   orderMock.mockResolvedValue({ data: [initialOrder] });
   eqMock.mockReturnValue({ order: orderMock });
@@ -57,6 +66,14 @@ beforeEach(() => {
 });
 
 describe("useOrders", () => {
+  it("propagates the session to the realtime client before subscribing (avoids the anon-role race)", async () => {
+    const { result } = renderHook(() => useOrders("rest-1"));
+    await waitFor(() => expect(result.current).toHaveLength(1));
+
+    expect(setAuthMock).toHaveBeenCalledWith("test-token");
+    expect(subscribeMock).toHaveBeenCalled();
+  });
+
   it("loads the initial set of orders for the restaurant", async () => {
     const { result } = renderHook(() => useOrders("rest-1"));
 
