@@ -44,6 +44,11 @@ end;
 $$;
 
 create temporary table test_fixtures (key text primary key, value uuid);
+-- The role switches to authenticated/anon further down (via test_login_as/test_logout)
+-- to exercise RLS, but the temp table is owned by the connecting (superuser) role —
+-- without this grant, inserts issued while impersonating authenticated/anon fail with
+-- "permission denied for table test_fixtures".
+grant all on test_fixtures to authenticated, anon;
 
 insert into test_fixtures values ('owner', test_create_user('owner@test.com'));
 insert into test_fixtures values ('outsider', test_create_user('outsider@test.com'));
@@ -148,6 +153,10 @@ select public.create_order_with_items(
     jsonb_build_object('product_id', (select value from test_fixtures where key = 'product_id'), 'quantity', 2)
   )
 );
+
+-- switch back to a member role to read the order back — anon has no SELECT grant on
+-- orders (by design, see 002_orders_flow.sql), so this assertion must run as a member.
+select test_login_as((select value from test_fixtures where key = 'owner'));
 
 select is(
   (select total from public.orders where customer_name = 'Jane Doe'),

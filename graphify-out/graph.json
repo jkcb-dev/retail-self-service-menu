@@ -6,12 +6,262 @@
     {
       "label": "page.tsx",
       "file_type": "code",
+      "source_file": "app/(dashboard)/[restaurantSlug]/orders/page.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_dashboard_restaurantslug_orders_page",
+      "community": 33,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "OrdersPage()",
+      "file_type": "code",
+      "source_file": "app/(dashboard)/[restaurantSlug]/orders/page.tsx",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "app_dashboard_restaurantslug_orders_page_orderspage",
+      "community": 33,
+      "norm_label": "orderspage()"
+    },
+    {
+      "label": "OrderCard.tsx",
+      "file_type": "code",
+      "source_file": "components/dashboard/OrderCard.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "components_dashboard_ordercard",
+      "community": 33,
+      "norm_label": "ordercard.tsx"
+    },
+    {
+      "label": "elapsedMinutes()",
+      "file_type": "code",
+      "source_file": "components/dashboard/OrderCard.tsx",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "components_dashboard_ordercard_elapsedminutes",
+      "community": 33,
+      "norm_label": "elapsedminutes()"
+    },
+    {
+      "label": "OrderCard()",
+      "file_type": "code",
+      "source_file": "components/dashboard/OrderCard.tsx",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "components_dashboard_ordercard_ordercard",
+      "community": 33,
+      "norm_label": "ordercard()"
+    },
+    {
+      "label": "OrderStatusBadge.tsx",
+      "file_type": "code",
+      "source_file": "components/dashboard/OrderStatusBadge.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "components_dashboard_orderstatusbadge",
+      "community": 33,
+      "norm_label": "orderstatusbadge.tsx"
+    },
+    {
+      "label": "VARIANT_BY_STATUS",
+      "file_type": "code",
+      "source_file": "components/dashboard/OrderStatusBadge.tsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "components_dashboard_orderstatusbadge_variant_by_status",
+      "community": 33,
+      "norm_label": "variant_by_status"
+    },
+    {
+      "label": "OrderStatusBadge()",
+      "file_type": "code",
+      "source_file": "components/dashboard/OrderStatusBadge.tsx",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "components_dashboard_orderstatusbadge_orderstatusbadge",
+      "community": 33,
+      "norm_label": "orderstatusbadge()"
+    },
+    {
+      "label": "useOrders.test.tsx",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "hooks_useorders_test",
+      "community": 33,
+      "norm_label": "useorders.test.tsx"
+    },
+    {
+      "label": "Handler",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "hooks_useorders_test_handler",
+      "community": 33,
+      "norm_label": "handler"
+    },
+    {
+      "label": "handlers",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "hooks_useorders_test_handlers",
+      "community": 33,
+      "norm_label": "handlers"
+    },
+    {
+      "label": "removeChannelMock",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "hooks_useorders_test_removechannelmock",
+      "community": 33,
+      "norm_label": "removechannelmock"
+    },
+    {
+      "label": "subscribeMock",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "hooks_useorders_test_subscribemock",
+      "community": 33,
+      "norm_label": "subscribemock"
+    },
+    {
+      "label": "makeChannel()",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "hooks_useorders_test_makechannel",
+      "community": 33,
+      "norm_label": "makechannel()"
+    },
+    {
+      "label": "initialOrder",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "hooks_useorders_test_initialorder",
+      "community": 33,
+      "norm_label": "initialorder"
+    },
+    {
+      "label": "eqMock",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L35",
+      "_origin": "ast",
+      "id": "hooks_useorders_test_eqmock",
+      "community": 33,
+      "norm_label": "eqmock"
+    },
+    {
+      "label": "orderMock",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L36",
+      "_origin": "ast",
+      "id": "hooks_useorders_test_ordermock",
+      "community": 33,
+      "norm_label": "ordermock"
+    },
+    {
+      "label": "selectMock",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L37",
+      "_origin": "ast",
+      "id": "hooks_useorders_test_selectmock",
+      "community": 33,
+      "norm_label": "selectmock"
+    },
+    {
+      "label": "fromMock",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L38",
+      "_origin": "ast",
+      "id": "hooks_useorders_test_frommock",
+      "community": 33,
+      "norm_label": "frommock"
+    },
+    {
+      "label": "setAuthMock",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L40",
+      "_origin": "ast",
+      "id": "hooks_useorders_test_setauthmock",
+      "community": 33,
+      "norm_label": "setauthmock"
+    },
+    {
+      "label": "useOrders.ts",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "hooks_useorders",
+      "community": 33,
+      "norm_label": "useorders.ts"
+    },
+    {
+      "label": "Order",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.ts",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "hooks_useorders_order",
+      "community": 33,
+      "norm_label": "order"
+    },
+    {
+      "label": "OrderItem",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.ts",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "hooks_useorders_orderitem",
+      "community": 33,
+      "norm_label": "orderitem"
+    },
+    {
+      "label": "OrderWithItems",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.ts",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "hooks_useorders_orderwithitems",
+      "community": 33,
+      "norm_label": "orderwithitems"
+    },
+    {
+      "label": "useOrders()",
+      "file_type": "code",
+      "source_file": "hooks/useOrders.ts",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "hooks_useorders_useorders",
+      "community": 33,
+      "norm_label": "useorders()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
       "source_file": "app/(public)/r/[slug]/order/page.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "app_public_r_slug_order_page",
       "community": 42,
-      "norm_label": "page.tsx"
+      "norm_label": "page.tsx",
+      "id": "app_public_r_slug_order_page"
     },
     {
       "label": "Restaurant",
@@ -19,9 +269,9 @@
       "source_file": "app/(public)/r/[slug]/order/page.tsx",
       "source_location": "L17",
       "_origin": "ast",
-      "id": "app_public_r_slug_order_page_restaurant",
       "community": 42,
-      "norm_label": "restaurant"
+      "norm_label": "restaurant",
+      "id": "app_public_r_slug_order_page_restaurant"
     },
     {
       "label": "OrderPage()",
@@ -29,9 +279,9 @@
       "source_file": "app/(public)/r/[slug]/order/page.tsx",
       "source_location": "L19",
       "_origin": "ast",
-      "id": "app_public_r_slug_order_page_orderpage",
       "community": 42,
-      "norm_label": "orderpage()"
+      "norm_label": "orderpage()",
+      "id": "app_public_r_slug_order_page_orderpage"
     },
     {
       "label": "page.tsx",
@@ -39,9 +289,9 @@
       "source_file": "app/(public)/r/[slug]/page.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "app_public_r_slug_page",
       "community": 41,
-      "norm_label": "page.tsx"
+      "norm_label": "page.tsx",
+      "id": "app_public_r_slug_page"
     },
     {
       "label": "Product",
@@ -49,9 +299,9 @@
       "source_file": "app/(public)/r/[slug]/page.tsx",
       "source_location": "L8",
       "_origin": "ast",
-      "id": "app_public_r_slug_page_product",
       "community": 41,
-      "norm_label": "product"
+      "norm_label": "product",
+      "id": "app_public_r_slug_page_product"
     },
     {
       "label": "Category",
@@ -59,9 +309,9 @@
       "source_file": "app/(public)/r/[slug]/page.tsx",
       "source_location": "L9",
       "_origin": "ast",
-      "id": "app_public_r_slug_page_category",
       "community": 41,
-      "norm_label": "category"
+      "norm_label": "category",
+      "id": "app_public_r_slug_page_category"
     },
     {
       "label": "PublicMenuPage()",
@@ -69,9 +319,9 @@
       "source_file": "app/(public)/r/[slug]/page.tsx",
       "source_location": "L11",
       "_origin": "ast",
-      "id": "app_public_r_slug_page_publicmenupage",
       "community": 41,
-      "norm_label": "publicmenupage()"
+      "norm_label": "publicmenupage()",
+      "id": "app_public_r_slug_page_publicmenupage"
     },
     {
       "label": "MenuHeader.tsx",
@@ -79,9 +329,9 @@
       "source_file": "components/public/MenuHeader.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "components_public_menuheader",
       "community": 41,
-      "norm_label": "menuheader.tsx"
+      "norm_label": "menuheader.tsx",
+      "id": "components_public_menuheader"
     },
     {
       "label": "Restaurant",
@@ -89,9 +339,9 @@
       "source_file": "components/public/MenuHeader.tsx",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "components_public_menuheader_restaurant",
       "community": 41,
-      "norm_label": "restaurant"
+      "norm_label": "restaurant",
+      "id": "components_public_menuheader_restaurant"
     },
     {
       "label": "MenuHeader()",
@@ -99,9 +349,9 @@
       "source_file": "components/public/MenuHeader.tsx",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "components_public_menuheader_menuheader",
       "community": 41,
-      "norm_label": "menuheader()"
+      "norm_label": "menuheader()",
+      "id": "components_public_menuheader_menuheader"
     },
     {
       "label": "ProductCard.tsx",
@@ -109,9 +359,9 @@
       "source_file": "components/public/ProductCard.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "components_public_productcard",
       "community": 41,
-      "norm_label": "productcard.tsx"
+      "norm_label": "productcard.tsx",
+      "id": "components_public_productcard"
     },
     {
       "label": "Product",
@@ -119,9 +369,9 @@
       "source_file": "components/public/ProductCard.tsx",
       "source_location": "L9",
       "_origin": "ast",
-      "id": "components_public_productcard_product",
       "community": 41,
-      "norm_label": "product"
+      "norm_label": "product",
+      "id": "components_public_productcard_product"
     },
     {
       "label": "ProductCard()",
@@ -129,9 +379,9 @@
       "source_file": "components/public/ProductCard.tsx",
       "source_location": "L11",
       "_origin": "ast",
-      "id": "components_public_productcard_productcard",
       "community": 41,
-      "norm_label": "productcard()"
+      "norm_label": "productcard()",
+      "id": "components_public_productcard_productcard"
     },
     {
       "label": "page.tsx",
@@ -424,56 +674,6 @@
       "id": "components_dashboard_signoutbutton_signoutbutton"
     },
     {
-      "label": "useOrders.ts",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.ts",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 37,
-      "norm_label": "useorders.ts",
-      "id": "hooks_useorders"
-    },
-    {
-      "label": "Order",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.ts",
-      "source_location": "L7",
-      "_origin": "ast",
-      "community": 37,
-      "norm_label": "order",
-      "id": "hooks_useorders_order"
-    },
-    {
-      "label": "OrderItem",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.ts",
-      "source_location": "L8",
-      "_origin": "ast",
-      "community": 37,
-      "norm_label": "orderitem",
-      "id": "hooks_useorders_orderitem"
-    },
-    {
-      "label": "OrderWithItems",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.ts",
-      "source_location": "L10",
-      "_origin": "ast",
-      "community": 37,
-      "norm_label": "orderwithitems",
-      "id": "hooks_useorders_orderwithitems"
-    },
-    {
-      "label": "useOrders()",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.ts",
-      "source_location": "L12",
-      "_origin": "ast",
-      "community": 37,
-      "norm_label": "useorders()",
-      "id": "hooks_useorders_useorders"
-    },
-    {
       "label": "client.ts",
       "file_type": "code",
       "source_file": "lib/supabase/client.ts",
@@ -692,116 +892,6 @@
       "community": 37,
       "norm_label": "getstatuslabel()",
       "id": "lib_utils_order_getstatuslabel"
-    },
-    {
-      "label": "useOrders.test.tsx",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 33,
-      "norm_label": "useorders.test.tsx",
-      "id": "hooks_useorders_test"
-    },
-    {
-      "label": "Handler",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L5",
-      "_origin": "ast",
-      "community": 33,
-      "norm_label": "handler",
-      "id": "hooks_useorders_test_handler"
-    },
-    {
-      "label": "handlers",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L7",
-      "_origin": "ast",
-      "community": 33,
-      "norm_label": "handlers",
-      "id": "hooks_useorders_test_handlers"
-    },
-    {
-      "label": "removeChannelMock",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L8",
-      "_origin": "ast",
-      "community": 33,
-      "norm_label": "removechannelmock",
-      "id": "hooks_useorders_test_removechannelmock"
-    },
-    {
-      "label": "subscribeMock",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L9",
-      "_origin": "ast",
-      "community": 33,
-      "norm_label": "subscribemock",
-      "id": "hooks_useorders_test_subscribemock"
-    },
-    {
-      "label": "makeChannel()",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L11",
-      "_origin": "ast",
-      "community": 33,
-      "norm_label": "makechannel()",
-      "id": "hooks_useorders_test_makechannel"
-    },
-    {
-      "label": "initialOrder",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L25",
-      "_origin": "ast",
-      "community": 33,
-      "norm_label": "initialorder",
-      "id": "hooks_useorders_test_initialorder"
-    },
-    {
-      "label": "eqMock",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L35",
-      "_origin": "ast",
-      "community": 33,
-      "norm_label": "eqmock",
-      "id": "hooks_useorders_test_eqmock"
-    },
-    {
-      "label": "orderMock",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L36",
-      "_origin": "ast",
-      "community": 33,
-      "norm_label": "ordermock",
-      "id": "hooks_useorders_test_ordermock"
-    },
-    {
-      "label": "selectMock",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L37",
-      "_origin": "ast",
-      "community": 33,
-      "norm_label": "selectmock",
-      "id": "hooks_useorders_test_selectmock"
-    },
-    {
-      "label": "fromMock",
-      "file_type": "code",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L38",
-      "_origin": "ast",
-      "community": 33,
-      "norm_label": "frommock",
-      "id": "hooks_useorders_test_frommock"
     },
     {
       "label": "useCart.test.tsx",
@@ -3848,12 +3938,355 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/[restaurantSlug]/orders/page.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "app_dashboard_restaurantslug_orders_page",
+      "target": "app_dashboard_restaurantslug_orders_page_orderspage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/[restaurantSlug]/orders/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "app_dashboard_restaurantslug_orders_page",
+      "target": "components_dashboard_ordercard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/[restaurantSlug]/orders/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "app_dashboard_restaurantslug_orders_page",
+      "target": "components_dashboard_ordercard_ordercard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/[restaurantSlug]/orders/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "app_dashboard_restaurantslug_orders_page",
+      "target": "hooks_useorders",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/(dashboard)/[restaurantSlug]/orders/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "app_dashboard_restaurantslug_orders_page",
+      "target": "hooks_useorders_useorders",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/(dashboard)/[restaurantSlug]/orders/page.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "app_dashboard_restaurantslug_orders_page_orderspage",
+      "target": "hooks_useorders_useorders"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/OrderCard.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "components_dashboard_ordercard",
+      "target": "components_dashboard_ordercard_elapsedminutes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/OrderCard.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "components_dashboard_ordercard",
+      "target": "components_dashboard_ordercard_ordercard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/OrderCard.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "components_dashboard_ordercard",
+      "target": "components_dashboard_orderstatusbadge",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/OrderCard.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "components_dashboard_ordercard",
+      "target": "components_dashboard_orderstatusbadge_orderstatusbadge",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/OrderCard.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "components_dashboard_ordercard",
+      "target": "hooks_useorders",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/OrderCard.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "components_dashboard_ordercard",
+      "target": "hooks_useorders_orderwithitems",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/OrderCard.tsx",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "components_dashboard_ordercard_ordercard",
+      "target": "components_dashboard_ordercard_elapsedminutes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/OrderStatusBadge.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "components_dashboard_orderstatusbadge",
+      "target": "components_dashboard_orderstatusbadge_orderstatusbadge",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/dashboard/OrderStatusBadge.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "components_dashboard_orderstatusbadge",
+      "target": "components_dashboard_orderstatusbadge_variant_by_status",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_eqmock",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_frommock",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_handler",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_handlers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_initialorder",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_makechannel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_ordermock",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_removechannelmock",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_selectmock",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_setauthmock",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_test_subscribemock",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "hooks_useorders_test",
+      "target": "hooks_useorders_useorders",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.test.tsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "hooks_useorders_test_makechannel",
+      "target": "hooks_useorders_test_subscribemock",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "hooks_useorders",
+      "target": "hooks_useorders_order",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "hooks_useorders",
+      "target": "hooks_useorders_orderitem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "hooks_useorders",
+      "target": "hooks_useorders_orderwithitems",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "hooks/useOrders.ts",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "hooks_useorders",
+      "target": "hooks_useorders_useorders",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "app/(public)/r/[slug]/order/page.tsx",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_public_r_slug_order_page",
-      "target": "app_public_r_slug_order_page_orderpage",
-      "confidence_score": 1.0
+      "target": "app_public_r_slug_order_page_orderpage"
     },
     {
       "relation": "contains",
@@ -3861,9 +4294,9 @@
       "source_file": "app/(public)/r/[slug]/order/page.tsx",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_public_r_slug_order_page",
-      "target": "app_public_r_slug_order_page_restaurant",
-      "confidence_score": 1.0
+      "target": "app_public_r_slug_order_page_restaurant"
     },
     {
       "relation": "contains",
@@ -3871,9 +4304,9 @@
       "source_file": "app/(public)/r/[slug]/page.tsx",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_public_r_slug_page",
-      "target": "app_public_r_slug_page_category",
-      "confidence_score": 1.0
+      "target": "app_public_r_slug_page_category"
     },
     {
       "relation": "contains",
@@ -3881,9 +4314,9 @@
       "source_file": "app/(public)/r/[slug]/page.tsx",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_public_r_slug_page",
-      "target": "app_public_r_slug_page_product",
-      "confidence_score": 1.0
+      "target": "app_public_r_slug_page_product"
     },
     {
       "relation": "contains",
@@ -3891,9 +4324,9 @@
       "source_file": "app/(public)/r/[slug]/page.tsx",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_public_r_slug_page",
-      "target": "app_public_r_slug_page_publicmenupage",
-      "confidence_score": 1.0
+      "target": "app_public_r_slug_page_publicmenupage"
     },
     {
       "relation": "imports_from",
@@ -3902,9 +4335,9 @@
       "source_file": "app/(public)/r/[slug]/page.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_public_r_slug_page",
-      "target": "components_public_menuheader",
-      "confidence_score": 1.0
+      "target": "components_public_menuheader"
     },
     {
       "relation": "imports",
@@ -3913,9 +4346,9 @@
       "source_file": "app/(public)/r/[slug]/page.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_public_r_slug_page",
-      "target": "components_public_menuheader_menuheader",
-      "confidence_score": 1.0
+      "target": "components_public_menuheader_menuheader"
     },
     {
       "relation": "imports_from",
@@ -3924,9 +4357,9 @@
       "source_file": "app/(public)/r/[slug]/page.tsx",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_public_r_slug_page",
-      "target": "components_public_productcard",
-      "confidence_score": 1.0
+      "target": "components_public_productcard"
     },
     {
       "relation": "imports",
@@ -3935,9 +4368,9 @@
       "source_file": "app/(public)/r/[slug]/page.tsx",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_public_r_slug_page",
-      "target": "components_public_productcard_productcard",
-      "confidence_score": 1.0
+      "target": "components_public_productcard_productcard"
     },
     {
       "relation": "contains",
@@ -3945,9 +4378,9 @@
       "source_file": "components/public/MenuHeader.tsx",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_public_menuheader",
-      "target": "components_public_menuheader_menuheader",
-      "confidence_score": 1.0
+      "target": "components_public_menuheader_menuheader"
     },
     {
       "relation": "contains",
@@ -3955,9 +4388,9 @@
       "source_file": "components/public/MenuHeader.tsx",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_public_menuheader",
-      "target": "components_public_menuheader_restaurant",
-      "confidence_score": 1.0
+      "target": "components_public_menuheader_restaurant"
     },
     {
       "relation": "contains",
@@ -3965,9 +4398,9 @@
       "source_file": "components/public/ProductCard.tsx",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_public_productcard",
-      "target": "components_public_productcard_product",
-      "confidence_score": 1.0
+      "target": "components_public_productcard_product"
     },
     {
       "relation": "contains",
@@ -3975,9 +4408,9 @@
       "source_file": "components/public/ProductCard.tsx",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_public_productcard",
-      "target": "components_public_productcard_productcard",
-      "confidence_score": 1.0
+      "target": "components_public_productcard_productcard"
     },
     {
       "relation": "contains",
@@ -4271,123 +4704,6 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.ts",
-      "source_location": "L7",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders",
-      "target": "hooks_useorders_order"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.ts",
-      "source_location": "L8",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders",
-      "target": "hooks_useorders_orderitem"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.ts",
-      "source_location": "L10",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders",
-      "target": "hooks_useorders_orderwithitems"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.ts",
-      "source_location": "L12",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders",
-      "target": "hooks_useorders_useorders"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders",
-      "target": "lib_supabase_client"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders",
-      "target": "lib_supabase_client_createclient"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders",
-      "target": "lib_types_database"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders",
-      "target": "lib_types_database_database"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_useorders"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "hooks/useOrders.ts",
-      "source_location": "L16",
-      "weight": 1.0,
-      "source": "hooks_useorders_useorders",
-      "target": "lib_supabase_client_createclient"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
       "source_file": "lib/supabase/client.ts",
       "source_location": "L4",
       "weight": 1.0,
@@ -4674,117 +4990,6 @@
       "confidence_score": 1.0,
       "source": "lib_utils_order_test",
       "target": "lib_utils_order_getstatuslabel"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L35",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_eqmock"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L38",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_frommock"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_handler"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L7",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_handlers"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L25",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_initialorder"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L11",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_makechannel"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L36",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_ordermock"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L8",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_removechannelmock"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L37",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_selectmock"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L9",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_subscribemock"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks/useOrders.test.tsx",
-      "source_location": "L18",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "hooks_useorders_test_makechannel",
-      "target": "hooks_useorders_test_subscribemock"
     },
     {
       "relation": "imports_from",
@@ -8288,5 +8493,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "61a4658bd86c4f58e792eb0bbb1f92d38b998cc1"
+  "built_at_commit": "1294d8c77e6d829b83a4e69122518796f6234f63"
 }

@@ -295,13 +295,13 @@
     "semantic_hash": ""
   },
   "hooks/useOrders.test.tsx": {
-    "mtime": 1784414001.8795722,
-    "ast_hash": "df61f8918e2ebbe582a82e8e8be1f0c5",
+    "mtime": 1784483419.8344605,
+    "ast_hash": "36214b23dc158ea74260758a460d1d1e",
     "semantic_hash": ""
   },
   "hooks/useOrders.ts": {
-    "mtime": 1784461715.9681356,
-    "ast_hash": "bd223b5d02bb2491d97c24b14dd6a4a6",
+    "mtime": 1784483355.404088,
+    "ast_hash": "a9bf4192b6670174ea743a3b49482d28",
     "semantic_hash": ""
   },
   "lib/types/database.ts": {
@@ -387,6 +387,21 @@
   "components/public/ProductCard.tsx": {
     "mtime": 1784482550.2200418,
     "ast_hash": "1948d3f1e9a74340528d8f574197bef5",
+    "semantic_hash": ""
+  },
+  "app/(dashboard)/[restaurantSlug]/orders/page.tsx": {
+    "mtime": 1784482889.2750278,
+    "ast_hash": "d96a8cdda44d480647dc8e68a02ea277",
+    "semantic_hash": ""
+  },
+  "components/dashboard/OrderCard.tsx": {
+    "mtime": 1784482870.6587741,
+    "ast_hash": "6bc94dfdbb4faeadcc2b961f739ad376",
+    "semantic_hash": ""
+  },
+  "components/dashboard/OrderStatusBadge.tsx": {
+    "mtime": 1784482854.2963855,
+    "ast_hash": "28d9b0819f445c2864404891e4589967",
     "semantic_hash": ""
   }
 }
