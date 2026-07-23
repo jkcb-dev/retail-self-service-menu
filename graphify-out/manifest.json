@@ -250,8 +250,8 @@
     "semantic_hash": ""
   },
   "supabase/tests/policies.sql": {
-    "mtime": 1784410829.0284407,
-    "ast_hash": "e540ab9a861c7fe14d8cb3c391b3a856",
+    "mtime": 1784575849.7090132,
+    "ast_hash": "e27db895105ddcf8a31a9c43bc6cfade",
     "semantic_hash": ""
   },
   "lib/supabase/client.ts": {
@@ -402,6 +402,11 @@
   "components/dashboard/OrderStatusBadge.tsx": {
     "mtime": 1784482854.2963855,
     "ast_hash": "28d9b0819f445c2864404891e4589967",
+    "semantic_hash": ""
+  },
+  "supabase/.temp/pgdelta/catalog-local-migrations-6d2e9d659bddcf2663d37eb2c7def2efa86393a3b5e03405212f8e4c5c234ac7-1784575702011.json": {
+    "mtime": 1784575702.0127091,
+    "ast_hash": "ea033d30802ca30a6011586a41a3f836",
     "semantic_hash": ""
   }
 }
