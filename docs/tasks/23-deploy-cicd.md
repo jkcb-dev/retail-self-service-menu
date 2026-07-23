@@ -1,5 +1,7 @@
 # Tarea: Deploy a Vercel + CI/CD
 
+> **Esta es la Prioridad 0 del `TODO.md` — se ejecuta antes que cualquier otra tarea de la lista.** Razón: una vez que CI bloquea el merge sin `tsc`/`test`/`build` en verde, esos checks dejan de depender de que quien ejecute cada tarea posterior los haya corrido honestamente — los hace cumplir un sistema externo. Todas las demás tareas se vuelven más seguras después de esta.
+
 ## Objetivo
 El proyecto solo ha corrido en local (`npm run dev` / `npm run build`) hasta ahora. Esta tarea lo lleva a un deploy real y automatiza que tests/build corran antes de mergear cualquier cambio.
 

@@ -1,16 +1,16 @@
-# Graph Report - menu-platform  (2026-07-19)
+# Graph Report - menu-platform  (2026-07-23)
 
 ## Corpus Check
-- 76 files · ~24,146 words
+- 93 files · ~146,171 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 393 nodes · 440 edges · 43 communities (27 shown, 16 thin omitted)
+- 535 nodes · 581 edges · 54 communities (38 shown, 16 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `1294d8c7`
+- Built from commit: `53805a1c`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -52,6 +52,17 @@
 - page.tsx
 - page.tsx
 - page.tsx
+- TODO.md
+- Tarea: Observabilidad — monitoreo de errores y logging
+- Tarea: Modernizar el diseño / UI template
+- Tarea: Subida real de imágenes (Supabase Storage)
+- Tarea: Tests de componentes/páginas React
+- Tarea: Deploy a Vercel + CI/CD
+- Tarea: Estados de carga/vacío/error más pulidos
+- Tarea: Página `/settings/members` — invitar y gestionar staff
+- Tarea: Mitigación de abuso real en el pedido público
+- Tarea: Paginación en listas (productos, categorías, órdenes)
+- Tarea: Página `/settings` — editar info del restaurante
 
 ## God Nodes (most connected - your core abstractions)
 1. `cn()` - 55 edges
@@ -59,11 +70,11 @@
 3. `What You Must Do When Invoked` - 12 edges
 4. `/graphify` - 10 edges
 5. `graphify reference: extra exports and benchmark` - 8 edges
-6. `scripts` - 7 edges
-7. `include` - 7 edges
-8. `tailwind` - 6 edges
-9. `aliases` - 6 edges
-10. `graphify reference: query, path, explain` - 5 edges
+6. `Menu Platform — TODO para producción` - 7 edges
+7. `Tarea: Página `/settings` — editar info del restaurante` - 7 edges
+8. `Tarea: Página `/settings/members` — invitar y gestionar staff` - 7 edges
+9. `Tarea: Mitigación de abuso real en el pedido público` - 7 edges
+10. `scripts` - 7 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Card()` --calls--> `cn()`  [EXTRACTED]
@@ -80,7 +91,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (43 total, 16 thin omitted)
+## Communities (54 total, 16 thin omitted)
 
 ### Community 0 - "devDependencies"
 Cohesion: 0.06
@@ -166,8 +177,52 @@ Nodes (16): CompositeTypes, Constants, Database, DatabaseWithoutInternals, Defau
 Cohesion: 0.24
 Nodes (6): Category, Product, MenuHeader(), Restaurant, Product, ProductCard()
 
+### Community 43 - "TODO.md"
+Cohesion: 0.04
+Nodes (39): Alcance exacto, Contexto obligatorio, Fuera de alcance, Objetivo, Tarea: Notificación de pedido nuevo en cocina, Verificación, Alcance exacto, Cambios de código requeridos (+31 more)
+
+### Community 44 - "Tarea: Observabilidad — monitoreo de errores y logging"
+Cohesion: 0.18
+Nodes (10): 1. Sentry (o alternativa equivalente — Highlight.io, LogRocket; elegir Sentry si no hay razón para otra cosa, es el estándar de facto para Next.js), 2. Captura de errores en el punto central de mapeo, 3. Error boundary de Next.js, 4. Alertas mínimas, Alcance exacto, Contexto obligatorio, Fuera de alcance, Objetivo (+2 more)
+
+### Community 45 - "Tarea: Modernizar el diseño / UI template"
+Cohesion: 0.18
+Nodes (10): 1. Sistema de diseño (definir antes de tocar componentes), 2. Sidebar real del dashboard, 3. Dark mode, 4. Portal público (`/r/[slug]`) — la cara del producto de cara al cliente final, Alcance exacto, Contexto obligatorio — leer antes de tocar nada, Fuera de alcance, Objetivo (+2 more)
+
+### Community 46 - "Tarea: Subida real de imágenes (Supabase Storage)"
+Cohesion: 0.20
+Nodes (9): 1. Buckets y políticas (SQL o Dashboard, documentar cuál), 2. Componente de upload reutilizable, 3. Integración, Alcance exacto, Contexto obligatorio, Fuera de alcance, Objetivo, Tarea: Subida real de imágenes (Supabase Storage) (+1 more)
+
+### Community 47 - "Tarea: Tests de componentes/páginas React"
+Cohesion: 0.20
+Nodes (9): Alcance exacto (priorizado, no todo es igual de urgente), Contexto obligatorio, Explícitamente no cubierto en esta tarea (para no inflar el alcance), Fuera de alcance, Objetivo, Prioridad alta — formularios con lógica no trivial, Prioridad media — flujo público crítico, Tarea: Tests de componentes/páginas React (+1 more)
+
+### Community 48 - "Tarea: Deploy a Vercel + CI/CD"
+Cohesion: 0.20
+Nodes (9): 1. Deploy a Vercel, 2. CI con GitHub Actions, 3. Regla de protección de rama (documentar, es config de GitHub, no de código), Alcance exacto, Contexto obligatorio, Fuera de alcance, Objetivo, Tarea: Deploy a Vercel + CI/CD (+1 more)
+
+### Community 49 - "Tarea: Estados de carga/vacío/error más pulidos"
+Cohesion: 0.20
+Nodes (9): 1. Skeletons, 2. Estados vacíos con acción, 3. Estados de error, Alcance exacto, Contexto obligatorio — dónde están los "Cargando..." exactos a reemplazar, Fuera de alcance, Objetivo, Tarea: Estados de carga/vacío/error más pulidos (+1 more)
+
+### Community 50 - "Tarea: Página `/settings/members` — invitar y gestionar staff"
+Cohesion: 0.22
+Nodes (8): Alcance exacto, Contexto obligatorio (leer antes de escribir código), Diseño de la función: no hay sistema de invitación por correo todavía, Fuera de alcance (no hacer), Nueva migración: `supabase/migrations/003_invite_members.sql`, Objetivo, Tarea: Página `/settings/members` — invitar y gestionar staff, Verificación
+
+### Community 51 - "Tarea: Mitigación de abuso real en el pedido público"
+Cohesion: 0.22
+Nodes (8): Alcance exacto, Contexto obligatorio, Diseño de la solución, Fuera de alcance, Objetivo, Rate limiting por IP a nivel de base de datos (sin Edge Function, más simple de operar), Tarea: Mitigación de abuso real en el pedido público, Verificación
+
+### Community 52 - "Tarea: Paginación en listas (productos, categorías, órdenes)"
+Cohesion: 0.22
+Nodes (8): Alcance exacto, Categorías y productos (dashboard) — paginación simple, Contexto obligatorio — dónde están las consultas exactas a modificar, Fuera de alcance, Objetivo, Tarea: Paginación en listas (productos, categorías, órdenes), Verificación, Órdenes en tiempo real — decisión de diseño explícita
+
+### Community 53 - "Tarea: Página `/settings` — editar info del restaurante"
+Cohesion: 0.25
+Nodes (7): Alcance exacto, Contexto obligatorio, Decisión ya tomada: el slug NO es editable en esta tarea, Fuera de alcance, Objetivo, Tarea: Página `/settings` — editar info del restaurante, Verificación
+
 ## Knowledge Gaps
-- **171 isolated node(s):** `VARIANT_BY_STATUS`, `Handler`, `handlers`, `removeChannelMock`, `initialOrder` (+166 more)
+- **271 isolated node(s):** `Cómo usar esto`, `Prioridad 🔴 — bloqueante para producción real`, `Prioridad 🟡 — importante antes de una operación seria`, `Prioridad 🟢 — calidad, se puede iterar post-lanzamiento`, `Prioridad 🎨 — diseño` (+266 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **16 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -175,11 +230,11 @@ Nodes (6): Category, Product, MenuHeader(), Restaurant, Product, ProductCard()
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `devDependencies` connect `devDependencies` to `package.json`?**
-  _High betweenness centrality (0.021) - this node is a cross-community bridge._
+  _High betweenness centrality (0.011) - this node is a cross-community bridge._
 - **Why does `dependencies` connect `dependencies` to `package.json`?**
-  _High betweenness centrality (0.020) - this node is a cross-community bridge._
-- **What connects `VARIANT_BY_STATUS`, `Handler`, `handlers` to the rest of the system?**
-  _171 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _High betweenness centrality (0.011) - this node is a cross-community bridge._
+- **What connects `Cómo usar esto`, `Prioridad 🔴 — bloqueante para producción real`, `Prioridad 🟡 — importante antes de una operación seria` to the rest of the system?**
+  _271 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `devDependencies` be split into smaller, more focused modules?**
   _Cohesion score 0.06451612903225806 - nodes in this community are weakly interconnected._
 - **Should `compilerOptions` be split into smaller, more focused modules?**
