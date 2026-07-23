@@ -1,16 +1,16 @@
 # Graph Report - menu-platform  (2026-07-23)
 
 ## Corpus Check
-- 93 files · ~146,171 words
+- 93 files · ~146,670 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 535 nodes · 581 edges · 54 communities (38 shown, 16 thin omitted)
+- 541 nodes · 818 edges · 47 communities (38 shown, 9 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `53805a1c`
+- Built from commit: `71313d54`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -39,19 +39,10 @@
 - CLAUDE.md
 - extraction-spec.md
 - errors.ts
-- currency.ts
-- badge.tsx
 - slug.ts
 - middleware.ts
-- layout.tsx
 - order.ts
-- proxy.ts
 - useOrders.test.tsx
-- page.tsx
-- page.tsx
-- page.tsx
-- page.tsx
-- page.tsx
 - TODO.md
 - Tarea: Observabilidad — monitoreo de errores y logging
 - Tarea: Modernizar el diseño / UI template
@@ -63,35 +54,39 @@
 - Tarea: Mitigación de abuso real en el pedido público
 - Tarea: Paginación en listas (productos, categorías, órdenes)
 - Tarea: Página `/settings` — editar info del restaurante
+- Tarea: Notificación de pedido nuevo en cocina
+- Tarea: Auditoría de accesibilidad (WCAG 2.1 AA)
+- Tarea: Pase de responsividad móvil (portal público)
+- Tarea: Páginas legales mínimas
 
 ## God Nodes (most connected - your core abstractions)
 1. `cn()` - 55 edges
 2. `compilerOptions` - 16 edges
-3. `What You Must Do When Invoked` - 12 edges
-4. `/graphify` - 10 edges
-5. `graphify reference: extra exports and benchmark` - 8 edges
-6. `Menu Platform — TODO para producción` - 7 edges
-7. `Tarea: Página `/settings` — editar info del restaurante` - 7 edges
-8. `Tarea: Página `/settings/members` — invitar y gestionar staff` - 7 edges
-9. `Tarea: Mitigación de abuso real en el pedido público` - 7 edges
-10. `scripts` - 7 edges
+3. `Button()` - 15 edges
+4. `createClient()` - 15 edges
+5. `Database` - 13 edges
+6. `What You Must Do When Invoked` - 12 edges
+7. `Card()` - 10 edges
+8. `CardHeader()` - 10 edges
+9. `CardTitle()` - 10 edges
+10. `CardContent()` - 10 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Card()` --calls--> `cn()`  [EXTRACTED]
-  components/ui/card.tsx → lib/utils.ts
-- `CardHeader()` --calls--> `cn()`  [EXTRACTED]
-  components/ui/card.tsx → lib/utils.ts
-- `CardTitle()` --calls--> `cn()`  [EXTRACTED]
-  components/ui/card.tsx → lib/utils.ts
-- `CardDescription()` --calls--> `cn()`  [EXTRACTED]
-  components/ui/card.tsx → lib/utils.ts
-- `CardAction()` --calls--> `cn()`  [EXTRACTED]
-  components/ui/card.tsx → lib/utils.ts
+- `RestaurantLayout()` --calls--> `createClient()`  [EXTRACTED]
+  app/(dashboard)/[restaurantSlug]/layout.tsx → lib/supabase/server.ts
+- `CategoriesPage()` --calls--> `useRestaurantMembership()`  [EXTRACTED]
+  app/(dashboard)/[restaurantSlug]/menu/categories/page.tsx → components/dashboard/RestaurantMembershipProvider.tsx
+- `MenuPage()` --calls--> `useRestaurantMembership()`  [EXTRACTED]
+  app/(dashboard)/[restaurantSlug]/menu/page.tsx → components/dashboard/RestaurantMembershipProvider.tsx
+- `ProductFormPage()` --calls--> `createClient()`  [EXTRACTED]
+  app/(dashboard)/[restaurantSlug]/menu/products/[id]/page.tsx → lib/supabase/client.ts
+- `DashboardPage()` --calls--> `createClient()`  [EXTRACTED]
+  app/(dashboard)/dashboard/page.tsx → lib/supabase/server.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (54 total, 16 thin omitted)
+## Communities (47 total, 9 thin omitted)
 
 ### Community 0 - "devDependencies"
 Cohesion: 0.06
@@ -102,24 +97,24 @@ Cohesion: 0.06
 Nodes (30): ./*, dom, dom.iterable, esnext, **/*.mts, .next/dev/types/**/*.ts, next-env.d.ts, .next/types/**/*.ts (+22 more)
 
 ### Community 2 - "dependencies"
-Cohesion: 0.07
-Nodes (29): @base-ui/react, class-variance-authority, clsx, lucide-react, next, next-themes, dependencies, @base-ui/react (+21 more)
+Cohesion: 0.05
+Nodes (39): @base-ui/react, class-variance-authority, clsx, lucide-react, next, next-themes, dependencies, @base-ui/react (+31 more)
 
 ### Community 3 - "include"
-Cohesion: 0.25
-Nodes (5): MemberRole, Restaurant, RestaurantMembership, RestaurantMembershipContext, RestaurantMembershipProvider()
+Cohesion: 0.18
+Nodes (11): eqMock, fromMock, Handler, handlers, initialOrder, makeChannel(), orderMock, removeChannelMock (+3 more)
 
 ### Community 4 - "package.json"
-Cohesion: 0.18
-Nodes (10): name, private, scripts, build, dev, lint, start, test (+2 more)
+Cohesion: 0.22
+Nodes (9): Cómo usar esto, Explícitamente fuera de alcance (decisión ya tomada, no hay que "arreglarlo"), Menu Platform — TODO para producción, Prioridad 0 — antes que cualquier otra tarea de la lista, Prioridad 🔴 — bloqueante para producción real, Prioridad 🟢 — calidad, se puede iterar post-lanzamiento, Prioridad 🎨 — diseño, Prioridad 🟡 — importante antes de una operación seria (+1 more)
 
 ### Community 5 - "layout.tsx"
-Cohesion: 0.40
-Nodes (3): geistMono, geistSans, metadata
+Cohesion: 0.33
+Nodes (4): geistMono, geistSans, metadata, Toaster()
 
 ### Community 6 - "cn"
-Cohesion: 0.05
-Nodes (47): Badge(), badgeVariants, Button(), buttonVariants, Card(), CardAction(), CardContent(), CardDescription() (+39 more)
+Cohesion: 0.07
+Nodes (40): Category, CreateRestaurantDialog(), CardAction(), CardFooter(), Dialog(), DialogContent(), DialogDescription(), DialogFooter() (+32 more)
 
 ### Community 11 - "What You Must Do When Invoked"
 Cohesion: 0.08
@@ -130,8 +125,8 @@ Cohesion: 0.09
 Nodes (21): aliases, components, hooks, lib, ui, utils, iconLibrary, menuAccent (+13 more)
 
 ### Community 13 - "dialog.tsx"
-Cohesion: 0.43
-Nodes (3): CreateRestaurantDialog(), COUNTRY_OPTIONS, CreateRestaurantForm()
+Cohesion: 0.50
+Nodes (3): Deploy on Vercel, Getting Started, Learn More
 
 ### Community 14 - "graphify reference: extra exports and benchmark"
 Cohesion: 0.22
@@ -154,32 +149,24 @@ Cohesion: 0.50
 Nodes (3): For --cluster-only, For --update (incremental re-extraction), graphify reference: incremental update and cluster-only
 
 ### Community 27 - "errors.ts"
-Cohesion: 0.50
-Nodes (3): KNOWN_CODE_MESSAGES, mapSupabaseError(), SupabaseLikeError
-
-### Community 29 - "badge.tsx"
-Cohesion: 0.60
-Nodes (3): CartItem, storageKey(), useCart()
+Cohesion: 0.12
+Nodes (30): LoginForm(), Category, MenuPage(), Product, OrderPage(), Restaurant, COUNTRY_OPTIONS, CreateRestaurantForm() (+22 more)
 
 ### Community 31 - "middleware.ts"
-Cohesion: 0.70
-Nodes (4): isPublicRoute(), PUBLIC_EXACT, PUBLIC_PREFIXES, updateSession()
+Cohesion: 0.43
+Nodes (6): isPublicRoute(), PUBLIC_EXACT, PUBLIC_PREFIXES, updateSession(), config, proxy()
 
 ### Community 33 - "order.ts"
-Cohesion: 0.11
-Nodes (20): OrdersPage(), elapsedMinutes(), OrderCard(), OrderStatusBadge(), VARIANT_BY_STATUS, Order, OrderItem, OrderWithItems (+12 more)
+Cohesion: 0.10
+Nodes (24): CategoriesPage(), ProductFormPage(), OrdersPage(), elapsedMinutes(), OrderCard(), OrderStatusBadge(), VARIANT_BY_STATUS, MemberRole (+16 more)
 
 ### Community 37 - "useOrders.test.tsx"
 Cohesion: 0.11
-Nodes (16): CompositeTypes, Constants, Database, DatabaseWithoutInternals, DefaultSchema, Enums, Json, Tables (+8 more)
-
-### Community 41 - "page.tsx"
-Cohesion: 0.24
-Nodes (6): Category, Product, MenuHeader(), Restaurant, Product, ProductCard()
+Nodes (18): DashboardPage(), RestaurantLayout(), Category, Product, PublicMenuPage(), RestaurantMembershipProvider(), MenuHeader(), Restaurant (+10 more)
 
 ### Community 43 - "TODO.md"
-Cohesion: 0.04
-Nodes (39): Alcance exacto, Contexto obligatorio, Fuera de alcance, Objetivo, Tarea: Notificación de pedido nuevo en cocina, Verificación, Alcance exacto, Cambios de código requeridos (+31 more)
+Cohesion: 0.22
+Nodes (8): Alcance exacto, Cambios de código requeridos, Configuración en Supabase Dashboard (documentar los pasos exactos en el PR, no solo "se hizo"), Contexto obligatorio, Fuera de alcance, Objetivo, Tarea: Reactivar confirmación de email + configuración de producción en Supabase Auth, Verificación
 
 ### Community 44 - "Tarea: Observabilidad — monitoreo de errores y logging"
 Cohesion: 0.18
@@ -218,28 +205,44 @@ Cohesion: 0.22
 Nodes (8): Alcance exacto, Categorías y productos (dashboard) — paginación simple, Contexto obligatorio — dónde están las consultas exactas a modificar, Fuera de alcance, Objetivo, Tarea: Paginación en listas (productos, categorías, órdenes), Verificación, Órdenes en tiempo real — decisión de diseño explícita
 
 ### Community 53 - "Tarea: Página `/settings` — editar info del restaurante"
-Cohesion: 0.25
+Cohesion: 0.29
 Nodes (7): Alcance exacto, Contexto obligatorio, Decisión ya tomada: el slug NO es editable en esta tarea, Fuera de alcance, Objetivo, Tarea: Página `/settings` — editar info del restaurante, Verificación
 
+### Community 54 - "Tarea: Notificación de pedido nuevo en cocina"
+Cohesion: 0.33
+Nodes (6): Alcance exacto, Contexto obligatorio, Fuera de alcance, Objetivo, Tarea: Notificación de pedido nuevo en cocina, Verificación
+
+### Community 55 - "Tarea: Auditoría de accesibilidad (WCAG 2.1 AA)"
+Cohesion: 0.29
+Nodes (6): Alcance exacto, Contexto obligatorio, Fuera de alcance, Objetivo, Tarea: Auditoría de accesibilidad (WCAG 2.1 AA), Verificación
+
+### Community 56 - "Tarea: Pase de responsividad móvil (portal público)"
+Cohesion: 0.29
+Nodes (6): Alcance exacto, Contexto obligatorio, Fuera de alcance, Objetivo, Tarea: Pase de responsividad móvil (portal público), Verificación
+
+### Community 57 - "Tarea: Páginas legales mínimas"
+Cohesion: 0.29
+Nodes (6): Alcance exacto, Contexto obligatorio, Fuera de alcance, Objetivo, Tarea: Páginas legales mínimas, Verificación
+
 ## Knowledge Gaps
-- **271 isolated node(s):** `Cómo usar esto`, `Prioridad 🔴 — bloqueante para producción real`, `Prioridad 🟡 — importante antes de una operación seria`, `Prioridad 🟢 — calidad, se puede iterar post-lanzamiento`, `Prioridad 🎨 — diseño` (+266 more)
+- **275 isolated node(s):** `Category`, `Product`, `Category`, `Restaurant`, `Product` (+270 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **16 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **9 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `devDependencies` connect `devDependencies` to `package.json`?**
+- **Why does `cn()` connect `cn` to `order.ts`, `errors.ts`?**
+  _High betweenness centrality (0.034) - this node is a cross-community bridge._
+- **Why does `devDependencies` connect `devDependencies` to `dependencies`?**
   _High betweenness centrality (0.011) - this node is a cross-community bridge._
-- **Why does `dependencies` connect `dependencies` to `package.json`?**
-  _High betweenness centrality (0.011) - this node is a cross-community bridge._
-- **What connects `Cómo usar esto`, `Prioridad 🔴 — bloqueante para producción real`, `Prioridad 🟡 — importante antes de una operación seria` to the rest of the system?**
-  _271 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **What connects `Category`, `Product`, `Category` to the rest of the system?**
+  _275 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `devDependencies` be split into smaller, more focused modules?**
   _Cohesion score 0.06451612903225806 - nodes in this community are weakly interconnected._
 - **Should `compilerOptions` be split into smaller, more focused modules?**
   _Cohesion score 0.06451612903225806 - nodes in this community are weakly interconnected._
 - **Should `dependencies` be split into smaller, more focused modules?**
-  _Cohesion score 0.06896551724137931 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.05 - nodes in this community are weakly interconnected._
 - **Should `cn` be split into smaller, more focused modules?**
-  _Cohesion score 0.05487269534679543 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06753246753246753 - nodes in this community are weakly interconnected._

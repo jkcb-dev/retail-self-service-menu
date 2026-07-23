@@ -4,14 +4,1454 @@
   "graph": {},
   "nodes": [
     {
+      "label": "TODO.md",
+      "file_type": "document",
+      "source_file": "TODO.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "todo",
+      "community": 48,
+      "norm_label": "todo.md"
+    },
+    {
+      "label": "Menu Platform \u2014 TODO para producci\u00f3n",
+      "file_type": "document",
+      "source_file": "TODO.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "todo_menu_platform_todo_para_producci\u00f3n",
+      "community": 48,
+      "norm_label": "menu platform \u2014 todo para produccion"
+    },
+    {
+      "label": "C\u00f3mo usar esto",
+      "file_type": "document",
+      "source_file": "TODO.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "todo_c\u00f3mo_usar_esto",
+      "community": 48,
+      "norm_label": "como usar esto"
+    },
+    {
+      "label": "Prioridad 0 \u2014 antes que cualquier otra tarea de la lista",
+      "file_type": "document",
+      "source_file": "TODO.md",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "todo_prioridad_0_antes_que_cualquier_otra_tarea_de_la_lista",
+      "community": 48,
+      "norm_label": "prioridad 0 \u2014 antes que cualquier otra tarea de la lista"
+    },
+    {
+      "label": "Prioridad \ud83d\udd34 \u2014 bloqueante para producci\u00f3n real",
+      "file_type": "document",
+      "source_file": "TODO.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "todo_prioridad_bloqueante_para_producci\u00f3n_real",
+      "community": 48,
+      "norm_label": "prioridad \ud83d\udd34 \u2014 bloqueante para produccion real"
+    },
+    {
+      "label": "Prioridad \ud83d\udfe1 \u2014 importante antes de una operaci\u00f3n seria",
+      "file_type": "document",
+      "source_file": "TODO.md",
+      "source_location": "L35",
+      "_origin": "ast",
+      "id": "todo_prioridad_importante_antes_de_una_operaci\u00f3n_seria",
+      "community": 48,
+      "norm_label": "prioridad \ud83d\udfe1 \u2014 importante antes de una operacion seria"
+    },
+    {
+      "label": "Prioridad \ud83d\udfe2 \u2014 calidad, se puede iterar post-lanzamiento",
+      "file_type": "document",
+      "source_file": "TODO.md",
+      "source_location": "L45",
+      "_origin": "ast",
+      "id": "todo_prioridad_calidad_se_puede_iterar_post_lanzamiento",
+      "community": 48,
+      "norm_label": "prioridad \ud83d\udfe2 \u2014 calidad, se puede iterar post-lanzamiento"
+    },
+    {
+      "label": "Prioridad \ud83c\udfa8 \u2014 dise\u00f1o",
+      "file_type": "document",
+      "source_file": "TODO.md",
+      "source_location": "L54",
+      "_origin": "ast",
+      "id": "todo_prioridad_dise\u00f1o",
+      "community": 48,
+      "norm_label": "prioridad \ud83c\udfa8 \u2014 diseno"
+    },
+    {
+      "label": "Expl\u00edcitamente fuera de alcance (decisi\u00f3n ya tomada, no hay que \"arreglarlo\")",
+      "file_type": "document",
+      "source_file": "TODO.md",
+      "source_location": "L60",
+      "_origin": "ast",
+      "id": "todo_expl\u00edcitamente_fuera_de_alcance_decisi\u00f3n_ya_tomada_no_hay_que_arreglarlo",
+      "community": 48,
+      "norm_label": "explicitamente fuera de alcance (decision ya tomada, no hay que \"arreglarlo\")"
+    },
+    {
+      "label": "Revisi\u00f3n antes de mergear",
+      "file_type": "document",
+      "source_file": "TODO.md",
+      "source_location": "L65",
+      "_origin": "ast",
+      "id": "todo_revisi\u00f3n_antes_de_mergear",
+      "community": 48,
+      "norm_label": "revision antes de mergear"
+    },
+    {
+      "label": "23-deploy-cicd.md",
+      "file_type": "document",
+      "source_file": "docs/tasks/23-deploy-cicd.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_tasks_23_deploy_cicd",
+      "community": 48,
+      "norm_label": "23-deploy-cicd.md"
+    },
+    {
+      "label": "Tarea: Deploy a Vercel + CI/CD",
+      "file_type": "document",
+      "source_file": "docs/tasks/23-deploy-cicd.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_tasks_23_deploy_cicd_tarea_deploy_a_vercel_ci_cd",
+      "community": 48,
+      "norm_label": "tarea: deploy a vercel + ci/cd"
+    },
+    {
+      "label": "Objetivo",
+      "file_type": "document",
+      "source_file": "docs/tasks/23-deploy-cicd.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "docs_tasks_23_deploy_cicd_objetivo",
+      "community": 48,
+      "norm_label": "objetivo"
+    },
+    {
+      "label": "Contexto obligatorio",
+      "file_type": "document",
+      "source_file": "docs/tasks/23-deploy-cicd.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "docs_tasks_23_deploy_cicd_contexto_obligatorio",
+      "community": 48,
+      "norm_label": "contexto obligatorio"
+    },
+    {
+      "label": "Alcance exacto",
+      "file_type": "document",
+      "source_file": "docs/tasks/23-deploy-cicd.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "docs_tasks_23_deploy_cicd_alcance_exacto",
+      "community": 48,
+      "norm_label": "alcance exacto"
+    },
+    {
+      "label": "1. Deploy a Vercel",
+      "file_type": "document",
+      "source_file": "docs/tasks/23-deploy-cicd.md",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "docs_tasks_23_deploy_cicd_1_deploy_a_vercel",
+      "community": 48,
+      "norm_label": "1. deploy a vercel"
+    },
+    {
+      "label": "2. CI con GitHub Actions",
+      "file_type": "document",
+      "source_file": "docs/tasks/23-deploy-cicd.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "docs_tasks_23_deploy_cicd_2_ci_con_github_actions",
+      "community": 48,
+      "norm_label": "2. ci con github actions"
+    },
+    {
+      "label": "3. Regla de protecci\u00f3n de rama (documentar, es config de GitHub, no de c\u00f3digo)",
+      "file_type": "document",
+      "source_file": "docs/tasks/23-deploy-cicd.md",
+      "source_location": "L51",
+      "_origin": "ast",
+      "id": "docs_tasks_23_deploy_cicd_3_regla_de_protecci\u00f3n_de_rama_documentar_es_config_de_github_no_de_c\u00f3digo",
+      "community": 48,
+      "norm_label": "3. regla de proteccion de rama (documentar, es config de github, no de codigo)"
+    },
+    {
+      "label": "Fuera de alcance",
+      "file_type": "document",
+      "source_file": "docs/tasks/23-deploy-cicd.md",
+      "source_location": "L54",
+      "_origin": "ast",
+      "id": "docs_tasks_23_deploy_cicd_fuera_de_alcance",
+      "community": 48,
+      "norm_label": "fuera de alcance"
+    },
+    {
+      "label": "Verificaci\u00f3n",
+      "file_type": "document",
+      "source_file": "docs/tasks/23-deploy-cicd.md",
+      "source_location": "L58",
+      "_origin": "ast",
+      "id": "docs_tasks_23_deploy_cicd_verificaci\u00f3n",
+      "community": 48,
+      "norm_label": "verificacion"
+    },
+    {
+      "label": "15-settings-page.md",
+      "file_type": "document",
+      "source_file": "docs/tasks/15-settings-page.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 53,
+      "norm_label": "15-settings-page.md",
+      "id": "docs_tasks_15_settings_page"
+    },
+    {
+      "label": "Tarea: P\u00e1gina `/settings` \u2014 editar info del restaurante",
+      "file_type": "document",
+      "source_file": "docs/tasks/15-settings-page.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 53,
+      "norm_label": "tarea: pagina `/settings` \u2014 editar info del restaurante",
+      "id": "docs_tasks_15_settings_page_tarea_p\u00e1gina_settings_editar_info_del_restaurante"
+    },
+    {
+      "label": "Objetivo",
+      "file_type": "document",
+      "source_file": "docs/tasks/15-settings-page.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "community": 53,
+      "norm_label": "objetivo",
+      "id": "docs_tasks_15_settings_page_objetivo"
+    },
+    {
+      "label": "Contexto obligatorio",
+      "file_type": "document",
+      "source_file": "docs/tasks/15-settings-page.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "community": 53,
+      "norm_label": "contexto obligatorio",
+      "id": "docs_tasks_15_settings_page_contexto_obligatorio"
+    },
+    {
+      "label": "Decisi\u00f3n ya tomada: el slug NO es editable en esta tarea",
+      "file_type": "document",
+      "source_file": "docs/tasks/15-settings-page.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "community": 53,
+      "norm_label": "decision ya tomada: el slug no es editable en esta tarea",
+      "id": "docs_tasks_15_settings_page_decisi\u00f3n_ya_tomada_el_slug_no_es_editable_en_esta_tarea"
+    },
+    {
+      "label": "Alcance exacto",
+      "file_type": "document",
+      "source_file": "docs/tasks/15-settings-page.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "community": 53,
+      "norm_label": "alcance exacto",
+      "id": "docs_tasks_15_settings_page_alcance_exacto"
+    },
+    {
+      "label": "Fuera de alcance",
+      "file_type": "document",
+      "source_file": "docs/tasks/15-settings-page.md",
+      "source_location": "L25",
+      "_origin": "ast",
+      "community": 53,
+      "norm_label": "fuera de alcance",
+      "id": "docs_tasks_15_settings_page_fuera_de_alcance"
+    },
+    {
+      "label": "Verificaci\u00f3n",
+      "file_type": "document",
+      "source_file": "docs/tasks/15-settings-page.md",
+      "source_location": "L30",
+      "_origin": "ast",
+      "community": 53,
+      "norm_label": "verificacion",
+      "id": "docs_tasks_15_settings_page_verificaci\u00f3n"
+    },
+    {
+      "label": "16-settings-members.md",
+      "file_type": "document",
+      "source_file": "docs/tasks/16-settings-members.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 50,
+      "norm_label": "16-settings-members.md",
+      "id": "docs_tasks_16_settings_members"
+    },
+    {
+      "label": "Tarea: P\u00e1gina `/settings/members` \u2014 invitar y gestionar staff",
+      "file_type": "document",
+      "source_file": "docs/tasks/16-settings-members.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 50,
+      "norm_label": "tarea: pagina `/settings/members` \u2014 invitar y gestionar staff",
+      "id": "docs_tasks_16_settings_members_tarea_p\u00e1gina_settings_members_invitar_y_gestionar_staff"
+    },
+    {
+      "label": "Objetivo",
+      "file_type": "document",
+      "source_file": "docs/tasks/16-settings-members.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "community": 50,
+      "norm_label": "objetivo",
+      "id": "docs_tasks_16_settings_members_objetivo"
+    },
+    {
+      "label": "Contexto obligatorio (leer antes de escribir c\u00f3digo)",
+      "file_type": "document",
+      "source_file": "docs/tasks/16-settings-members.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "community": 50,
+      "norm_label": "contexto obligatorio (leer antes de escribir codigo)",
+      "id": "docs_tasks_16_settings_members_contexto_obligatorio_leer_antes_de_escribir_c\u00f3digo"
+    },
+    {
+      "label": "Dise\u00f1o de la funci\u00f3n: no hay sistema de invitaci\u00f3n por correo todav\u00eda",
+      "file_type": "document",
+      "source_file": "docs/tasks/16-settings-members.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "community": 50,
+      "norm_label": "diseno de la funcion: no hay sistema de invitacion por correo todavia",
+      "id": "docs_tasks_16_settings_members_dise\u00f1o_de_la_funci\u00f3n_no_hay_sistema_de_invitaci\u00f3n_por_correo_todav\u00eda"
+    },
+    {
+      "label": "Nueva migraci\u00f3n: `supabase/migrations/003_invite_members.sql`",
+      "file_type": "document",
+      "source_file": "docs/tasks/16-settings-members.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "community": 50,
+      "norm_label": "nueva migracion: `supabase/migrations/003_invite_members.sql`",
+      "id": "docs_tasks_16_settings_members_nueva_migraci\u00f3n_supabase_migrations_003_invite_members_sql"
+    },
+    {
+      "label": "Alcance exacto",
+      "file_type": "document",
+      "source_file": "docs/tasks/16-settings-members.md",
+      "source_location": "L66",
+      "_origin": "ast",
+      "community": 50,
+      "norm_label": "alcance exacto",
+      "id": "docs_tasks_16_settings_members_alcance_exacto"
+    },
+    {
+      "label": "Fuera de alcance (no hacer)",
+      "file_type": "document",
+      "source_file": "docs/tasks/16-settings-members.md",
+      "source_location": "L81",
+      "_origin": "ast",
+      "community": 50,
+      "norm_label": "fuera de alcance (no hacer)",
+      "id": "docs_tasks_16_settings_members_fuera_de_alcance_no_hacer"
+    },
+    {
+      "label": "Verificaci\u00f3n",
+      "file_type": "document",
+      "source_file": "docs/tasks/16-settings-members.md",
+      "source_location": "L86",
+      "_origin": "ast",
+      "community": 50,
+      "norm_label": "verificacion",
+      "id": "docs_tasks_16_settings_members_verificaci\u00f3n"
+    },
+    {
+      "label": "17-mitigacion-abuso.md",
+      "file_type": "document",
+      "source_file": "docs/tasks/17-mitigacion-abuso.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 51,
+      "norm_label": "17-mitigacion-abuso.md",
+      "id": "docs_tasks_17_mitigacion_abuso"
+    },
+    {
+      "label": "Tarea: Mitigaci\u00f3n de abuso real en el pedido p\u00fablico",
+      "file_type": "document",
+      "source_file": "docs/tasks/17-mitigacion-abuso.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 51,
+      "norm_label": "tarea: mitigacion de abuso real en el pedido publico",
+      "id": "docs_tasks_17_mitigacion_abuso_tarea_mitigaci\u00f3n_de_abuso_real_en_el_pedido_p\u00fablico"
+    },
+    {
+      "label": "Objetivo",
+      "file_type": "document",
+      "source_file": "docs/tasks/17-mitigacion-abuso.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "community": 51,
+      "norm_label": "objetivo",
+      "id": "docs_tasks_17_mitigacion_abuso_objetivo"
+    },
+    {
+      "label": "Contexto obligatorio",
+      "file_type": "document",
+      "source_file": "docs/tasks/17-mitigacion-abuso.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "community": 51,
+      "norm_label": "contexto obligatorio",
+      "id": "docs_tasks_17_mitigacion_abuso_contexto_obligatorio"
+    },
+    {
+      "label": "Dise\u00f1o de la soluci\u00f3n",
+      "file_type": "document",
+      "source_file": "docs/tasks/17-mitigacion-abuso.md",
+      "source_location": "L11",
+      "_origin": "ast",
+      "community": 51,
+      "norm_label": "diseno de la solucion",
+      "id": "docs_tasks_17_mitigacion_abuso_dise\u00f1o_de_la_soluci\u00f3n"
+    },
+    {
+      "label": "Rate limiting por IP a nivel de base de datos (sin Edge Function, m\u00e1s simple de operar)",
+      "file_type": "document",
+      "source_file": "docs/tasks/17-mitigacion-abuso.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "community": 51,
+      "norm_label": "rate limiting por ip a nivel de base de datos (sin edge function, mas simple de operar)",
+      "id": "docs_tasks_17_mitigacion_abuso_rate_limiting_por_ip_a_nivel_de_base_de_datos_sin_edge_function_m\u00e1s_simple_de_operar"
+    },
+    {
+      "label": "Alcance exacto",
+      "file_type": "document",
+      "source_file": "docs/tasks/17-mitigacion-abuso.md",
+      "source_location": "L67",
+      "_origin": "ast",
+      "community": 51,
+      "norm_label": "alcance exacto",
+      "id": "docs_tasks_17_mitigacion_abuso_alcance_exacto"
+    },
+    {
+      "label": "Fuera de alcance",
+      "file_type": "document",
+      "source_file": "docs/tasks/17-mitigacion-abuso.md",
+      "source_location": "L74",
+      "_origin": "ast",
+      "community": 51,
+      "norm_label": "fuera de alcance",
+      "id": "docs_tasks_17_mitigacion_abuso_fuera_de_alcance"
+    },
+    {
+      "label": "Verificaci\u00f3n",
+      "file_type": "document",
+      "source_file": "docs/tasks/17-mitigacion-abuso.md",
+      "source_location": "L79",
+      "_origin": "ast",
+      "community": 51,
+      "norm_label": "verificacion",
+      "id": "docs_tasks_17_mitigacion_abuso_verificaci\u00f3n"
+    },
+    {
+      "label": "18-notificacion-pedido-nuevo.md",
+      "file_type": "document",
+      "source_file": "docs/tasks/18-notificacion-pedido-nuevo.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 54,
+      "norm_label": "18-notificacion-pedido-nuevo.md",
+      "id": "docs_tasks_18_notificacion_pedido_nuevo"
+    },
+    {
+      "label": "Tarea: Notificaci\u00f3n de pedido nuevo en cocina",
+      "file_type": "document",
+      "source_file": "docs/tasks/18-notificacion-pedido-nuevo.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 54,
+      "norm_label": "tarea: notificacion de pedido nuevo en cocina",
+      "id": "docs_tasks_18_notificacion_pedido_nuevo_tarea_notificaci\u00f3n_de_pedido_nuevo_en_cocina"
+    },
+    {
+      "label": "Objetivo",
+      "file_type": "document",
+      "source_file": "docs/tasks/18-notificacion-pedido-nuevo.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "community": 54,
+      "norm_label": "objetivo",
+      "id": "docs_tasks_18_notificacion_pedido_nuevo_objetivo"
+    },
+    {
+      "label": "Contexto obligatorio",
+      "file_type": "document",
+      "source_file": "docs/tasks/18-notificacion-pedido-nuevo.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "community": 54,
+      "norm_label": "contexto obligatorio",
+      "id": "docs_tasks_18_notificacion_pedido_nuevo_contexto_obligatorio"
+    },
+    {
+      "label": "Alcance exacto",
+      "file_type": "document",
+      "source_file": "docs/tasks/18-notificacion-pedido-nuevo.md",
+      "source_location": "L11",
+      "_origin": "ast",
+      "community": 54,
+      "norm_label": "alcance exacto",
+      "id": "docs_tasks_18_notificacion_pedido_nuevo_alcance_exacto"
+    },
+    {
+      "label": "Fuera de alcance",
+      "file_type": "document",
+      "source_file": "docs/tasks/18-notificacion-pedido-nuevo.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "community": 54,
+      "norm_label": "fuera de alcance",
+      "id": "docs_tasks_18_notificacion_pedido_nuevo_fuera_de_alcance"
+    },
+    {
+      "label": "Verificaci\u00f3n",
+      "file_type": "document",
+      "source_file": "docs/tasks/18-notificacion-pedido-nuevo.md",
+      "source_location": "L22",
+      "_origin": "ast",
+      "community": 54,
+      "norm_label": "verificacion",
+      "id": "docs_tasks_18_notificacion_pedido_nuevo_verificaci\u00f3n"
+    },
+    {
+      "label": "19-email-confirmacion-produccion.md",
+      "file_type": "document",
+      "source_file": "docs/tasks/19-email-confirmacion-produccion.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 43,
+      "norm_label": "19-email-confirmacion-produccion.md",
+      "id": "docs_tasks_19_email_confirmacion_produccion"
+    },
+    {
+      "label": "Tarea: Reactivar confirmaci\u00f3n de email + configuraci\u00f3n de producci\u00f3n en Supabase Auth",
+      "file_type": "document",
+      "source_file": "docs/tasks/19-email-confirmacion-produccion.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 43,
+      "norm_label": "tarea: reactivar confirmacion de email + configuracion de produccion en supabase auth",
+      "id": "docs_tasks_19_email_confirmacion_produccion_tarea_reactivar_confirmaci\u00f3n_de_email_configuraci\u00f3n_de_producci\u00f3n_en_supabase_auth"
+    },
+    {
+      "label": "Objetivo",
+      "file_type": "document",
+      "source_file": "docs/tasks/19-email-confirmacion-produccion.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "community": 43,
+      "norm_label": "objetivo",
+      "id": "docs_tasks_19_email_confirmacion_produccion_objetivo"
+    },
+    {
+      "label": "Contexto obligatorio",
+      "file_type": "document",
+      "source_file": "docs/tasks/19-email-confirmacion-produccion.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "community": 43,
+      "norm_label": "contexto obligatorio",
+      "id": "docs_tasks_19_email_confirmacion_produccion_contexto_obligatorio"
+    },
+    {
+      "label": "Alcance exacto",
+      "file_type": "document",
+      "source_file": "docs/tasks/19-email-confirmacion-produccion.md",
+      "source_location": "L11",
+      "_origin": "ast",
+      "community": 43,
+      "norm_label": "alcance exacto",
+      "id": "docs_tasks_19_email_confirmacion_produccion_alcance_exacto"
+    },
+    {
+      "label": "Configuraci\u00f3n en Supabase Dashboard (documentar los pasos exactos en el PR, no solo \"se hizo\")",
+      "file_type": "document",
+      "source_file": "docs/tasks/19-email-confirmacion-produccion.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "community": 43,
+      "norm_label": "configuracion en supabase dashboard (documentar los pasos exactos en el pr, no solo \"se hizo\")",
+      "id": "docs_tasks_19_email_confirmacion_produccion_configuraci\u00f3n_en_supabase_dashboard_documentar_los_pasos_exactos_en_el_pr_no_solo_se_hizo"
+    },
+    {
+      "label": "Cambios de c\u00f3digo requeridos",
+      "file_type": "document",
+      "source_file": "docs/tasks/19-email-confirmacion-produccion.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "community": 43,
+      "norm_label": "cambios de codigo requeridos",
+      "id": "docs_tasks_19_email_confirmacion_produccion_cambios_de_c\u00f3digo_requeridos"
+    },
+    {
+      "label": "Fuera de alcance",
+      "file_type": "document",
+      "source_file": "docs/tasks/19-email-confirmacion-produccion.md",
+      "source_location": "L25",
+      "_origin": "ast",
+      "community": 43,
+      "norm_label": "fuera de alcance",
+      "id": "docs_tasks_19_email_confirmacion_produccion_fuera_de_alcance"
+    },
+    {
+      "label": "Verificaci\u00f3n",
+      "file_type": "document",
+      "source_file": "docs/tasks/19-email-confirmacion-produccion.md",
+      "source_location": "L29",
+      "_origin": "ast",
+      "community": 43,
+      "norm_label": "verificacion",
+      "id": "docs_tasks_19_email_confirmacion_produccion_verificaci\u00f3n"
+    },
+    {
+      "label": "20-storage-imagenes.md",
+      "file_type": "document",
+      "source_file": "docs/tasks/20-storage-imagenes.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 46,
+      "norm_label": "20-storage-imagenes.md",
+      "id": "docs_tasks_20_storage_imagenes"
+    },
+    {
+      "label": "Tarea: Subida real de im\u00e1genes (Supabase Storage)",
+      "file_type": "document",
+      "source_file": "docs/tasks/20-storage-imagenes.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 46,
+      "norm_label": "tarea: subida real de imagenes (supabase storage)",
+      "id": "docs_tasks_20_storage_imagenes_tarea_subida_real_de_im\u00e1genes_supabase_storage"
+    },
+    {
+      "label": "Objetivo",
+      "file_type": "document",
+      "source_file": "docs/tasks/20-storage-imagenes.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "community": 46,
+      "norm_label": "objetivo",
+      "id": "docs_tasks_20_storage_imagenes_objetivo"
+    },
+    {
+      "label": "Contexto obligatorio",
+      "file_type": "document",
+      "source_file": "docs/tasks/20-storage-imagenes.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "community": 46,
+      "norm_label": "contexto obligatorio",
+      "id": "docs_tasks_20_storage_imagenes_contexto_obligatorio"
+    },
+    {
+      "label": "Alcance exacto",
+      "file_type": "document",
+      "source_file": "docs/tasks/20-storage-imagenes.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "community": 46,
+      "norm_label": "alcance exacto",
+      "id": "docs_tasks_20_storage_imagenes_alcance_exacto"
+    },
+    {
+      "label": "1. Buckets y pol\u00edticas (SQL o Dashboard, documentar cu\u00e1l)",
+      "file_type": "document",
+      "source_file": "docs/tasks/20-storage-imagenes.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "community": 46,
+      "norm_label": "1. buckets y politicas (sql o dashboard, documentar cual)",
+      "id": "docs_tasks_20_storage_imagenes_1_buckets_y_pol\u00edticas_sql_o_dashboard_documentar_cu\u00e1l"
+    },
+    {
+      "label": "2. Componente de upload reutilizable",
+      "file_type": "document",
+      "source_file": "docs/tasks/20-storage-imagenes.md",
+      "source_location": "L37",
+      "_origin": "ast",
+      "community": 46,
+      "norm_label": "2. componente de upload reutilizable",
+      "id": "docs_tasks_20_storage_imagenes_2_componente_de_upload_reutilizable"
+    },
+    {
+      "label": "3. Integraci\u00f3n",
+      "file_type": "document",
+      "source_file": "docs/tasks/20-storage-imagenes.md",
+      "source_location": "L44",
+      "_origin": "ast",
+      "community": 46,
+      "norm_label": "3. integracion",
+      "id": "docs_tasks_20_storage_imagenes_3_integraci\u00f3n"
+    },
+    {
+      "label": "Fuera de alcance",
+      "file_type": "document",
+      "source_file": "docs/tasks/20-storage-imagenes.md",
+      "source_location": "L48",
+      "_origin": "ast",
+      "community": 46,
+      "norm_label": "fuera de alcance",
+      "id": "docs_tasks_20_storage_imagenes_fuera_de_alcance"
+    },
+    {
+      "label": "Verificaci\u00f3n",
+      "file_type": "document",
+      "source_file": "docs/tasks/20-storage-imagenes.md",
+      "source_location": "L52",
+      "_origin": "ast",
+      "community": 46,
+      "norm_label": "verificacion",
+      "id": "docs_tasks_20_storage_imagenes_verificaci\u00f3n"
+    },
+    {
+      "label": "21-observabilidad.md",
+      "file_type": "document",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 44,
+      "norm_label": "21-observabilidad.md",
+      "id": "docs_tasks_21_observabilidad"
+    },
+    {
+      "label": "Tarea: Observabilidad \u2014 monitoreo de errores y logging",
+      "file_type": "document",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 44,
+      "norm_label": "tarea: observabilidad \u2014 monitoreo de errores y logging",
+      "id": "docs_tasks_21_observabilidad_tarea_observabilidad_monitoreo_de_errores_y_logging"
+    },
+    {
+      "label": "Objetivo",
+      "file_type": "document",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "community": 44,
+      "norm_label": "objetivo",
+      "id": "docs_tasks_21_observabilidad_objetivo"
+    },
+    {
+      "label": "Contexto obligatorio",
+      "file_type": "document",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "community": 44,
+      "norm_label": "contexto obligatorio",
+      "id": "docs_tasks_21_observabilidad_contexto_obligatorio"
+    },
+    {
+      "label": "Alcance exacto",
+      "file_type": "document",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "community": 44,
+      "norm_label": "alcance exacto",
+      "id": "docs_tasks_21_observabilidad_alcance_exacto"
+    },
+    {
+      "label": "1. Sentry (o alternativa equivalente \u2014 Highlight.io, LogRocket; elegir Sentry si no hay raz\u00f3n para otra cosa, es el est\u00e1ndar de facto para Next.js)",
+      "file_type": "document",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "community": 44,
+      "norm_label": "1. sentry (o alternativa equivalente \u2014 highlight.io, logrocket; elegir sentry si no hay razon para otra cosa, es el estandar de facto para next.js)",
+      "id": "docs_tasks_21_observabilidad_1_sentry_o_alternativa_equivalente_highlight_io_logrocket_elegir_sentry_si_no_hay_raz\u00f3n_para_otra_cosa_es_el_est\u00e1ndar_de_facto_para_next_js"
+    },
+    {
+      "label": "2. Captura de errores en el punto central de mapeo",
+      "file_type": "document",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "community": 44,
+      "norm_label": "2. captura de errores en el punto central de mapeo",
+      "id": "docs_tasks_21_observabilidad_2_captura_de_errores_en_el_punto_central_de_mapeo"
+    },
+    {
+      "label": "3. Error boundary de Next.js",
+      "file_type": "document",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L27",
+      "_origin": "ast",
+      "community": 44,
+      "norm_label": "3. error boundary de next.js",
+      "id": "docs_tasks_21_observabilidad_3_error_boundary_de_next_js"
+    },
+    {
+      "label": "4. Alertas m\u00ednimas",
+      "file_type": "document",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L30",
+      "_origin": "ast",
+      "community": 44,
+      "norm_label": "4. alertas minimas",
+      "id": "docs_tasks_21_observabilidad_4_alertas_m\u00ednimas"
+    },
+    {
+      "label": "Fuera de alcance",
+      "file_type": "document",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L33",
+      "_origin": "ast",
+      "community": 44,
+      "norm_label": "fuera de alcance",
+      "id": "docs_tasks_21_observabilidad_fuera_de_alcance"
+    },
+    {
+      "label": "Verificaci\u00f3n",
+      "file_type": "document",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L37",
+      "_origin": "ast",
+      "community": 44,
+      "norm_label": "verificacion",
+      "id": "docs_tasks_21_observabilidad_verificaci\u00f3n"
+    },
+    {
+      "label": "22-tests-componentes.md",
+      "file_type": "document",
+      "source_file": "docs/tasks/22-tests-componentes.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 47,
+      "norm_label": "22-tests-componentes.md",
+      "id": "docs_tasks_22_tests_componentes"
+    },
+    {
+      "label": "Tarea: Tests de componentes/p\u00e1ginas React",
+      "file_type": "document",
+      "source_file": "docs/tasks/22-tests-componentes.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 47,
+      "norm_label": "tarea: tests de componentes/paginas react",
+      "id": "docs_tasks_22_tests_componentes_tarea_tests_de_componentes_p\u00e1ginas_react"
+    },
+    {
+      "label": "Objetivo",
+      "file_type": "document",
+      "source_file": "docs/tasks/22-tests-componentes.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "community": 47,
+      "norm_label": "objetivo",
+      "id": "docs_tasks_22_tests_componentes_objetivo"
+    },
+    {
+      "label": "Contexto obligatorio",
+      "file_type": "document",
+      "source_file": "docs/tasks/22-tests-componentes.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "community": 47,
+      "norm_label": "contexto obligatorio",
+      "id": "docs_tasks_22_tests_componentes_contexto_obligatorio"
+    },
+    {
+      "label": "Alcance exacto (priorizado, no todo es igual de urgente)",
+      "file_type": "document",
+      "source_file": "docs/tasks/22-tests-componentes.md",
+      "source_location": "L11",
+      "_origin": "ast",
+      "community": 47,
+      "norm_label": "alcance exacto (priorizado, no todo es igual de urgente)",
+      "id": "docs_tasks_22_tests_componentes_alcance_exacto_priorizado_no_todo_es_igual_de_urgente"
+    },
+    {
+      "label": "Prioridad alta \u2014 formularios con l\u00f3gica no trivial",
+      "file_type": "document",
+      "source_file": "docs/tasks/22-tests-componentes.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "community": 47,
+      "norm_label": "prioridad alta \u2014 formularios con logica no trivial",
+      "id": "docs_tasks_22_tests_componentes_prioridad_alta_formularios_con_l\u00f3gica_no_trivial"
+    },
+    {
+      "label": "Prioridad media \u2014 flujo p\u00fablico cr\u00edtico",
+      "file_type": "document",
+      "source_file": "docs/tasks/22-tests-componentes.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "community": 47,
+      "norm_label": "prioridad media \u2014 flujo publico critico",
+      "id": "docs_tasks_22_tests_componentes_prioridad_media_flujo_p\u00fablico_cr\u00edtico"
+    },
+    {
+      "label": "Expl\u00edcitamente no cubierto en esta tarea (para no inflar el alcance)",
+      "file_type": "document",
+      "source_file": "docs/tasks/22-tests-componentes.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "community": 47,
+      "norm_label": "explicitamente no cubierto en esta tarea (para no inflar el alcance)",
+      "id": "docs_tasks_22_tests_componentes_expl\u00edcitamente_no_cubierto_en_esta_tarea_para_no_inflar_el_alcance"
+    },
+    {
+      "label": "Fuera de alcance",
+      "file_type": "document",
+      "source_file": "docs/tasks/22-tests-componentes.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "community": 47,
+      "norm_label": "fuera de alcance",
+      "id": "docs_tasks_22_tests_componentes_fuera_de_alcance"
+    },
+    {
+      "label": "Verificaci\u00f3n",
+      "file_type": "document",
+      "source_file": "docs/tasks/22-tests-componentes.md",
+      "source_location": "L28",
+      "_origin": "ast",
+      "community": 47,
+      "norm_label": "verificacion",
+      "id": "docs_tasks_22_tests_componentes_verificaci\u00f3n"
+    },
+    {
+      "label": "24-accesibilidad.md",
+      "file_type": "document",
+      "source_file": "docs/tasks/24-accesibilidad.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 55,
+      "norm_label": "24-accesibilidad.md",
+      "id": "docs_tasks_24_accesibilidad"
+    },
+    {
+      "label": "Tarea: Auditor\u00eda de accesibilidad (WCAG 2.1 AA)",
+      "file_type": "document",
+      "source_file": "docs/tasks/24-accesibilidad.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 55,
+      "norm_label": "tarea: auditoria de accesibilidad (wcag 2.1 aa)",
+      "id": "docs_tasks_24_accesibilidad_tarea_auditor\u00eda_de_accesibilidad_wcag_2_1_aa"
+    },
+    {
+      "label": "Objetivo",
+      "file_type": "document",
+      "source_file": "docs/tasks/24-accesibilidad.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "community": 55,
+      "norm_label": "objetivo",
+      "id": "docs_tasks_24_accesibilidad_objetivo"
+    },
+    {
+      "label": "Contexto obligatorio",
+      "file_type": "document",
+      "source_file": "docs/tasks/24-accesibilidad.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "community": 55,
+      "norm_label": "contexto obligatorio",
+      "id": "docs_tasks_24_accesibilidad_contexto_obligatorio"
+    },
+    {
+      "label": "Alcance exacto",
+      "file_type": "document",
+      "source_file": "docs/tasks/24-accesibilidad.md",
+      "source_location": "L11",
+      "_origin": "ast",
+      "community": 55,
+      "norm_label": "alcance exacto",
+      "id": "docs_tasks_24_accesibilidad_alcance_exacto"
+    },
+    {
+      "label": "Fuera de alcance",
+      "file_type": "document",
+      "source_file": "docs/tasks/24-accesibilidad.md",
+      "source_location": "L20",
+      "_origin": "ast",
+      "community": 55,
+      "norm_label": "fuera de alcance",
+      "id": "docs_tasks_24_accesibilidad_fuera_de_alcance"
+    },
+    {
+      "label": "Verificaci\u00f3n",
+      "file_type": "document",
+      "source_file": "docs/tasks/24-accesibilidad.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "community": 55,
+      "norm_label": "verificacion",
+      "id": "docs_tasks_24_accesibilidad_verificaci\u00f3n"
+    },
+    {
+      "label": "25-responsividad-movil.md",
+      "file_type": "document",
+      "source_file": "docs/tasks/25-responsividad-movil.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 56,
+      "norm_label": "25-responsividad-movil.md",
+      "id": "docs_tasks_25_responsividad_movil"
+    },
+    {
+      "label": "Tarea: Pase de responsividad m\u00f3vil (portal p\u00fablico)",
+      "file_type": "document",
+      "source_file": "docs/tasks/25-responsividad-movil.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 56,
+      "norm_label": "tarea: pase de responsividad movil (portal publico)",
+      "id": "docs_tasks_25_responsividad_movil_tarea_pase_de_responsividad_m\u00f3vil_portal_p\u00fablico"
+    },
+    {
+      "label": "Objetivo",
+      "file_type": "document",
+      "source_file": "docs/tasks/25-responsividad-movil.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "community": 56,
+      "norm_label": "objetivo",
+      "id": "docs_tasks_25_responsividad_movil_objetivo"
+    },
+    {
+      "label": "Contexto obligatorio",
+      "file_type": "document",
+      "source_file": "docs/tasks/25-responsividad-movil.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "community": 56,
+      "norm_label": "contexto obligatorio",
+      "id": "docs_tasks_25_responsividad_movil_contexto_obligatorio"
+    },
+    {
+      "label": "Alcance exacto",
+      "file_type": "document",
+      "source_file": "docs/tasks/25-responsividad-movil.md",
+      "source_location": "L11",
+      "_origin": "ast",
+      "community": 56,
+      "norm_label": "alcance exacto",
+      "id": "docs_tasks_25_responsividad_movil_alcance_exacto"
+    },
+    {
+      "label": "Fuera de alcance",
+      "file_type": "document",
+      "source_file": "docs/tasks/25-responsividad-movil.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "community": 56,
+      "norm_label": "fuera de alcance",
+      "id": "docs_tasks_25_responsividad_movil_fuera_de_alcance"
+    },
+    {
+      "label": "Verificaci\u00f3n",
+      "file_type": "document",
+      "source_file": "docs/tasks/25-responsividad-movil.md",
+      "source_location": "L22",
+      "_origin": "ast",
+      "community": 56,
+      "norm_label": "verificacion",
+      "id": "docs_tasks_25_responsividad_movil_verificaci\u00f3n"
+    },
+    {
+      "label": "26-paginacion.md",
+      "file_type": "document",
+      "source_file": "docs/tasks/26-paginacion.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 52,
+      "norm_label": "26-paginacion.md",
+      "id": "docs_tasks_26_paginacion"
+    },
+    {
+      "label": "Tarea: Paginaci\u00f3n en listas (productos, categor\u00edas, \u00f3rdenes)",
+      "file_type": "document",
+      "source_file": "docs/tasks/26-paginacion.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 52,
+      "norm_label": "tarea: paginacion en listas (productos, categorias, ordenes)",
+      "id": "docs_tasks_26_paginacion_tarea_paginaci\u00f3n_en_listas_productos_categor\u00edas_\u00f3rdenes"
+    },
+    {
+      "label": "Objetivo",
+      "file_type": "document",
+      "source_file": "docs/tasks/26-paginacion.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "community": 52,
+      "norm_label": "objetivo",
+      "id": "docs_tasks_26_paginacion_objetivo"
+    },
+    {
+      "label": "Contexto obligatorio \u2014 d\u00f3nde est\u00e1n las consultas exactas a modificar",
+      "file_type": "document",
+      "source_file": "docs/tasks/26-paginacion.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "community": 52,
+      "norm_label": "contexto obligatorio \u2014 donde estan las consultas exactas a modificar",
+      "id": "docs_tasks_26_paginacion_contexto_obligatorio_d\u00f3nde_est\u00e1n_las_consultas_exactas_a_modificar"
+    },
+    {
+      "label": "Alcance exacto",
+      "file_type": "document",
+      "source_file": "docs/tasks/26-paginacion.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "community": 52,
+      "norm_label": "alcance exacto",
+      "id": "docs_tasks_26_paginacion_alcance_exacto"
+    },
+    {
+      "label": "Categor\u00edas y productos (dashboard) \u2014 paginaci\u00f3n simple",
+      "file_type": "document",
+      "source_file": "docs/tasks/26-paginacion.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "community": 52,
+      "norm_label": "categorias y productos (dashboard) \u2014 paginacion simple",
+      "id": "docs_tasks_26_paginacion_categor\u00edas_y_productos_dashboard_paginaci\u00f3n_simple"
+    },
+    {
+      "label": "\u00d3rdenes en tiempo real \u2014 decisi\u00f3n de dise\u00f1o expl\u00edcita",
+      "file_type": "document",
+      "source_file": "docs/tasks/26-paginacion.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "community": 52,
+      "norm_label": "ordenes en tiempo real \u2014 decision de diseno explicita",
+      "id": "docs_tasks_26_paginacion_\u00f3rdenes_en_tiempo_real_decisi\u00f3n_de_dise\u00f1o_expl\u00edcita"
+    },
+    {
+      "label": "Fuera de alcance",
+      "file_type": "document",
+      "source_file": "docs/tasks/26-paginacion.md",
+      "source_location": "L25",
+      "_origin": "ast",
+      "community": 52,
+      "norm_label": "fuera de alcance",
+      "id": "docs_tasks_26_paginacion_fuera_de_alcance"
+    },
+    {
+      "label": "Verificaci\u00f3n",
+      "file_type": "document",
+      "source_file": "docs/tasks/26-paginacion.md",
+      "source_location": "L29",
+      "_origin": "ast",
+      "community": 52,
+      "norm_label": "verificacion",
+      "id": "docs_tasks_26_paginacion_verificaci\u00f3n"
+    },
+    {
+      "label": "27-estados-ui.md",
+      "file_type": "document",
+      "source_file": "docs/tasks/27-estados-ui.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 49,
+      "norm_label": "27-estados-ui.md",
+      "id": "docs_tasks_27_estados_ui"
+    },
+    {
+      "label": "Tarea: Estados de carga/vac\u00edo/error m\u00e1s pulidos",
+      "file_type": "document",
+      "source_file": "docs/tasks/27-estados-ui.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 49,
+      "norm_label": "tarea: estados de carga/vacio/error mas pulidos",
+      "id": "docs_tasks_27_estados_ui_tarea_estados_de_carga_vac\u00edo_error_m\u00e1s_pulidos"
+    },
+    {
+      "label": "Objetivo",
+      "file_type": "document",
+      "source_file": "docs/tasks/27-estados-ui.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "community": 49,
+      "norm_label": "objetivo",
+      "id": "docs_tasks_27_estados_ui_objetivo"
+    },
+    {
+      "label": "Contexto obligatorio \u2014 d\u00f3nde est\u00e1n los \"Cargando...\" exactos a reemplazar",
+      "file_type": "document",
+      "source_file": "docs/tasks/27-estados-ui.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "community": 49,
+      "norm_label": "contexto obligatorio \u2014 donde estan los \"cargando...\" exactos a reemplazar",
+      "id": "docs_tasks_27_estados_ui_contexto_obligatorio_d\u00f3nde_est\u00e1n_los_cargando_exactos_a_reemplazar"
+    },
+    {
+      "label": "Alcance exacto",
+      "file_type": "document",
+      "source_file": "docs/tasks/27-estados-ui.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "community": 49,
+      "norm_label": "alcance exacto",
+      "id": "docs_tasks_27_estados_ui_alcance_exacto"
+    },
+    {
+      "label": "1. Skeletons",
+      "file_type": "document",
+      "source_file": "docs/tasks/27-estados-ui.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "community": 49,
+      "norm_label": "1. skeletons",
+      "id": "docs_tasks_27_estados_ui_1_skeletons"
+    },
+    {
+      "label": "2. Estados vac\u00edos con acci\u00f3n",
+      "file_type": "document",
+      "source_file": "docs/tasks/27-estados-ui.md",
+      "source_location": "L17",
+      "_origin": "ast",
+      "community": 49,
+      "norm_label": "2. estados vacios con accion",
+      "id": "docs_tasks_27_estados_ui_2_estados_vac\u00edos_con_acci\u00f3n"
+    },
+    {
+      "label": "3. Estados de error",
+      "file_type": "document",
+      "source_file": "docs/tasks/27-estados-ui.md",
+      "source_location": "L20",
+      "_origin": "ast",
+      "community": 49,
+      "norm_label": "3. estados de error",
+      "id": "docs_tasks_27_estados_ui_3_estados_de_error"
+    },
+    {
+      "label": "Fuera de alcance",
+      "file_type": "document",
+      "source_file": "docs/tasks/27-estados-ui.md",
+      "source_location": "L25",
+      "_origin": "ast",
+      "community": 49,
+      "norm_label": "fuera de alcance",
+      "id": "docs_tasks_27_estados_ui_fuera_de_alcance"
+    },
+    {
+      "label": "Verificaci\u00f3n",
+      "file_type": "document",
+      "source_file": "docs/tasks/27-estados-ui.md",
+      "source_location": "L29",
+      "_origin": "ast",
+      "community": 49,
+      "norm_label": "verificacion",
+      "id": "docs_tasks_27_estados_ui_verificaci\u00f3n"
+    },
+    {
+      "label": "28-paginas-legales.md",
+      "file_type": "document",
+      "source_file": "docs/tasks/28-paginas-legales.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 57,
+      "norm_label": "28-paginas-legales.md",
+      "id": "docs_tasks_28_paginas_legales"
+    },
+    {
+      "label": "Tarea: P\u00e1ginas legales m\u00ednimas",
+      "file_type": "document",
+      "source_file": "docs/tasks/28-paginas-legales.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 57,
+      "norm_label": "tarea: paginas legales minimas",
+      "id": "docs_tasks_28_paginas_legales_tarea_p\u00e1ginas_legales_m\u00ednimas"
+    },
+    {
+      "label": "Objetivo",
+      "file_type": "document",
+      "source_file": "docs/tasks/28-paginas-legales.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "community": 57,
+      "norm_label": "objetivo",
+      "id": "docs_tasks_28_paginas_legales_objetivo"
+    },
+    {
+      "label": "Contexto obligatorio",
+      "file_type": "document",
+      "source_file": "docs/tasks/28-paginas-legales.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "community": 57,
+      "norm_label": "contexto obligatorio",
+      "id": "docs_tasks_28_paginas_legales_contexto_obligatorio"
+    },
+    {
+      "label": "Alcance exacto",
+      "file_type": "document",
+      "source_file": "docs/tasks/28-paginas-legales.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "community": 57,
+      "norm_label": "alcance exacto",
+      "id": "docs_tasks_28_paginas_legales_alcance_exacto"
+    },
+    {
+      "label": "Fuera de alcance",
+      "file_type": "document",
+      "source_file": "docs/tasks/28-paginas-legales.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "community": 57,
+      "norm_label": "fuera de alcance",
+      "id": "docs_tasks_28_paginas_legales_fuera_de_alcance"
+    },
+    {
+      "label": "Verificaci\u00f3n",
+      "file_type": "document",
+      "source_file": "docs/tasks/28-paginas-legales.md",
+      "source_location": "L20",
+      "_origin": "ast",
+      "community": 57,
+      "norm_label": "verificacion",
+      "id": "docs_tasks_28_paginas_legales_verificaci\u00f3n"
+    },
+    {
+      "label": "29-diseno-moderno.md",
+      "file_type": "document",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 45,
+      "norm_label": "29-diseno-moderno.md",
+      "id": "docs_tasks_29_diseno_moderno"
+    },
+    {
+      "label": "Tarea: Modernizar el dise\u00f1o / UI template",
+      "file_type": "document",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 45,
+      "norm_label": "tarea: modernizar el diseno / ui template",
+      "id": "docs_tasks_29_diseno_moderno_tarea_modernizar_el_dise\u00f1o_ui_template"
+    },
+    {
+      "label": "Objetivo",
+      "file_type": "document",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "community": 45,
+      "norm_label": "objetivo",
+      "id": "docs_tasks_29_diseno_moderno_objetivo"
+    },
+    {
+      "label": "Contexto obligatorio \u2014 leer antes de tocar nada",
+      "file_type": "document",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "community": 45,
+      "norm_label": "contexto obligatorio \u2014 leer antes de tocar nada",
+      "id": "docs_tasks_29_diseno_moderno_contexto_obligatorio_leer_antes_de_tocar_nada"
+    },
+    {
+      "label": "Alcance exacto",
+      "file_type": "document",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "community": 45,
+      "norm_label": "alcance exacto",
+      "id": "docs_tasks_29_diseno_moderno_alcance_exacto"
+    },
+    {
+      "label": "1. Sistema de dise\u00f1o (definir antes de tocar componentes)",
+      "file_type": "document",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "community": 45,
+      "norm_label": "1. sistema de diseno (definir antes de tocar componentes)",
+      "id": "docs_tasks_29_diseno_moderno_1_sistema_de_dise\u00f1o_definir_antes_de_tocar_componentes"
+    },
+    {
+      "label": "2. Sidebar real del dashboard",
+      "file_type": "document",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "community": 45,
+      "norm_label": "2. sidebar real del dashboard",
+      "id": "docs_tasks_29_diseno_moderno_2_sidebar_real_del_dashboard"
+    },
+    {
+      "label": "3. Dark mode",
+      "file_type": "document",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "community": 45,
+      "norm_label": "3. dark mode",
+      "id": "docs_tasks_29_diseno_moderno_3_dark_mode"
+    },
+    {
+      "label": "4. Portal p\u00fablico (`/r/[slug]`) \u2014 la cara del producto de cara al cliente final",
+      "file_type": "document",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L31",
+      "_origin": "ast",
+      "community": 45,
+      "norm_label": "4. portal publico (`/r/[slug]`) \u2014 la cara del producto de cara al cliente final",
+      "id": "docs_tasks_29_diseno_moderno_4_portal_p\u00fablico_r_slug_la_cara_del_producto_de_cara_al_cliente_final"
+    },
+    {
+      "label": "Fuera de alcance",
+      "file_type": "document",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L36",
+      "_origin": "ast",
+      "community": 45,
+      "norm_label": "fuera de alcance",
+      "id": "docs_tasks_29_diseno_moderno_fuera_de_alcance"
+    },
+    {
+      "label": "Verificaci\u00f3n",
+      "file_type": "document",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L40",
+      "_origin": "ast",
+      "community": 45,
+      "norm_label": "verificacion",
+      "id": "docs_tasks_29_diseno_moderno_verificaci\u00f3n"
+    },
+    {
       "label": "page.tsx",
       "file_type": "code",
       "source_file": "app/(dashboard)/[restaurantSlug]/orders/page.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "app_dashboard_restaurantslug_orders_page",
       "community": 33,
-      "norm_label": "page.tsx"
+      "norm_label": "page.tsx",
+      "id": "app_dashboard_restaurantslug_orders_page"
     },
     {
       "label": "OrdersPage()",
@@ -19,9 +1459,9 @@
       "source_file": "app/(dashboard)/[restaurantSlug]/orders/page.tsx",
       "source_location": "L9",
       "_origin": "ast",
-      "id": "app_dashboard_restaurantslug_orders_page_orderspage",
       "community": 33,
-      "norm_label": "orderspage()"
+      "norm_label": "orderspage()",
+      "id": "app_dashboard_restaurantslug_orders_page_orderspage"
     },
     {
       "label": "OrderCard.tsx",
@@ -29,9 +1469,9 @@
       "source_file": "components/dashboard/OrderCard.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "components_dashboard_ordercard",
       "community": 33,
-      "norm_label": "ordercard.tsx"
+      "norm_label": "ordercard.tsx",
+      "id": "components_dashboard_ordercard"
     },
     {
       "label": "elapsedMinutes()",
@@ -39,9 +1479,9 @@
       "source_file": "components/dashboard/OrderCard.tsx",
       "source_location": "L9",
       "_origin": "ast",
-      "id": "components_dashboard_ordercard_elapsedminutes",
       "community": 33,
-      "norm_label": "elapsedminutes()"
+      "norm_label": "elapsedminutes()",
+      "id": "components_dashboard_ordercard_elapsedminutes"
     },
     {
       "label": "OrderCard()",
@@ -49,9 +1489,9 @@
       "source_file": "components/dashboard/OrderCard.tsx",
       "source_location": "L13",
       "_origin": "ast",
-      "id": "components_dashboard_ordercard_ordercard",
       "community": 33,
-      "norm_label": "ordercard()"
+      "norm_label": "ordercard()",
+      "id": "components_dashboard_ordercard_ordercard"
     },
     {
       "label": "OrderStatusBadge.tsx",
@@ -59,9 +1499,9 @@
       "source_file": "components/dashboard/OrderStatusBadge.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "components_dashboard_orderstatusbadge",
       "community": 33,
-      "norm_label": "orderstatusbadge.tsx"
+      "norm_label": "orderstatusbadge.tsx",
+      "id": "components_dashboard_orderstatusbadge"
     },
     {
       "label": "VARIANT_BY_STATUS",
@@ -69,9 +1509,9 @@
       "source_file": "components/dashboard/OrderStatusBadge.tsx",
       "source_location": "L4",
       "_origin": "ast",
-      "id": "components_dashboard_orderstatusbadge_variant_by_status",
       "community": 33,
-      "norm_label": "variant_by_status"
+      "norm_label": "variant_by_status",
+      "id": "components_dashboard_orderstatusbadge_variant_by_status"
     },
     {
       "label": "OrderStatusBadge()",
@@ -79,9 +1519,9 @@
       "source_file": "components/dashboard/OrderStatusBadge.tsx",
       "source_location": "L13",
       "_origin": "ast",
-      "id": "components_dashboard_orderstatusbadge_orderstatusbadge",
       "community": 33,
-      "norm_label": "orderstatusbadge()"
+      "norm_label": "orderstatusbadge()",
+      "id": "components_dashboard_orderstatusbadge_orderstatusbadge"
     },
     {
       "label": "useOrders.test.tsx",
@@ -89,9 +1529,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "hooks_useorders_test",
       "community": 33,
-      "norm_label": "useorders.test.tsx"
+      "norm_label": "useorders.test.tsx",
+      "id": "hooks_useorders_test"
     },
     {
       "label": "Handler",
@@ -99,9 +1539,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "hooks_useorders_test_handler",
       "community": 33,
-      "norm_label": "handler"
+      "norm_label": "handler",
+      "id": "hooks_useorders_test_handler"
     },
     {
       "label": "handlers",
@@ -109,9 +1549,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "hooks_useorders_test_handlers",
       "community": 33,
-      "norm_label": "handlers"
+      "norm_label": "handlers",
+      "id": "hooks_useorders_test_handlers"
     },
     {
       "label": "removeChannelMock",
@@ -119,9 +1559,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L8",
       "_origin": "ast",
-      "id": "hooks_useorders_test_removechannelmock",
       "community": 33,
-      "norm_label": "removechannelmock"
+      "norm_label": "removechannelmock",
+      "id": "hooks_useorders_test_removechannelmock"
     },
     {
       "label": "subscribeMock",
@@ -129,9 +1569,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L9",
       "_origin": "ast",
-      "id": "hooks_useorders_test_subscribemock",
       "community": 33,
-      "norm_label": "subscribemock"
+      "norm_label": "subscribemock",
+      "id": "hooks_useorders_test_subscribemock"
     },
     {
       "label": "makeChannel()",
@@ -139,9 +1579,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L11",
       "_origin": "ast",
-      "id": "hooks_useorders_test_makechannel",
       "community": 33,
-      "norm_label": "makechannel()"
+      "norm_label": "makechannel()",
+      "id": "hooks_useorders_test_makechannel"
     },
     {
       "label": "initialOrder",
@@ -149,9 +1589,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L25",
       "_origin": "ast",
-      "id": "hooks_useorders_test_initialorder",
       "community": 33,
-      "norm_label": "initialorder"
+      "norm_label": "initialorder",
+      "id": "hooks_useorders_test_initialorder"
     },
     {
       "label": "eqMock",
@@ -159,9 +1599,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L35",
       "_origin": "ast",
-      "id": "hooks_useorders_test_eqmock",
       "community": 33,
-      "norm_label": "eqmock"
+      "norm_label": "eqmock",
+      "id": "hooks_useorders_test_eqmock"
     },
     {
       "label": "orderMock",
@@ -169,9 +1609,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L36",
       "_origin": "ast",
-      "id": "hooks_useorders_test_ordermock",
       "community": 33,
-      "norm_label": "ordermock"
+      "norm_label": "ordermock",
+      "id": "hooks_useorders_test_ordermock"
     },
     {
       "label": "selectMock",
@@ -179,9 +1619,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L37",
       "_origin": "ast",
-      "id": "hooks_useorders_test_selectmock",
       "community": 33,
-      "norm_label": "selectmock"
+      "norm_label": "selectmock",
+      "id": "hooks_useorders_test_selectmock"
     },
     {
       "label": "fromMock",
@@ -189,9 +1629,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L38",
       "_origin": "ast",
-      "id": "hooks_useorders_test_frommock",
       "community": 33,
-      "norm_label": "frommock"
+      "norm_label": "frommock",
+      "id": "hooks_useorders_test_frommock"
     },
     {
       "label": "setAuthMock",
@@ -199,9 +1639,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L40",
       "_origin": "ast",
-      "id": "hooks_useorders_test_setauthmock",
       "community": 33,
-      "norm_label": "setauthmock"
+      "norm_label": "setauthmock",
+      "id": "hooks_useorders_test_setauthmock"
     },
     {
       "label": "useOrders.ts",
@@ -209,9 +1649,9 @@
       "source_file": "hooks/useOrders.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "hooks_useorders",
       "community": 33,
-      "norm_label": "useorders.ts"
+      "norm_label": "useorders.ts",
+      "id": "hooks_useorders"
     },
     {
       "label": "Order",
@@ -219,9 +1659,9 @@
       "source_file": "hooks/useOrders.ts",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "hooks_useorders_order",
       "community": 33,
-      "norm_label": "order"
+      "norm_label": "order",
+      "id": "hooks_useorders_order"
     },
     {
       "label": "OrderItem",
@@ -229,9 +1669,9 @@
       "source_file": "hooks/useOrders.ts",
       "source_location": "L8",
       "_origin": "ast",
-      "id": "hooks_useorders_orderitem",
       "community": 33,
-      "norm_label": "orderitem"
+      "norm_label": "orderitem",
+      "id": "hooks_useorders_orderitem"
     },
     {
       "label": "OrderWithItems",
@@ -239,9 +1679,9 @@
       "source_file": "hooks/useOrders.ts",
       "source_location": "L10",
       "_origin": "ast",
-      "id": "hooks_useorders_orderwithitems",
       "community": 33,
-      "norm_label": "orderwithitems"
+      "norm_label": "orderwithitems",
+      "id": "hooks_useorders_orderwithitems"
     },
     {
       "label": "useOrders()",
@@ -249,9 +1689,9 @@
       "source_file": "hooks/useOrders.ts",
       "source_location": "L12",
       "_origin": "ast",
-      "id": "hooks_useorders_useorders",
       "community": 33,
-      "norm_label": "useorders()"
+      "norm_label": "useorders()",
+      "id": "hooks_useorders_useorders"
     },
     {
       "label": "page.tsx",
@@ -3936,14 +5376,1304 @@
   ],
   "links": [
     {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "TODO.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "todo",
+      "target": "docs_tasks_23_deploy_cicd",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "TODO.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "todo",
+      "target": "todo_menu_platform_todo_para_producci\u00f3n",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "TODO.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "todo_menu_platform_todo_para_producci\u00f3n",
+      "target": "todo_c\u00f3mo_usar_esto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "TODO.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "todo_menu_platform_todo_para_producci\u00f3n",
+      "target": "todo_expl\u00edcitamente_fuera_de_alcance_decisi\u00f3n_ya_tomada_no_hay_que_arreglarlo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "TODO.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "todo_menu_platform_todo_para_producci\u00f3n",
+      "target": "todo_prioridad_0_antes_que_cualquier_otra_tarea_de_la_lista",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "TODO.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "todo_menu_platform_todo_para_producci\u00f3n",
+      "target": "todo_prioridad_bloqueante_para_producci\u00f3n_real",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "TODO.md",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "todo_menu_platform_todo_para_producci\u00f3n",
+      "target": "todo_prioridad_calidad_se_puede_iterar_post_lanzamiento",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "TODO.md",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "todo_menu_platform_todo_para_producci\u00f3n",
+      "target": "todo_prioridad_dise\u00f1o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "TODO.md",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "todo_menu_platform_todo_para_producci\u00f3n",
+      "target": "todo_prioridad_importante_antes_de_una_operaci\u00f3n_seria",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "TODO.md",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "todo_menu_platform_todo_para_producci\u00f3n",
+      "target": "todo_revisi\u00f3n_antes_de_mergear",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/23-deploy-cicd.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_tasks_23_deploy_cicd",
+      "target": "docs_tasks_23_deploy_cicd_tarea_deploy_a_vercel_ci_cd",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/23-deploy-cicd.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "docs_tasks_23_deploy_cicd_tarea_deploy_a_vercel_ci_cd",
+      "target": "docs_tasks_23_deploy_cicd_alcance_exacto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/23-deploy-cicd.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "docs_tasks_23_deploy_cicd_tarea_deploy_a_vercel_ci_cd",
+      "target": "docs_tasks_23_deploy_cicd_contexto_obligatorio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/23-deploy-cicd.md",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "docs_tasks_23_deploy_cicd_tarea_deploy_a_vercel_ci_cd",
+      "target": "docs_tasks_23_deploy_cicd_fuera_de_alcance",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/23-deploy-cicd.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "docs_tasks_23_deploy_cicd_tarea_deploy_a_vercel_ci_cd",
+      "target": "docs_tasks_23_deploy_cicd_objetivo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/23-deploy-cicd.md",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "docs_tasks_23_deploy_cicd_tarea_deploy_a_vercel_ci_cd",
+      "target": "docs_tasks_23_deploy_cicd_verificaci\u00f3n",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/23-deploy-cicd.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "docs_tasks_23_deploy_cicd_alcance_exacto",
+      "target": "docs_tasks_23_deploy_cicd_1_deploy_a_vercel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/23-deploy-cicd.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "docs_tasks_23_deploy_cicd_alcance_exacto",
+      "target": "docs_tasks_23_deploy_cicd_2_ci_con_github_actions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/23-deploy-cicd.md",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "docs_tasks_23_deploy_cicd_alcance_exacto",
+      "target": "docs_tasks_23_deploy_cicd_3_regla_de_protecci\u00f3n_de_rama_documentar_es_config_de_github_no_de_c\u00f3digo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/15-settings-page.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_15_settings_page",
+      "target": "docs_tasks_15_settings_page_tarea_p\u00e1gina_settings_editar_info_del_restaurante"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/15-settings-page.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_15_settings_page_tarea_p\u00e1gina_settings_editar_info_del_restaurante",
+      "target": "docs_tasks_15_settings_page_alcance_exacto"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/15-settings-page.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_15_settings_page_tarea_p\u00e1gina_settings_editar_info_del_restaurante",
+      "target": "docs_tasks_15_settings_page_contexto_obligatorio"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/15-settings-page.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_15_settings_page_tarea_p\u00e1gina_settings_editar_info_del_restaurante",
+      "target": "docs_tasks_15_settings_page_decisi\u00f3n_ya_tomada_el_slug_no_es_editable_en_esta_tarea"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/15-settings-page.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_15_settings_page_tarea_p\u00e1gina_settings_editar_info_del_restaurante",
+      "target": "docs_tasks_15_settings_page_fuera_de_alcance"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/15-settings-page.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_15_settings_page_tarea_p\u00e1gina_settings_editar_info_del_restaurante",
+      "target": "docs_tasks_15_settings_page_objetivo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/15-settings-page.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_15_settings_page_tarea_p\u00e1gina_settings_editar_info_del_restaurante",
+      "target": "docs_tasks_15_settings_page_verificaci\u00f3n"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/16-settings-members.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_16_settings_members",
+      "target": "docs_tasks_16_settings_members_tarea_p\u00e1gina_settings_members_invitar_y_gestionar_staff"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/16-settings-members.md",
+      "source_location": "L66",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_16_settings_members_tarea_p\u00e1gina_settings_members_invitar_y_gestionar_staff",
+      "target": "docs_tasks_16_settings_members_alcance_exacto"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/16-settings-members.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_16_settings_members_tarea_p\u00e1gina_settings_members_invitar_y_gestionar_staff",
+      "target": "docs_tasks_16_settings_members_contexto_obligatorio_leer_antes_de_escribir_c\u00f3digo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/16-settings-members.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_16_settings_members_tarea_p\u00e1gina_settings_members_invitar_y_gestionar_staff",
+      "target": "docs_tasks_16_settings_members_dise\u00f1o_de_la_funci\u00f3n_no_hay_sistema_de_invitaci\u00f3n_por_correo_todav\u00eda"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/16-settings-members.md",
+      "source_location": "L81",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_16_settings_members_tarea_p\u00e1gina_settings_members_invitar_y_gestionar_staff",
+      "target": "docs_tasks_16_settings_members_fuera_de_alcance_no_hacer"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/16-settings-members.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_16_settings_members_tarea_p\u00e1gina_settings_members_invitar_y_gestionar_staff",
+      "target": "docs_tasks_16_settings_members_objetivo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/16-settings-members.md",
+      "source_location": "L86",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_16_settings_members_tarea_p\u00e1gina_settings_members_invitar_y_gestionar_staff",
+      "target": "docs_tasks_16_settings_members_verificaci\u00f3n"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/16-settings-members.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_16_settings_members_dise\u00f1o_de_la_funci\u00f3n_no_hay_sistema_de_invitaci\u00f3n_por_correo_todav\u00eda",
+      "target": "docs_tasks_16_settings_members_nueva_migraci\u00f3n_supabase_migrations_003_invite_members_sql"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/17-mitigacion-abuso.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_17_mitigacion_abuso",
+      "target": "docs_tasks_17_mitigacion_abuso_tarea_mitigaci\u00f3n_de_abuso_real_en_el_pedido_p\u00fablico"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/17-mitigacion-abuso.md",
+      "source_location": "L67",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_17_mitigacion_abuso_tarea_mitigaci\u00f3n_de_abuso_real_en_el_pedido_p\u00fablico",
+      "target": "docs_tasks_17_mitigacion_abuso_alcance_exacto"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/17-mitigacion-abuso.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_17_mitigacion_abuso_tarea_mitigaci\u00f3n_de_abuso_real_en_el_pedido_p\u00fablico",
+      "target": "docs_tasks_17_mitigacion_abuso_contexto_obligatorio"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/17-mitigacion-abuso.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_17_mitigacion_abuso_tarea_mitigaci\u00f3n_de_abuso_real_en_el_pedido_p\u00fablico",
+      "target": "docs_tasks_17_mitigacion_abuso_dise\u00f1o_de_la_soluci\u00f3n"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/17-mitigacion-abuso.md",
+      "source_location": "L74",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_17_mitigacion_abuso_tarea_mitigaci\u00f3n_de_abuso_real_en_el_pedido_p\u00fablico",
+      "target": "docs_tasks_17_mitigacion_abuso_fuera_de_alcance"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/17-mitigacion-abuso.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_17_mitigacion_abuso_tarea_mitigaci\u00f3n_de_abuso_real_en_el_pedido_p\u00fablico",
+      "target": "docs_tasks_17_mitigacion_abuso_objetivo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/17-mitigacion-abuso.md",
+      "source_location": "L79",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_17_mitigacion_abuso_tarea_mitigaci\u00f3n_de_abuso_real_en_el_pedido_p\u00fablico",
+      "target": "docs_tasks_17_mitigacion_abuso_verificaci\u00f3n"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/17-mitigacion-abuso.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_17_mitigacion_abuso_dise\u00f1o_de_la_soluci\u00f3n",
+      "target": "docs_tasks_17_mitigacion_abuso_rate_limiting_por_ip_a_nivel_de_base_de_datos_sin_edge_function_m\u00e1s_simple_de_operar"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/18-notificacion-pedido-nuevo.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_18_notificacion_pedido_nuevo",
+      "target": "docs_tasks_18_notificacion_pedido_nuevo_tarea_notificaci\u00f3n_de_pedido_nuevo_en_cocina"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/18-notificacion-pedido-nuevo.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_18_notificacion_pedido_nuevo_tarea_notificaci\u00f3n_de_pedido_nuevo_en_cocina",
+      "target": "docs_tasks_18_notificacion_pedido_nuevo_alcance_exacto"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/18-notificacion-pedido-nuevo.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_18_notificacion_pedido_nuevo_tarea_notificaci\u00f3n_de_pedido_nuevo_en_cocina",
+      "target": "docs_tasks_18_notificacion_pedido_nuevo_contexto_obligatorio"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/18-notificacion-pedido-nuevo.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_18_notificacion_pedido_nuevo_tarea_notificaci\u00f3n_de_pedido_nuevo_en_cocina",
+      "target": "docs_tasks_18_notificacion_pedido_nuevo_fuera_de_alcance"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/18-notificacion-pedido-nuevo.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_18_notificacion_pedido_nuevo_tarea_notificaci\u00f3n_de_pedido_nuevo_en_cocina",
+      "target": "docs_tasks_18_notificacion_pedido_nuevo_objetivo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/18-notificacion-pedido-nuevo.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_18_notificacion_pedido_nuevo_tarea_notificaci\u00f3n_de_pedido_nuevo_en_cocina",
+      "target": "docs_tasks_18_notificacion_pedido_nuevo_verificaci\u00f3n"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/19-email-confirmacion-produccion.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_19_email_confirmacion_produccion",
+      "target": "docs_tasks_19_email_confirmacion_produccion_tarea_reactivar_confirmaci\u00f3n_de_email_configuraci\u00f3n_de_producci\u00f3n_en_supabase_auth"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/19-email-confirmacion-produccion.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_19_email_confirmacion_produccion_tarea_reactivar_confirmaci\u00f3n_de_email_configuraci\u00f3n_de_producci\u00f3n_en_supabase_auth",
+      "target": "docs_tasks_19_email_confirmacion_produccion_alcance_exacto"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/19-email-confirmacion-produccion.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_19_email_confirmacion_produccion_tarea_reactivar_confirmaci\u00f3n_de_email_configuraci\u00f3n_de_producci\u00f3n_en_supabase_auth",
+      "target": "docs_tasks_19_email_confirmacion_produccion_contexto_obligatorio"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/19-email-confirmacion-produccion.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_19_email_confirmacion_produccion_tarea_reactivar_confirmaci\u00f3n_de_email_configuraci\u00f3n_de_producci\u00f3n_en_supabase_auth",
+      "target": "docs_tasks_19_email_confirmacion_produccion_fuera_de_alcance"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/19-email-confirmacion-produccion.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_19_email_confirmacion_produccion_tarea_reactivar_confirmaci\u00f3n_de_email_configuraci\u00f3n_de_producci\u00f3n_en_supabase_auth",
+      "target": "docs_tasks_19_email_confirmacion_produccion_objetivo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/19-email-confirmacion-produccion.md",
+      "source_location": "L29",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_19_email_confirmacion_produccion_tarea_reactivar_confirmaci\u00f3n_de_email_configuraci\u00f3n_de_producci\u00f3n_en_supabase_auth",
+      "target": "docs_tasks_19_email_confirmacion_produccion_verificaci\u00f3n"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/19-email-confirmacion-produccion.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_19_email_confirmacion_produccion_alcance_exacto",
+      "target": "docs_tasks_19_email_confirmacion_produccion_cambios_de_c\u00f3digo_requeridos"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/19-email-confirmacion-produccion.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_19_email_confirmacion_produccion_alcance_exacto",
+      "target": "docs_tasks_19_email_confirmacion_produccion_configuraci\u00f3n_en_supabase_dashboard_documentar_los_pasos_exactos_en_el_pr_no_solo_se_hizo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/20-storage-imagenes.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_20_storage_imagenes",
+      "target": "docs_tasks_20_storage_imagenes_tarea_subida_real_de_im\u00e1genes_supabase_storage"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/20-storage-imagenes.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_20_storage_imagenes_tarea_subida_real_de_im\u00e1genes_supabase_storage",
+      "target": "docs_tasks_20_storage_imagenes_alcance_exacto"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/20-storage-imagenes.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_20_storage_imagenes_tarea_subida_real_de_im\u00e1genes_supabase_storage",
+      "target": "docs_tasks_20_storage_imagenes_contexto_obligatorio"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/20-storage-imagenes.md",
+      "source_location": "L48",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_20_storage_imagenes_tarea_subida_real_de_im\u00e1genes_supabase_storage",
+      "target": "docs_tasks_20_storage_imagenes_fuera_de_alcance"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/20-storage-imagenes.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_20_storage_imagenes_tarea_subida_real_de_im\u00e1genes_supabase_storage",
+      "target": "docs_tasks_20_storage_imagenes_objetivo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/20-storage-imagenes.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_20_storage_imagenes_tarea_subida_real_de_im\u00e1genes_supabase_storage",
+      "target": "docs_tasks_20_storage_imagenes_verificaci\u00f3n"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/20-storage-imagenes.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_20_storage_imagenes_alcance_exacto",
+      "target": "docs_tasks_20_storage_imagenes_1_buckets_y_pol\u00edticas_sql_o_dashboard_documentar_cu\u00e1l"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/20-storage-imagenes.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_20_storage_imagenes_alcance_exacto",
+      "target": "docs_tasks_20_storage_imagenes_2_componente_de_upload_reutilizable"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/20-storage-imagenes.md",
+      "source_location": "L44",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_20_storage_imagenes_alcance_exacto",
+      "target": "docs_tasks_20_storage_imagenes_3_integraci\u00f3n"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_21_observabilidad",
+      "target": "docs_tasks_21_observabilidad_tarea_observabilidad_monitoreo_de_errores_y_logging"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_21_observabilidad_tarea_observabilidad_monitoreo_de_errores_y_logging",
+      "target": "docs_tasks_21_observabilidad_alcance_exacto"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_21_observabilidad_tarea_observabilidad_monitoreo_de_errores_y_logging",
+      "target": "docs_tasks_21_observabilidad_contexto_obligatorio"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_21_observabilidad_tarea_observabilidad_monitoreo_de_errores_y_logging",
+      "target": "docs_tasks_21_observabilidad_fuera_de_alcance"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_21_observabilidad_tarea_observabilidad_monitoreo_de_errores_y_logging",
+      "target": "docs_tasks_21_observabilidad_objetivo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_21_observabilidad_tarea_observabilidad_monitoreo_de_errores_y_logging",
+      "target": "docs_tasks_21_observabilidad_verificaci\u00f3n"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_21_observabilidad_alcance_exacto",
+      "target": "docs_tasks_21_observabilidad_1_sentry_o_alternativa_equivalente_highlight_io_logrocket_elegir_sentry_si_no_hay_raz\u00f3n_para_otra_cosa_es_el_est\u00e1ndar_de_facto_para_next_js"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_21_observabilidad_alcance_exacto",
+      "target": "docs_tasks_21_observabilidad_2_captura_de_errores_en_el_punto_central_de_mapeo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_21_observabilidad_alcance_exacto",
+      "target": "docs_tasks_21_observabilidad_3_error_boundary_de_next_js"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/21-observabilidad.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_21_observabilidad_alcance_exacto",
+      "target": "docs_tasks_21_observabilidad_4_alertas_m\u00ednimas"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/22-tests-componentes.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_22_tests_componentes",
+      "target": "docs_tasks_22_tests_componentes_tarea_tests_de_componentes_p\u00e1ginas_react"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/22-tests-componentes.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_22_tests_componentes_tarea_tests_de_componentes_p\u00e1ginas_react",
+      "target": "docs_tasks_22_tests_componentes_alcance_exacto_priorizado_no_todo_es_igual_de_urgente"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/22-tests-componentes.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_22_tests_componentes_tarea_tests_de_componentes_p\u00e1ginas_react",
+      "target": "docs_tasks_22_tests_componentes_contexto_obligatorio"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/22-tests-componentes.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_22_tests_componentes_tarea_tests_de_componentes_p\u00e1ginas_react",
+      "target": "docs_tasks_22_tests_componentes_fuera_de_alcance"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/22-tests-componentes.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_22_tests_componentes_tarea_tests_de_componentes_p\u00e1ginas_react",
+      "target": "docs_tasks_22_tests_componentes_objetivo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/22-tests-componentes.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_22_tests_componentes_tarea_tests_de_componentes_p\u00e1ginas_react",
+      "target": "docs_tasks_22_tests_componentes_verificaci\u00f3n"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/22-tests-componentes.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_22_tests_componentes_alcance_exacto_priorizado_no_todo_es_igual_de_urgente",
+      "target": "docs_tasks_22_tests_componentes_expl\u00edcitamente_no_cubierto_en_esta_tarea_para_no_inflar_el_alcance"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/22-tests-componentes.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_22_tests_componentes_alcance_exacto_priorizado_no_todo_es_igual_de_urgente",
+      "target": "docs_tasks_22_tests_componentes_prioridad_alta_formularios_con_l\u00f3gica_no_trivial"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/22-tests-componentes.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_22_tests_componentes_alcance_exacto_priorizado_no_todo_es_igual_de_urgente",
+      "target": "docs_tasks_22_tests_componentes_prioridad_media_flujo_p\u00fablico_cr\u00edtico"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/24-accesibilidad.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_24_accesibilidad",
+      "target": "docs_tasks_24_accesibilidad_tarea_auditor\u00eda_de_accesibilidad_wcag_2_1_aa"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/24-accesibilidad.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_24_accesibilidad_tarea_auditor\u00eda_de_accesibilidad_wcag_2_1_aa",
+      "target": "docs_tasks_24_accesibilidad_alcance_exacto"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/24-accesibilidad.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_24_accesibilidad_tarea_auditor\u00eda_de_accesibilidad_wcag_2_1_aa",
+      "target": "docs_tasks_24_accesibilidad_contexto_obligatorio"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/24-accesibilidad.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_24_accesibilidad_tarea_auditor\u00eda_de_accesibilidad_wcag_2_1_aa",
+      "target": "docs_tasks_24_accesibilidad_fuera_de_alcance"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/24-accesibilidad.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_24_accesibilidad_tarea_auditor\u00eda_de_accesibilidad_wcag_2_1_aa",
+      "target": "docs_tasks_24_accesibilidad_objetivo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/24-accesibilidad.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_24_accesibilidad_tarea_auditor\u00eda_de_accesibilidad_wcag_2_1_aa",
+      "target": "docs_tasks_24_accesibilidad_verificaci\u00f3n"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/25-responsividad-movil.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_25_responsividad_movil",
+      "target": "docs_tasks_25_responsividad_movil_tarea_pase_de_responsividad_m\u00f3vil_portal_p\u00fablico"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/25-responsividad-movil.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_25_responsividad_movil_tarea_pase_de_responsividad_m\u00f3vil_portal_p\u00fablico",
+      "target": "docs_tasks_25_responsividad_movil_alcance_exacto"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/25-responsividad-movil.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_25_responsividad_movil_tarea_pase_de_responsividad_m\u00f3vil_portal_p\u00fablico",
+      "target": "docs_tasks_25_responsividad_movil_contexto_obligatorio"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/25-responsividad-movil.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_25_responsividad_movil_tarea_pase_de_responsividad_m\u00f3vil_portal_p\u00fablico",
+      "target": "docs_tasks_25_responsividad_movil_fuera_de_alcance"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/25-responsividad-movil.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_25_responsividad_movil_tarea_pase_de_responsividad_m\u00f3vil_portal_p\u00fablico",
+      "target": "docs_tasks_25_responsividad_movil_objetivo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/25-responsividad-movil.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_25_responsividad_movil_tarea_pase_de_responsividad_m\u00f3vil_portal_p\u00fablico",
+      "target": "docs_tasks_25_responsividad_movil_verificaci\u00f3n"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/26-paginacion.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_26_paginacion",
+      "target": "docs_tasks_26_paginacion_tarea_paginaci\u00f3n_en_listas_productos_categor\u00edas_\u00f3rdenes"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/26-paginacion.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_26_paginacion_tarea_paginaci\u00f3n_en_listas_productos_categor\u00edas_\u00f3rdenes",
+      "target": "docs_tasks_26_paginacion_alcance_exacto"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/26-paginacion.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_26_paginacion_tarea_paginaci\u00f3n_en_listas_productos_categor\u00edas_\u00f3rdenes",
+      "target": "docs_tasks_26_paginacion_contexto_obligatorio_d\u00f3nde_est\u00e1n_las_consultas_exactas_a_modificar"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/26-paginacion.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_26_paginacion_tarea_paginaci\u00f3n_en_listas_productos_categor\u00edas_\u00f3rdenes",
+      "target": "docs_tasks_26_paginacion_fuera_de_alcance"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/26-paginacion.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_26_paginacion_tarea_paginaci\u00f3n_en_listas_productos_categor\u00edas_\u00f3rdenes",
+      "target": "docs_tasks_26_paginacion_objetivo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/26-paginacion.md",
+      "source_location": "L29",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_26_paginacion_tarea_paginaci\u00f3n_en_listas_productos_categor\u00edas_\u00f3rdenes",
+      "target": "docs_tasks_26_paginacion_verificaci\u00f3n"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/26-paginacion.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_26_paginacion_alcance_exacto",
+      "target": "docs_tasks_26_paginacion_categor\u00edas_y_productos_dashboard_paginaci\u00f3n_simple"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/26-paginacion.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_26_paginacion_alcance_exacto",
+      "target": "docs_tasks_26_paginacion_\u00f3rdenes_en_tiempo_real_decisi\u00f3n_de_dise\u00f1o_expl\u00edcita"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/27-estados-ui.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_27_estados_ui",
+      "target": "docs_tasks_27_estados_ui_tarea_estados_de_carga_vac\u00edo_error_m\u00e1s_pulidos"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/27-estados-ui.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_27_estados_ui_tarea_estados_de_carga_vac\u00edo_error_m\u00e1s_pulidos",
+      "target": "docs_tasks_27_estados_ui_alcance_exacto"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/27-estados-ui.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_27_estados_ui_tarea_estados_de_carga_vac\u00edo_error_m\u00e1s_pulidos",
+      "target": "docs_tasks_27_estados_ui_contexto_obligatorio_d\u00f3nde_est\u00e1n_los_cargando_exactos_a_reemplazar"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/27-estados-ui.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_27_estados_ui_tarea_estados_de_carga_vac\u00edo_error_m\u00e1s_pulidos",
+      "target": "docs_tasks_27_estados_ui_fuera_de_alcance"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/27-estados-ui.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_27_estados_ui_tarea_estados_de_carga_vac\u00edo_error_m\u00e1s_pulidos",
+      "target": "docs_tasks_27_estados_ui_objetivo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/27-estados-ui.md",
+      "source_location": "L29",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_27_estados_ui_tarea_estados_de_carga_vac\u00edo_error_m\u00e1s_pulidos",
+      "target": "docs_tasks_27_estados_ui_verificaci\u00f3n"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/27-estados-ui.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_27_estados_ui_alcance_exacto",
+      "target": "docs_tasks_27_estados_ui_1_skeletons"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/27-estados-ui.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_27_estados_ui_alcance_exacto",
+      "target": "docs_tasks_27_estados_ui_2_estados_vac\u00edos_con_acci\u00f3n"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/27-estados-ui.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_27_estados_ui_alcance_exacto",
+      "target": "docs_tasks_27_estados_ui_3_estados_de_error"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/28-paginas-legales.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_28_paginas_legales",
+      "target": "docs_tasks_28_paginas_legales_tarea_p\u00e1ginas_legales_m\u00ednimas"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/28-paginas-legales.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_28_paginas_legales_tarea_p\u00e1ginas_legales_m\u00ednimas",
+      "target": "docs_tasks_28_paginas_legales_alcance_exacto"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/28-paginas-legales.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_28_paginas_legales_tarea_p\u00e1ginas_legales_m\u00ednimas",
+      "target": "docs_tasks_28_paginas_legales_contexto_obligatorio"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/28-paginas-legales.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_28_paginas_legales_tarea_p\u00e1ginas_legales_m\u00ednimas",
+      "target": "docs_tasks_28_paginas_legales_fuera_de_alcance"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/28-paginas-legales.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_28_paginas_legales_tarea_p\u00e1ginas_legales_m\u00ednimas",
+      "target": "docs_tasks_28_paginas_legales_objetivo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/28-paginas-legales.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_28_paginas_legales_tarea_p\u00e1ginas_legales_m\u00ednimas",
+      "target": "docs_tasks_28_paginas_legales_verificaci\u00f3n"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_29_diseno_moderno",
+      "target": "docs_tasks_29_diseno_moderno_tarea_modernizar_el_dise\u00f1o_ui_template"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_29_diseno_moderno_tarea_modernizar_el_dise\u00f1o_ui_template",
+      "target": "docs_tasks_29_diseno_moderno_alcance_exacto"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_29_diseno_moderno_tarea_modernizar_el_dise\u00f1o_ui_template",
+      "target": "docs_tasks_29_diseno_moderno_contexto_obligatorio_leer_antes_de_tocar_nada"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L36",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_29_diseno_moderno_tarea_modernizar_el_dise\u00f1o_ui_template",
+      "target": "docs_tasks_29_diseno_moderno_fuera_de_alcance"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_29_diseno_moderno_tarea_modernizar_el_dise\u00f1o_ui_template",
+      "target": "docs_tasks_29_diseno_moderno_objetivo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_29_diseno_moderno_tarea_modernizar_el_dise\u00f1o_ui_template",
+      "target": "docs_tasks_29_diseno_moderno_verificaci\u00f3n"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_29_diseno_moderno_alcance_exacto",
+      "target": "docs_tasks_29_diseno_moderno_1_sistema_de_dise\u00f1o_definir_antes_de_tocar_componentes"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_29_diseno_moderno_alcance_exacto",
+      "target": "docs_tasks_29_diseno_moderno_2_sidebar_real_del_dashboard"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_29_diseno_moderno_alcance_exacto",
+      "target": "docs_tasks_29_diseno_moderno_3_dark_mode"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/tasks/29-diseno-moderno.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "docs_tasks_29_diseno_moderno_alcance_exacto",
+      "target": "docs_tasks_29_diseno_moderno_4_portal_p\u00fablico_r_slug_la_cara_del_producto_de_cara_al_cliente_final"
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/(dashboard)/[restaurantSlug]/orders/page.tsx",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_dashboard_restaurantslug_orders_page",
-      "target": "app_dashboard_restaurantslug_orders_page_orderspage",
-      "confidence_score": 1.0
+      "target": "app_dashboard_restaurantslug_orders_page_orderspage"
     },
     {
       "relation": "imports_from",
@@ -3952,9 +6682,9 @@
       "source_file": "app/(dashboard)/[restaurantSlug]/orders/page.tsx",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_dashboard_restaurantslug_orders_page",
-      "target": "components_dashboard_ordercard",
-      "confidence_score": 1.0
+      "target": "components_dashboard_ordercard"
     },
     {
       "relation": "imports",
@@ -3963,9 +6693,9 @@
       "source_file": "app/(dashboard)/[restaurantSlug]/orders/page.tsx",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_dashboard_restaurantslug_orders_page",
-      "target": "components_dashboard_ordercard_ordercard",
-      "confidence_score": 1.0
+      "target": "components_dashboard_ordercard_ordercard"
     },
     {
       "relation": "imports_from",
@@ -3974,9 +6704,9 @@
       "source_file": "app/(dashboard)/[restaurantSlug]/orders/page.tsx",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_dashboard_restaurantslug_orders_page",
-      "target": "hooks_useorders",
-      "confidence_score": 1.0
+      "target": "hooks_useorders"
     },
     {
       "relation": "imports",
@@ -3985,9 +6715,9 @@
       "source_file": "app/(dashboard)/[restaurantSlug]/orders/page.tsx",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_dashboard_restaurantslug_orders_page",
-      "target": "hooks_useorders_useorders",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_useorders"
     },
     {
       "relation": "calls",
@@ -4006,9 +6736,9 @@
       "source_file": "components/dashboard/OrderCard.tsx",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_dashboard_ordercard",
-      "target": "components_dashboard_ordercard_elapsedminutes",
-      "confidence_score": 1.0
+      "target": "components_dashboard_ordercard_elapsedminutes"
     },
     {
       "relation": "contains",
@@ -4016,9 +6746,9 @@
       "source_file": "components/dashboard/OrderCard.tsx",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_dashboard_ordercard",
-      "target": "components_dashboard_ordercard_ordercard",
-      "confidence_score": 1.0
+      "target": "components_dashboard_ordercard_ordercard"
     },
     {
       "relation": "imports_from",
@@ -4027,9 +6757,9 @@
       "source_file": "components/dashboard/OrderCard.tsx",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_dashboard_ordercard",
-      "target": "components_dashboard_orderstatusbadge",
-      "confidence_score": 1.0
+      "target": "components_dashboard_orderstatusbadge"
     },
     {
       "relation": "imports",
@@ -4038,9 +6768,9 @@
       "source_file": "components/dashboard/OrderCard.tsx",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_dashboard_ordercard",
-      "target": "components_dashboard_orderstatusbadge_orderstatusbadge",
-      "confidence_score": 1.0
+      "target": "components_dashboard_orderstatusbadge_orderstatusbadge"
     },
     {
       "relation": "imports_from",
@@ -4049,9 +6779,9 @@
       "source_file": "components/dashboard/OrderCard.tsx",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_dashboard_ordercard",
-      "target": "hooks_useorders",
-      "confidence_score": 1.0
+      "target": "hooks_useorders"
     },
     {
       "relation": "imports",
@@ -4060,9 +6790,9 @@
       "source_file": "components/dashboard/OrderCard.tsx",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_dashboard_ordercard",
-      "target": "hooks_useorders_orderwithitems",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_orderwithitems"
     },
     {
       "relation": "calls",
@@ -4071,9 +6801,9 @@
       "source_file": "components/dashboard/OrderCard.tsx",
       "source_location": "L28",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_dashboard_ordercard_ordercard",
-      "target": "components_dashboard_ordercard_elapsedminutes",
-      "confidence_score": 1.0
+      "target": "components_dashboard_ordercard_elapsedminutes"
     },
     {
       "relation": "contains",
@@ -4081,9 +6811,9 @@
       "source_file": "components/dashboard/OrderStatusBadge.tsx",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_dashboard_orderstatusbadge",
-      "target": "components_dashboard_orderstatusbadge_orderstatusbadge",
-      "confidence_score": 1.0
+      "target": "components_dashboard_orderstatusbadge_orderstatusbadge"
     },
     {
       "relation": "contains",
@@ -4091,9 +6821,9 @@
       "source_file": "components/dashboard/OrderStatusBadge.tsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_dashboard_orderstatusbadge",
-      "target": "components_dashboard_orderstatusbadge_variant_by_status",
-      "confidence_score": 1.0
+      "target": "components_dashboard_orderstatusbadge_variant_by_status"
     },
     {
       "relation": "imports_from",
@@ -4102,9 +6832,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders_test",
-      "target": "hooks_useorders",
-      "confidence_score": 1.0
+      "target": "hooks_useorders"
     },
     {
       "relation": "contains",
@@ -4112,9 +6842,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_eqmock",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_test_eqmock"
     },
     {
       "relation": "contains",
@@ -4122,9 +6852,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L38",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_frommock",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_test_frommock"
     },
     {
       "relation": "contains",
@@ -4132,9 +6862,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_handler",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_test_handler"
     },
     {
       "relation": "contains",
@@ -4142,9 +6872,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_handlers",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_test_handlers"
     },
     {
       "relation": "contains",
@@ -4152,9 +6882,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L25",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_initialorder",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_test_initialorder"
     },
     {
       "relation": "contains",
@@ -4162,9 +6892,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_makechannel",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_test_makechannel"
     },
     {
       "relation": "contains",
@@ -4172,9 +6902,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L36",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_ordermock",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_test_ordermock"
     },
     {
       "relation": "contains",
@@ -4182,9 +6912,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_removechannelmock",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_test_removechannelmock"
     },
     {
       "relation": "contains",
@@ -4192,9 +6922,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L37",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_selectmock",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_test_selectmock"
     },
     {
       "relation": "contains",
@@ -4202,9 +6932,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_setauthmock",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_test_setauthmock"
     },
     {
       "relation": "contains",
@@ -4212,9 +6942,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders_test",
-      "target": "hooks_useorders_test_subscribemock",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_test_subscribemock"
     },
     {
       "relation": "imports",
@@ -4223,9 +6953,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders_test",
-      "target": "hooks_useorders_useorders",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_useorders"
     },
     {
       "relation": "calls",
@@ -4234,9 +6964,9 @@
       "source_file": "hooks/useOrders.test.tsx",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders_test_makechannel",
-      "target": "hooks_useorders_test_subscribemock",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_test_subscribemock"
     },
     {
       "relation": "contains",
@@ -4244,9 +6974,9 @@
       "source_file": "hooks/useOrders.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders",
-      "target": "hooks_useorders_order",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_order"
     },
     {
       "relation": "contains",
@@ -4254,9 +6984,9 @@
       "source_file": "hooks/useOrders.ts",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders",
-      "target": "hooks_useorders_orderitem",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_orderitem"
     },
     {
       "relation": "contains",
@@ -4264,9 +6994,9 @@
       "source_file": "hooks/useOrders.ts",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders",
-      "target": "hooks_useorders_orderwithitems",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_orderwithitems"
     },
     {
       "relation": "contains",
@@ -4274,9 +7004,9 @@
       "source_file": "hooks/useOrders.ts",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hooks_useorders",
-      "target": "hooks_useorders_useorders",
-      "confidence_score": 1.0
+      "target": "hooks_useorders_useorders"
     },
     {
       "relation": "contains",
@@ -8493,5 +11223,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "1294d8c77e6d829b83a4e69122518796f6234f63"
+  "built_at_commit": "71313d54a433e09243057f361a050bff3af9f309"
 }

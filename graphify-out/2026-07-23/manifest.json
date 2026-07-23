@@ -408,5 +408,85 @@
     "mtime": 1784575702.0127091,
     "ast_hash": "ea033d30802ca30a6011586a41a3f836",
     "semantic_hash": ""
+  },
+  "TODO.md": {
+    "mtime": 1784832752.227475,
+    "ast_hash": "0cdc79df7d2d506d9c4211e144d65ac3",
+    "semantic_hash": ""
+  },
+  "docs/tasks/15-settings-page.md": {
+    "mtime": 1784832043.3126028,
+    "ast_hash": "de02ff891ec5552188a23a0a69e9f7e4",
+    "semantic_hash": ""
+  },
+  "docs/tasks/16-settings-members.md": {
+    "mtime": 1784832018.0816233,
+    "ast_hash": "4290a21dc42170a72c7110ee45adb311",
+    "semantic_hash": ""
+  },
+  "docs/tasks/17-mitigacion-abuso.md": {
+    "mtime": 1784832103.2267876,
+    "ast_hash": "6491d4cc56e8c34217eab2e5860035d0",
+    "semantic_hash": ""
+  },
+  "docs/tasks/18-notificacion-pedido-nuevo.md": {
+    "mtime": 1784832071.786784,
+    "ast_hash": "09ecf0c84c1381c12ea3c9b6485cddb1",
+    "semantic_hash": ""
+  },
+  "docs/tasks/19-email-confirmacion-produccion.md": {
+    "mtime": 1784832127.755692,
+    "ast_hash": "d34c7f5e0590b6069c1516a22e0d195b",
+    "semantic_hash": ""
+  },
+  "docs/tasks/20-storage-imagenes.md": {
+    "mtime": 1784832160.848489,
+    "ast_hash": "ebb71e7773ab377410e8222667e4cb33",
+    "semantic_hash": ""
+  },
+  "docs/tasks/21-observabilidad.md": {
+    "mtime": 1784832183.9816656,
+    "ast_hash": "0912677722cb31c603785e1c7a7ceca2",
+    "semantic_hash": ""
+  },
+  "docs/tasks/22-tests-componentes.md": {
+    "mtime": 1784832280.6950498,
+    "ast_hash": "856caf223dcc6bd7bd6d871d5a5f6b15",
+    "semantic_hash": ""
+  },
+  "docs/tasks/23-deploy-cicd.md": {
+    "mtime": 1784832769.571277,
+    "ast_hash": "30edf93c5ecf98b04cca6fae4e7f9b6a",
+    "semantic_hash": ""
+  },
+  "docs/tasks/24-accesibilidad.md": {
+    "mtime": 1784832302.012766,
+    "ast_hash": "6cfa72da00c22d7494001ac8f13194d3",
+    "semantic_hash": ""
+  },
+  "docs/tasks/25-responsividad-movil.md": {
+    "mtime": 1784832232.4518187,
+    "ast_hash": "827b2efbbd85ff2e41dd9f46939bc648",
+    "semantic_hash": ""
+  },
+  "docs/tasks/26-paginacion.md": {
+    "mtime": 1784832255.9985156,
+    "ast_hash": "02da3e736abc586fa892664567611e70",
+    "semantic_hash": ""
+  },
+  "docs/tasks/27-estados-ui.md": {
+    "mtime": 1784832326.383447,
+    "ast_hash": "5d467b4282160568bc1404c14e73e0e3",
+    "semantic_hash": ""
+  },
+  "docs/tasks/28-paginas-legales.md": {
+    "mtime": 1784832347.6526217,
+    "ast_hash": "90b7705f1f966b8d6e14195f19539ce9",
+    "semantic_hash": ""
+  },
+  "docs/tasks/29-diseno-moderno.md": {
+    "mtime": 1784832385.8202045,
+    "ast_hash": "7d1a921c7af624c19b96399864a625fb",
+    "semantic_hash": ""
   }
 }
