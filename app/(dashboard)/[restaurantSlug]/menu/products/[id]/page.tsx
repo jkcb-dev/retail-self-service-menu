@@ -11,6 +11,9 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
+import { ImageUpload } from "@/components/ui/image-upload";
+import { FormError } from "@/components/ui/form-error";
+import { Skeleton } from "@/components/ui/skeleton";
 import {
   Select,
   SelectContent,
@@ -99,7 +102,16 @@ export default function ProductFormPage() {
   }
 
   if (loading) {
-    return <p className="text-muted-foreground">Cargando...</p>;
+    return (
+      <div className="mx-auto flex max-w-lg flex-col gap-4">
+        <Skeleton className="h-8 w-48" />
+        <Skeleton className="h-4 w-32" />
+        <Skeleton className="h-10 w-full" />
+        <Skeleton className="h-24 w-full" />
+        <Skeleton className="h-10 w-full" />
+        <Skeleton className="h-10 w-full" />
+      </div>
+    );
   }
 
   return (
@@ -156,11 +168,15 @@ export default function ProductFormPage() {
             </SelectContent>
           </Select>
         </div>
-        <div className="flex flex-col gap-2">
-          <Label htmlFor="p-image">URL de imagen</Label>
-          <Input id="p-image" value={imageUrl} onChange={(e) => setImageUrl(e.target.value)} />
-        </div>
-        {error ? <p className="text-sm text-destructive">{error}</p> : null}
+        <ImageUpload
+          id="p-image"
+          label="Imagen del producto"
+          bucket="product-images"
+          restaurantId={restaurant.id}
+          value={imageUrl}
+          onChange={setImageUrl}
+        />
+        {error ? <FormError message={error} /> : null}
         <Button type="submit" disabled={submitting}>
           {submitting ? "Guardando..." : "Guardar"}
         </Button>
