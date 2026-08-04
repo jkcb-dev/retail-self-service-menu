@@ -4,7 +4,7 @@
 -- =========================================================
 
 begin;
-select plan(12);
+select plan(19);
 
 create extension if not exists pgtap with schema extensions;
 
@@ -202,6 +202,94 @@ select is(
   (select status from public.orders where customer_name = 'Jane Doe')::text,
   'confirmed',
   'enforce_order_status_transition allows the valid pending -> confirmed transition'
+);
+
+-- ---------------------------------------------------------------
+-- invite_member_by_email
+-- ---------------------------------------------------------------
+insert into test_fixtures values ('invitee', test_create_user('invitee@test.com'));
+
+-- (a) non-owner cannot invite
+select test_login_as((select value from test_fixtures where key = 'outsider'));
+
+select throws_ok(
+  format(
+    $$select public.invite_member_by_email('%s'::uuid, 'invitee@test.com', 'staff'::public.member_role)$$,
+    (select value from test_fixtures where key = 'restaurant_id')
+  ),
+  'P0001',
+  'Only the owner can invite members',
+  'invite_member_by_email rejects a non-owner caller'
+);
+
+-- (b) owner inviting unknown email
+select test_login_as((select value from test_fixtures where key = 'owner'));
+
+select throws_ok(
+  format(
+    $$select public.invite_member_by_email('%s'::uuid, 'nobody@test.com', 'staff'::public.member_role)$$,
+    (select value from test_fixtures where key = 'restaurant_id')
+  ),
+  'P0001',
+  'No existe una cuenta con ese correo. Pídele que se registre primero en /register.',
+  'invite_member_by_email rejects an unknown email'
+);
+
+-- (c) owner invites a real user as staff
+select lives_ok(
+  format(
+    $$select public.invite_member_by_email('%s'::uuid, 'invitee@test.com', 'staff'::public.member_role)$$,
+    (select value from test_fixtures where key = 'restaurant_id')
+  ),
+  'invite_member_by_email succeeds for an existing user email'
+);
+
+select ok(
+  exists(
+    select 1 from public.restaurant_members
+    where restaurant_id = (select value from test_fixtures where key = 'restaurant_id')
+      and user_id = (select value from test_fixtures where key = 'invitee')
+      and role = 'staff'
+  ),
+  'invite_member_by_email creates a staff membership row'
+);
+
+-- (d) inviting again upserts the role
+select public.invite_member_by_email(
+  (select value from test_fixtures where key = 'restaurant_id'),
+  'invitee@test.com',
+  'manager'::public.member_role
+);
+
+select is(
+  (
+    select role::text from public.restaurant_members
+    where restaurant_id = (select value from test_fixtures where key = 'restaurant_id')
+      and user_id = (select value from test_fixtures where key = 'invitee')
+  ),
+  'manager',
+  'invite_member_by_email upserts role on second invite instead of duplicating'
+);
+
+-- ---------------------------------------------------------------
+-- check_order_rate_limit: 5 allowed, 6th false within window
+-- ---------------------------------------------------------------
+select ok(
+  public.check_order_rate_limit('test-ip-hash-1'),
+  'check_order_rate_limit allows the first request'
+);
+
+select ok(
+  public.check_order_rate_limit('test-ip-hash-1')
+  and public.check_order_rate_limit('test-ip-hash-1')
+  and public.check_order_rate_limit('test-ip-hash-1')
+  and public.check_order_rate_limit('test-ip-hash-1'),
+  'check_order_rate_limit allows requests 2-5 within the window'
+);
+
+select ok(
+  not public.check_order_rate_limit('test-ip-hash-1'),
+  'check_order_rate_limit rejects the 6th request within the window'
 );
 
 select * from finish();

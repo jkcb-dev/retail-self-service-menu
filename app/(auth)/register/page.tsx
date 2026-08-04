@@ -22,6 +22,7 @@ export default function RegisterPage() {
   const [password, setPassword] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
+  const [needsConfirmation, setNeedsConfirmation] = useState(false);
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -29,7 +30,7 @@ export default function RegisterPage() {
     setSubmitting(true);
 
     const supabase = createClient();
-    const { error: signUpError } = await supabase.auth.signUp({
+    const { data, error: signUpError } = await supabase.auth.signUp({
       email,
       password,
       options: { data: { full_name: fullName } },
@@ -42,7 +43,41 @@ export default function RegisterPage() {
       return;
     }
 
+    if (!data.session) {
+      setNeedsConfirmation(true);
+      return;
+    }
+
     router.push("/dashboard");
+  }
+
+  if (needsConfirmation) {
+    return (
+      <div className="flex flex-1 items-center justify-center p-4">
+        <Card className="w-full max-w-sm">
+          <CardHeader>
+            <CardTitle>Revisa tu correo</CardTitle>
+            <CardDescription>
+              Te enviamos un correo de confirmación a {email}. Revisa tu bandeja
+              de entrada para continuar.
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            <Button
+              type="button"
+              variant="outline"
+              className="w-full"
+              onClick={async () => {
+                const supabase = createClient();
+                await supabase.auth.resend({ type: "signup", email });
+              }}
+            >
+              Reenviar correo de confirmación
+            </Button>
+          </CardContent>
+        </Card>
+      </div>
+    );
   }
 
   return (
@@ -84,7 +119,7 @@ export default function RegisterPage() {
                 onChange={(e) => setPassword(e.target.value)}
               />
             </div>
-            {error ? <p className="text-sm text-destructive">{error}</p> : null}
+            {error ? <p className="text-sm text-destructive" aria-live="polite">{error}</p> : null}
             <Button type="submit" disabled={submitting}>
               {submitting ? "Creando cuenta..." : "Crear cuenta"}
             </Button>

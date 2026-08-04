@@ -1,5 +1,4 @@
-import Link from "next/link";
-import { SignOutButton } from "@/components/dashboard/SignOutButton";
+import { DashboardSidebar } from "@/components/dashboard/DashboardSidebar";
 
 export default function DashboardLayout({
   children,
@@ -7,14 +6,9 @@ export default function DashboardLayout({
   children: React.ReactNode;
 }) {
   return (
-    <div className="flex min-h-full flex-1 flex-col">
-      <header className="flex items-center justify-between border-b px-6 py-3">
-        <Link href="/dashboard" className="font-semibold">
-          Menu Platform
-        </Link>
-        <SignOutButton />
-      </header>
-      <main className="flex-1 p-6">{children}</main>
+    <div className="flex min-h-full flex-1 flex-col md:flex-row">
+      <DashboardSidebar />
+      <main className="flex-1 overflow-auto p-4 md:p-6">{children}</main>
     </div>
   );
 }

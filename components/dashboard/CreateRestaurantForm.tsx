@@ -8,6 +8,7 @@ import { slugify } from "@/lib/utils/slug";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { FormError } from "@/components/ui/form-error";
 import {
   Select,
   SelectContent,
@@ -111,7 +112,7 @@ export function CreateRestaurantForm({ onCreated }: { onCreated?: () => void }) 
           </SelectContent>
         </Select>
       </div>
-      {error ? <p className="text-sm text-destructive">{error}</p> : null}
+      {error ? <FormError message={error} /> : null}
       <Button type="submit" disabled={submitting}>
         {submitting ? "Creando..." : "Crear restaurante"}
       </Button>
