@@ -50,7 +50,10 @@ export default async function PublicMenuPage({
       <MenuHeader restaurant={restaurant} />
 
       <div className="flex justify-end">
-        <Link href={`/r/${slug}/order`} className="text-sm underline">
+        <Link
+          href={`/r/${slug}/order`}
+          className="inline-flex min-h-11 items-center text-sm underline"
+        >
           Ver carrito / hacer pedido
         </Link>
       </div>
