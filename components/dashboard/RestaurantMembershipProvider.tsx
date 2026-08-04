@@ -27,8 +27,12 @@ export function RestaurantMembershipProvider({
   );
 }
 
+export function useOptionalRestaurantMembership(): RestaurantMembership | null {
+  return useContext(RestaurantMembershipContext);
+}
+
 export function useRestaurantMembership(): RestaurantMembership {
-  const ctx = useContext(RestaurantMembershipContext);
+  const ctx = useOptionalRestaurantMembership();
   if (!ctx) {
     throw new Error(
       "useRestaurantMembership must be used within a [restaurantSlug] layout tree"
