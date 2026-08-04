@@ -2,6 +2,18 @@ import { describe, it, expect } from "vitest";
 import { mapSupabaseError } from "./errors";
 
 describe("mapSupabaseError", () => {
+  it("maps rate-limit (429) to a friendly slow-down message", () => {
+    expect(mapSupabaseError({ code: "429", message: "too many" })).toBe(
+      "Estás enviando pedidos muy rápido. Espera un momento e intenta de nuevo."
+    );
+  });
+
+  it("maps email_not_confirmed to a confirm-email message", () => {
+    expect(mapSupabaseError({ code: "email_not_confirmed" })).toBe(
+      "Confirma tu correo antes de iniciar sesión. Revisa tu bandeja de entrada."
+    );
+  });
+
   it("maps a unique_violation (23505) to a friendly slug-taken message", () => {
     expect(mapSupabaseError({ code: "23505", message: "duplicate key value" })).toBe(
       "Ese slug ya está en uso. Prueba con otro."
