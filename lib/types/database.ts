@@ -368,6 +368,30 @@ export type Database = {
           isSetofReturn: false
         }
       }
+      invite_member_by_email: {
+        Args: {
+          p_email: string
+          p_restaurant_id: string
+          p_role: Database["public"]["Enums"]["member_role"]
+        }
+        Returns: {
+          created_at: string
+          id: string
+          restaurant_id: string
+          role: Database["public"]["Enums"]["member_role"]
+          user_id: string
+        }
+        SetofOptions: {
+          from: "*"
+          to: "restaurant_members"
+          isOneToOne: true
+          isSetofReturn: false
+        }
+      }
+      check_order_rate_limit: {
+        Args: { p_ip_hash: string }
+        Returns: boolean
+      }
       create_restaurant_with_owner: {
         Args: {
           p_country: string
