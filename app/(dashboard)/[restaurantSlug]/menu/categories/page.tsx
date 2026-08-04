@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { FolderPlus } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
 import { mapSupabaseError } from "@/lib/utils/errors";
 import { useRestaurantMembership } from "@/components/dashboard/RestaurantMembershipProvider";
@@ -10,6 +11,9 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
+import { FormError } from "@/components/ui/form-error";
+import { Skeleton } from "@/components/ui/skeleton";
+import { PaginationControls } from "@/components/ui/pagination-controls";
 import {
   Dialog,
   DialogContent,
@@ -25,33 +29,42 @@ import {
 
 type Category = Database["public"]["Tables"]["menu_categories"]["Row"];
 
+const PAGE_SIZE = 25;
+
 export default function CategoriesPage() {
   const { restaurant, role } = useRestaurantMembership();
   const canEdit = role === "owner" || role === "manager";
 
   const [categories, setCategories] = useState<Category[]>([]);
   const [loading, setLoading] = useState(true);
+  const [page, setPage] = useState(0);
+  const [totalCount, setTotalCount] = useState(0);
   const [editing, setEditing] = useState<Category | "new" | null>(null);
   const [name, setName] = useState("");
   const [description, setDescription] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
 
-  async function loadCategories() {
+  async function loadCategories(pageNum = page) {
+    setLoading(true);
+    const from = pageNum * PAGE_SIZE;
+    const to = from + PAGE_SIZE - 1;
     const supabase = createClient();
-    const { data } = await supabase
+    const { data, count } = await supabase
       .from("menu_categories")
-      .select("*")
+      .select("*", { count: "exact" })
       .eq("restaurant_id", restaurant.id)
-      .order("sort_order", { ascending: true });
+      .order("sort_order", { ascending: true })
+      .range(from, to);
     setCategories(data ?? []);
+    setTotalCount(count ?? 0);
     setLoading(false);
   }
 
   useEffect(() => {
-    loadCategories();
+    loadCategories(page);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [restaurant.id]);
+  }, [restaurant.id, page]);
 
   function openNew() {
     setEditing("new");
@@ -122,44 +135,65 @@ export default function CategoriesPage() {
       </div>
 
       {loading ? (
-        <p className="text-muted-foreground">Cargando...</p>
-      ) : categories.length === 0 ? (
-        <p className="text-muted-foreground">Todavía no hay categorías.</p>
-      ) : (
         <div className="flex flex-col gap-3">
-          {categories.map((category) => (
-            <Card key={category.id}>
-              <CardHeader className="flex-row items-center justify-between">
-                <CardTitle className="text-base">
-                  {category.name}
-                  {!category.is_active && (
-                    <span className="ml-2 text-xs font-normal text-muted-foreground">
-                      (inactiva)
-                    </span>
-                  )}
-                </CardTitle>
-                {canEdit && (
-                  <div className="flex gap-2">
-                    <Button variant="outline" size="sm" onClick={() => toggleActive(category)}>
-                      {category.is_active ? "Desactivar" : "Activar"}
-                    </Button>
-                    <Button variant="outline" size="sm" onClick={() => openEdit(category)}>
-                      Editar
-                    </Button>
-                    <Button variant="destructive" size="sm" onClick={() => handleDelete(category)}>
-                      Eliminar
-                    </Button>
-                  </div>
-                )}
-              </CardHeader>
-              {category.description && (
-                <CardContent className="text-sm text-muted-foreground">
-                  {category.description}
-                </CardContent>
-              )}
-            </Card>
+          {Array.from({ length: 3 }).map((_, i) => (
+            <Skeleton key={i} className="h-20 w-full" />
           ))}
         </div>
+      ) : categories.length === 0 ? (
+        <div className="flex flex-col items-center gap-4 rounded-lg border border-dashed p-8 text-center">
+          <FolderPlus className="size-10 text-muted-foreground" aria-hidden="true" />
+          <div>
+            <p className="font-medium">Todavía no hay categorías</p>
+            <p className="text-sm text-muted-foreground">
+              Organiza tu menú creando la primera categoría.
+            </p>
+          </div>
+          {canEdit && <Button onClick={openNew}>Crear categoría</Button>}
+        </div>
+      ) : (
+        <>
+          <div className="flex flex-col gap-3">
+            {categories.map((category) => (
+              <Card key={category.id}>
+                <CardHeader className="flex-row items-center justify-between">
+                  <CardTitle className="text-base">
+                    {category.name}
+                    {!category.is_active && (
+                      <span className="ml-2 text-xs font-normal text-muted-foreground">
+                        (inactiva)
+                      </span>
+                    )}
+                  </CardTitle>
+                  {canEdit && (
+                    <div className="flex gap-2">
+                      <Button variant="outline" size="sm" onClick={() => toggleActive(category)}>
+                        {category.is_active ? "Desactivar" : "Activar"}
+                      </Button>
+                      <Button variant="outline" size="sm" onClick={() => openEdit(category)}>
+                        Editar
+                      </Button>
+                      <Button variant="destructive" size="sm" onClick={() => handleDelete(category)}>
+                        Eliminar
+                      </Button>
+                    </div>
+                  )}
+                </CardHeader>
+                {category.description && (
+                  <CardContent className="text-sm text-muted-foreground">
+                    {category.description}
+                  </CardContent>
+                )}
+              </Card>
+            ))}
+          </div>
+          <PaginationControls
+            page={page}
+            pageSize={PAGE_SIZE}
+            totalCount={totalCount}
+            onPageChange={setPage}
+          />
+        </>
       )}
 
       <Dialog open={editing !== null} onOpenChange={(open) => !open && setEditing(null)}>
@@ -180,7 +214,7 @@ export default function CategoriesPage() {
                 onChange={(e) => setDescription(e.target.value)}
               />
             </div>
-            {error ? <p className="text-sm text-destructive">{error}</p> : null}
+            {error ? <FormError message={error} /> : null}
             <Button type="submit" disabled={submitting}>
               {submitting ? "Guardando..." : "Guardar"}
             </Button>
