@@ -33,6 +33,7 @@ const initialOrder = {
 };
 
 const eqMock = vi.fn();
+const notMock = vi.fn();
 const orderMock = vi.fn();
 const selectMock = vi.fn();
 const fromMock = vi.fn();
@@ -60,7 +61,8 @@ beforeEach(() => {
   setAuthMock.mockClear();
 
   orderMock.mockResolvedValue({ data: [initialOrder] });
-  eqMock.mockReturnValue({ order: orderMock });
+  notMock.mockReturnValue({ order: orderMock });
+  eqMock.mockReturnValue({ not: notMock });
   selectMock.mockReturnValue({ eq: eqMock });
   fromMock.mockReturnValue({ select: selectMock });
 });
@@ -74,10 +76,11 @@ describe("useOrders", () => {
     expect(subscribeMock).toHaveBeenCalled();
   });
 
-  it("loads the initial set of orders for the restaurant", async () => {
+  it("loads active orders only, excluding delivered and cancelled", async () => {
     const { result } = renderHook(() => useOrders("rest-1"));
 
     await waitFor(() => expect(result.current).toHaveLength(1));
+    expect(notMock).toHaveBeenCalledWith("status", "in", '("delivered","cancelled")');
     expect(result.current[0].customer_name).toBe("Jane Doe");
     expect(fromMock).toHaveBeenCalledWith("orders");
   });
@@ -103,6 +106,26 @@ describe("useOrders", () => {
     expect(result.current.find((o) => o.id === "order-2")?.customer_name).toBe("John Doe");
   });
 
+  it("ignores INSERT events for terminal-status orders", async () => {
+    const { result } = renderHook(() => useOrders("rest-1"));
+    await waitFor(() => expect(result.current).toHaveLength(1));
+
+    act(() => {
+      handlers["orders:INSERT"]({
+        new: {
+          id: "order-delivered",
+          restaurant_id: "rest-1",
+          customer_name: "Old Order",
+          status: "delivered",
+          total: 50,
+          created_at: "2026-01-01T00:05:00.000Z",
+        },
+      });
+    });
+
+    await waitFor(() => expect(result.current).toHaveLength(1));
+  });
+
   it("merges an UPDATE realtime event into the matching order", async () => {
     const { result } = renderHook(() => useOrders("rest-1"));
     await waitFor(() => expect(result.current).toHaveLength(1));
@@ -116,6 +139,19 @@ describe("useOrders", () => {
     await waitFor(() =>
       expect(result.current.find((o) => o.id === "order-1")?.status).toBe("confirmed")
     );
+  });
+
+  it("removes an order when it transitions to a terminal status", async () => {
+    const { result } = renderHook(() => useOrders("rest-1"));
+    await waitFor(() => expect(result.current).toHaveLength(1));
+
+    act(() => {
+      handlers["orders:UPDATE"]({
+        new: { ...initialOrder, status: "delivered" },
+      });
+    });
+
+    await waitFor(() => expect(result.current).toHaveLength(0));
   });
 
   it("appends an order_items INSERT event to the matching order", async () => {
