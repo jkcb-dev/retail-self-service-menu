@@ -225,7 +225,7 @@ export default function MembersSettingsPage() {
                 </Select>
               </div>
               <DialogFooter>
-                <Button type="submit" disabled={submitting}>
+                <Button type="submit" className="min-h-11" disabled={submitting}>
                   {submitting ? "Invitando..." : "Invitar"}
                 </Button>
               </DialogFooter>
@@ -267,7 +267,7 @@ export default function MembersSettingsPage() {
                     <Badge variant="secondary">{member.role}</Badge>
                   </TableCell>
                   <TableCell className="text-right">
-                    <div className="flex justify-end gap-2">
+                    <div className="flex flex-wrap justify-end gap-2">
                       {member.role !== "owner" && (
                         <Select
                           value={member.role}
@@ -277,7 +277,10 @@ export default function MembersSettingsPage() {
                             }
                           }}
                         >
-                          <SelectTrigger size="sm">
+                          <SelectTrigger
+                            className="min-h-11"
+                            aria-label={`Cambiar rol de ${member.profiles?.full_name?.trim() || "miembro"}`}
+                          >
                             <SelectValue>
                               {(value: string) =>
                                 INVITE_ROLES.find((r) => r.value === value)?.label ??
@@ -296,7 +299,7 @@ export default function MembersSettingsPage() {
                       )}
                       <Button
                         variant="outline"
-                        size="sm"
+                        className="min-h-11"
                         disabled={!allowMutate || (isSelf && member.role === "owner")}
                         onClick={() => removeMember(member)}
                       >

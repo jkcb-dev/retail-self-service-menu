@@ -13,7 +13,13 @@ export function ThemeToggle() {
 
   if (!mounted) {
     return (
-      <Button variant="ghost" size="icon-sm" aria-label="Cambiar tema" disabled>
+      <Button
+        variant="ghost"
+        size="icon"
+        className="min-h-11 min-w-11"
+        aria-label="Cambiar tema"
+        disabled
+      >
         <Sun className="size-4" />
       </Button>
     );
@@ -24,7 +30,8 @@ export function ThemeToggle() {
   return (
     <Button
       variant="ghost"
-      size="icon-sm"
+      size="icon"
+      className="min-h-11 min-w-11"
       aria-label={isDark ? "Activar modo claro" : "Activar modo oscuro"}
       onClick={() => setTheme(isDark ? "light" : "dark")}
     >

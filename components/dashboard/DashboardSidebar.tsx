@@ -41,13 +41,13 @@ function SidebarNavLink({
       variant={active ? "secondary" : "ghost"}
       size="sm"
       className={cn(
-        "w-full justify-start gap-2",
+        "min-h-11 w-full justify-start gap-2",
         active && "font-medium"
       )}
       nativeButton={false}
       render={
         <Link href={href} onClick={onNavigate}>
-          <Icon className="size-4 shrink-0" />
+          <Icon className="size-4 shrink-0" aria-hidden="true" />
           {label}
         </Link>
       }
@@ -150,13 +150,18 @@ export function DashboardSidebar() {
       <div className="flex items-center gap-2 border-b border-border px-4 py-3 md:hidden">
         <Button
           variant="outline"
-          size="icon-sm"
+          size="icon"
+          className="min-h-11 min-w-11"
           aria-expanded={mobileOpen}
           aria-controls="dashboard-mobile-nav"
           aria-label={mobileOpen ? "Cerrar menú" : "Abrir menú"}
           onClick={() => setMobileOpen((open) => !open)}
         >
-          {mobileOpen ? <X className="size-4" /> : <Menu className="size-4" />}
+          {mobileOpen ? (
+            <X className="size-4" aria-hidden="true" />
+          ) : (
+            <Menu className="size-4" aria-hidden="true" />
+          )}
         </Button>
         <Link
           href="/dashboard"

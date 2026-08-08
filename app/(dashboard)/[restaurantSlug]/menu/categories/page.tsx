@@ -166,14 +166,26 @@ export default function CategoriesPage() {
                     )}
                   </CardTitle>
                   {canEdit && (
-                    <div className="flex gap-2">
-                      <Button variant="outline" size="sm" onClick={() => toggleActive(category)}>
+                    <div className="flex flex-wrap gap-2">
+                      <Button
+                        variant="outline"
+                        className="min-h-11"
+                        onClick={() => toggleActive(category)}
+                      >
                         {category.is_active ? "Desactivar" : "Activar"}
                       </Button>
-                      <Button variant="outline" size="sm" onClick={() => openEdit(category)}>
+                      <Button
+                        variant="outline"
+                        className="min-h-11"
+                        onClick={() => openEdit(category)}
+                      >
                         Editar
                       </Button>
-                      <Button variant="destructive" size="sm" onClick={() => handleDelete(category)}>
+                      <Button
+                        variant="destructive"
+                        className="min-h-11"
+                        onClick={() => handleDelete(category)}
+                      >
                         Eliminar
                       </Button>
                     </div>
@@ -215,7 +227,7 @@ export default function CategoriesPage() {
               />
             </div>
             {error ? <FormError message={error} /> : null}
-            <Button type="submit" disabled={submitting}>
+            <Button type="submit" className="min-h-11" disabled={submitting}>
               {submitting ? "Guardando..." : "Guardar"}
             </Button>
           </form>

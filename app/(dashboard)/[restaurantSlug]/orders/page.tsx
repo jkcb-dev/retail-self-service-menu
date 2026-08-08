@@ -33,18 +33,18 @@ export default function OrdersPage() {
         <div className="flex flex-wrap gap-2">
           <Button
             variant="outline"
-            size="sm"
+            className="min-h-11"
             nativeButton={false}
             render={<Link href={`/${restaurant.slug}/orders/history`} />}
           >
             Historial
           </Button>
           {soundEnabled ? (
-            <Button variant="outline" size="sm" onClick={disableSound}>
+            <Button variant="outline" className="min-h-11" onClick={disableSound}>
               Sonido activado
             </Button>
           ) : (
-            <Button size="sm" onClick={enableSound}>
+            <Button className="min-h-11" onClick={enableSound}>
               Activar notificaciones de sonido
             </Button>
           )}

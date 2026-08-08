@@ -195,7 +195,7 @@ export default function RestaurantSettingsPage() {
             <p className="text-sm text-muted-foreground">Cambios guardados.</p>
           ) : null}
 
-          <Button type="submit" disabled={submitting}>
+          <Button type="submit" className="min-h-11" disabled={submitting}>
             {submitting ? "Guardando..." : "Guardar"}
           </Button>
         </form>

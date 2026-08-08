@@ -5,6 +5,7 @@ import { Loader2 } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
+import { FormError } from "@/components/ui/form-error";
 import { cn } from "@/lib/utils";
 
 const ALLOWED_TYPES = new Set(["image/png", "image/jpeg", "image/webp"]);
@@ -102,6 +103,7 @@ export function ImageUpload({
         <Button
           type="button"
           variant="outline"
+          className="min-h-11"
           disabled={disabled || uploading}
           onClick={() => inputRef.current?.click()}
         >
@@ -120,7 +122,7 @@ export function ImageUpload({
           <Button
             type="button"
             variant="ghost"
-            size="sm"
+            className="min-h-11"
             disabled={disabled || uploading}
             onClick={() => onChange("")}
           >
@@ -129,11 +131,7 @@ export function ImageUpload({
         ) : null}
       </div>
 
-      {error ? (
-        <p className="text-sm text-destructive" role="alert" aria-live="polite">
-          {error}
-        </p>
-      ) : null}
+      {error ? <FormError message={error} /> : null}
       <p className={cn("text-xs text-muted-foreground", uploading && "opacity-70")}>
         PNG, JPEG o WebP. Máximo 5 MB.
       </p>

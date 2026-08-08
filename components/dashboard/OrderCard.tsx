@@ -48,7 +48,7 @@ export function OrderCard({
             {nextStatuses.map((status) => (
               <Button
                 key={status}
-                size="sm"
+                className="min-h-11"
                 variant={status === "cancelled" ? "destructive" : "outline"}
                 onClick={() => onStatusChange(order.id, status)}
               >
