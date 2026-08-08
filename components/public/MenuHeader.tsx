@@ -10,9 +10,8 @@ export function MenuHeader({ restaurant }: { restaurant: Restaurant }) {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={restaurant.cover_url}
-            alt=""
+            alt={`Portada de ${restaurant.name}`}
             className="size-full object-cover"
-            role="presentation"
           />
         </div>
       ) : null}

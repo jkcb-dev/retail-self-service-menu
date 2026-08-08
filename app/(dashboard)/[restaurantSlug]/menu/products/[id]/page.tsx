@@ -177,7 +177,7 @@ export default function ProductFormPage() {
           onChange={setImageUrl}
         />
         {error ? <FormError message={error} /> : null}
-        <Button type="submit" disabled={submitting}>
+        <Button type="submit" className="min-h-11" disabled={submitting}>
           {submitting ? "Guardando..." : "Guardar"}
         </Button>
       </form>

@@ -151,12 +151,16 @@ export default function MenuPage() {
                     </Badge>
                     {canEdit && (
                       <>
-                        <Button variant="outline" size="sm" onClick={() => toggleAvailability(product)}>
+                        <Button
+                          variant="outline"
+                          className="min-h-11"
+                          onClick={() => toggleAvailability(product)}
+                        >
                           {product.is_available ? "Desactivar" : "Activar"}
                         </Button>
                         <Button
                           variant="outline"
-                          size="sm"
+                          className="min-h-11"
                           nativeButton={false}
                           render={<Link href={`/${restaurant.slug}/menu/products/${product.id}`} />}
                         >

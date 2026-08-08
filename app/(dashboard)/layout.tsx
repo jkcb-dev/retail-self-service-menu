@@ -8,7 +8,9 @@ export default function DashboardLayout({
   return (
     <div className="flex min-h-full flex-1 flex-col md:flex-row">
       <DashboardSidebar />
-      <main className="flex-1 overflow-auto p-4 md:p-6">{children}</main>
+      <main id="main-content" className="flex-1 overflow-auto p-4 md:p-6">
+        {children}
+      </main>
     </div>
   );
 }

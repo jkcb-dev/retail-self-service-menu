@@ -27,7 +27,7 @@ export function PaginationControls({
       <div className="flex gap-2">
         <Button
           variant="outline"
-          size="sm"
+          className="min-h-11"
           disabled={page === 0}
           onClick={() => onPageChange(page - 1)}
         >
@@ -35,7 +35,7 @@ export function PaginationControls({
         </Button>
         <Button
           variant="outline"
-          size="sm"
+          className="min-h-11"
           disabled={page >= totalPages - 1}
           onClick={() => onPageChange(page + 1)}
         >

@@ -187,13 +187,13 @@ export default function OrderPage() {
               />
             </div>
 
-            <label className="flex items-start gap-2 text-sm">
+            <label className="flex min-h-11 cursor-pointer items-start gap-3 text-sm">
               <input
                 type="checkbox"
                 required
                 checked={acceptedTerms}
                 onChange={(e) => setAcceptedTerms(e.target.checked)}
-                className="mt-1 size-4 shrink-0"
+                className="mt-1 size-5 shrink-0"
               />
               <span>
                 Acepto los{" "}

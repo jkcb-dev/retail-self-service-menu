@@ -7,6 +7,7 @@ import { mapSupabaseError } from "@/lib/utils/errors";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { FormError } from "@/components/ui/form-error";
 import {
   Card,
   CardContent,
@@ -66,7 +67,7 @@ export default function RegisterPage() {
             <Button
               type="button"
               variant="outline"
-              className="w-full"
+              className="min-h-11 w-full"
               onClick={async () => {
                 const supabase = createClient();
                 await supabase.auth.resend({ type: "signup", email });
@@ -119,8 +120,8 @@ export default function RegisterPage() {
                 onChange={(e) => setPassword(e.target.value)}
               />
             </div>
-            {error ? <p className="text-sm text-destructive" aria-live="polite">{error}</p> : null}
-            <Button type="submit" disabled={submitting}>
+            {error ? <FormError message={error} /> : null}
+            <Button type="submit" className="min-h-11" disabled={submitting}>
               {submitting ? "Creando cuenta..." : "Crear cuenta"}
             </Button>
           </form>
