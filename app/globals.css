@@ -2,6 +2,9 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
+/* Skill docs contain example class names that Tailwind would otherwise ship. */
+@source not "../.claude";
+
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
